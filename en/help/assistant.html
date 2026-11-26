@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assistant — FilmmakingUI</title>
+<meta name="description" content="The app as a chat: tell it what you want to create (an explainer, a short film with dialogue, a tutorial, an ad…) and it drives the sections for you. It is…">
+<link rel="canonical" href="https://filmmakingui.com/en/help/assistant">
+<link rel="alternate" hreflang="en" href="https://filmmakingui.com/en/help/assistant">
+<link rel="alternate" hreflang="es" href="https://filmmakingui.com/ayuda/asistente">
+<link rel="alternate" hreflang="x-default" href="https://filmmakingui.com/ayuda/asistente">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FilmmakingUI">
+<meta property="og:title" content="Assistant — FilmmakingUI">
+<meta property="og:description" content="The app as a chat: tell it what you want to create (an explainer, a short film with dialogue, a tutorial, an ad…) and it drives the sections for you. It is…">
+<meta property="og:url" content="https://filmmakingui.com/en/help/assistant">
+<meta property="og:image" content="https://filmmakingui.com/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Assistant — FilmmakingUI">
+<meta name="twitter:description" content="The app as a chat: tell it what you want to create (an explainer, a short film with dialogue, a tutorial, an ad…) and it drives the sections for you. It is…">
+<meta name="twitter:image" content="https://filmmakingui.com/img/og.png">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../img/icono-32.png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preload" href="../../fuentes/Inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fuentes/SpaceGrotesk-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../estilo.css">
+</head>
+<body class="">
+<header class="barra"><a class="marca" href="../../en/index.html"><img class="marca-rayo" src="../../img/logo-rayo.png" alt="" width="13" height="32">FilmmakingUI</a><nav><a href="../../en/index.html">Home</a><a href="../../en/index.html#precios">Pricing</a><a href="../../en/download.html">Download</a><a href="../../en/help/index.html">Help</a><a class="idioma" href="../../ayuda/asistente.html" hreflang="es" lang="es">Español</a></nav></header>
+<main>
+<div class="ayuda"><nav class="indice"><ol><li><a href="index.html">Quick start</a></li><li><a href="film.html">Film</a></li><li><a href="marketing.html">Marketing</a></li><li><a href="continuous-sequence.html">Sequence</a></li><li><a href="external.html">External</a></li><li><a href="library.html">Library: characters, locations and props</a></li><li><a href="edit-image.html">Edit image</a></li><li><a href="edit-video.html">Transform video</a></li><li><a href="higgsfield.html">HiggsfieldUI</a></li><li><a href="settings.html">Settings</a></li><li><a href="editor.html">Editor</a></li><li><a href="explainer.html">Explainer</a></li><li><a href="recorder.html">Recorder</a></li><li><a href="assistant.html">Assistant</a></li><li><a href="connect-n8n.html">Connect n8n (API for automations)</a></li></ol></nav><article><h1>Assistant</h1>
+<p>The app as a <strong>chat</strong>: tell it what you want to create (an explainer, a short film with dialogue, a tutorial, an ad…) and it drives the sections for you. It is the <strong>home screen</strong>; the <strong>Assistant | Studio</strong> switch at the top takes you to the usual interface.</p>
+<h2>How it works</h2>
+<ol><li><strong>You ask</strong> for what you want. If something essential is missing it asks *one* question with quick answers.</li><li><strong>It proposes a plan</strong>: ordered steps, the section of each, the model, the cost of each step, the <strong>total cost</strong> and the estimated <strong>duration</strong>. It spends nothing until you press <strong>Approve and run</strong>.</li><li><strong>It runs</strong> real jobs (you also see them in the jobs list). Progress and thumbnails appear in the chat.</li><li><strong>It reviews</strong> images and frames before delivering; if something fails it proposes redoing only that (with its cost).</li><li><strong>It delivers</strong> with a player, <strong>Download</strong>, <strong>Share</strong> and <strong>Open in Studio</strong>. Everything created stays in its normal sections.</li></ol>
+<h2>Spending control</h2>
+<ul><li>Nothing paid runs without an approved plan. A step outside the plan, or over it, asks for its own <strong>additional approval</strong>.</li><li><strong>Cap per conversation</strong> (default $5): it also counts what the chat itself spends. Change it at the top, next to the spend.</li><li>Saving a project's JSON only happens if you approve it in the plan (with a <code>.bak</code> copy).</li><li>The global safety switch still rules.</li></ul>
+<h2>Correct on the fly</h2>
+<p>Write at any time: “change scene 3”, “shorter”, “another voice”. It handles your message as soon as the current step ends and, if there is a new cost, asks you to approve it. <strong>Stop</strong> halts the work (what was already launched stays in the jobs list).</p>
+<h2>Attachments</h2>
+<p>With <strong>Attach</strong> you can upload images, audio, video or scripts (txt, md, srt, json…). It can use a photo as a <strong>character</strong> or <strong>location</strong>, an audio as a <strong>voice</strong> (to clone it you must confirm it is yours or you have permission) or <strong>material</strong>, and a text as a script.</p>
+<h2>Conversations</h2>
+<p>They are saved <strong>per project</strong> and can be resumed whenever you want, even after restarting the app (if it was working, <strong>Resume</strong> appears).</p>
+<h2>What it needs</h2>
+<p>Your <strong>Anthropic API key</strong> (Settings). Model: Claude Sonnet 5.5 by default; tick *Plan with Opus* to understand and plan with Claude Opus (execution continues with Sonnet). The Assistant uses the same tools as the MCP server (Settings → Local MCP server).</p></article></div>
+</main>
+<footer><p><a href="../../en/legal/legal-notice.html">Legal notice</a> · <a href="../../en/legal/privacy.html">Privacy</a> · <a href="../../en/legal/terms.html">Terms</a> · <a href="../../en/legal/refunds.html">Refunds</a> · <a href="mailto:soporte@filmmakingui.com">Contact</a> · <a class="pie-reembolso" href="../../en/request-refund.html">Request a refund</a></p><p>© FilmmakingUI</p></footer>
+</body>
+</html>

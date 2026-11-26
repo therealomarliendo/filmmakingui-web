@@ -1,0 +1,24 @@
+
+/* 1.28.23: barra FIJA arriba, siempre visible: volver a la web y probar gratis. */
+#demo-barra { position: fixed; top: 0; left: 0; right: 0; z-index: 3000; display: flex; gap: 14px; align-items: center;
+  justify-content: space-between; flex-wrap: wrap; min-height: 40px; box-sizing: border-box; padding: 6px 14px;
+  background: #E0A45C; color: #201C17; font: 600 13px/1.3 "Inter", system-ui, sans-serif; box-shadow: 0 1px 0 rgba(0,0,0,.18); }
+#demo-barra a { color: #201C17; }
+#demo-barra .demo-volver { text-decoration: none; font-weight: 700; }
+#demo-barra .demo-texto { flex: 1; text-align: center; font-weight: 500; }
+#demo-barra .demo-probar { padding: 6px 14px; border-radius: 999px; background: #201C17; color: #F6F0E4; text-decoration: none; font-weight: 700; }
+#demo-barra .demo-probar:hover, #demo-barra .demo-probar:focus-visible { background: #000; }
+html.demo-con-barra body { padding-top: var(--demo-barra-alto, 40px); }
+html.demo-con-barra .sidebar { top: var(--demo-barra-alto, 40px); height: calc(100vh - var(--demo-barra-alto, 40px)); }
+html.demo-con-barra .topbar { top: var(--demo-barra-alto, 40px); }
+@media (max-width: 640px) { #demo-barra .demo-texto { display: none; } }
+.demo-velo { position: fixed; inset: 0; z-index: 3100; display: flex; align-items: center; justify-content: center;
+  padding: 20px; background: rgba(0, 0, 0, .65); }
+.demo-caja { width: min(480px, 100%); box-sizing: border-box; padding: 26px; background: #1E1A15; color: #F6F0E4;
+  border: 1px solid #4E4234; border-radius: 14px; font: 400 15px/1.5 system-ui, sans-serif; }
+.demo-caja h2 { margin: 0 0 10px; font-size: 20px; }
+.demo-acciones { display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-end; margin-top: 18px; }
+.demo-acciones button, .demo-acciones a { padding: 10px 16px; border-radius: 9px; font: 600 14px/1 system-ui, sans-serif;
+  cursor: pointer; text-decoration: none; }
+.demo-cerrar { background: transparent; color: #F6F0E4; border: 1px solid #4E4234; }
+.demo-descarga { background: #F6F0E4; color: #16120E; border: 1px solid #F6F0E4; }
