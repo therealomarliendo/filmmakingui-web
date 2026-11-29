@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Página no encontrada · FilmmakingUI</title>
+<script>
+(function () {
+  var m = /^\/descargas\/(latest|\d+\.\d+\.\d+)\/([A-Za-z0-9._-]+\.(?:exe|zip))$/.exec(location.pathname);
+  if (!m) return;
+  var fijos = ["FilmmakingUI-Portable.zip", "FilmmakingUI-Setup.exe"], sinRelease = ["1.31.3", "1.31.5"], destino = "/descarga.html";
+  if (m[1] === "latest" && fijos.indexOf(m[2]) !== -1) destino = "https://github.com/therealomarliendo/filmmakingui-descargas/releases/latest/download/" + m[2];
+  else if (m[1] !== "latest" && sinRelease.indexOf(m[1]) === -1) destino = "https://github.com/therealomarliendo/filmmakingui-descargas/releases/download/v" + m[1] + "/" + m[2];
+  location.replace(destino);
+})();
+</script>
+<style>body{background:#120f0c;color:#f6f0e4;font:16px/1.6 system-ui,sans-serif;text-align:center;padding:15vh 16px}a{color:#e8b04b}</style></head>
+<body><h1>Página no encontrada</h1><p><a href="/">Inicio</a> · <a href="/descarga.html">Descargar FilmmakingUI</a></p>
+<p lang="en">Page not found. <a href="/en/">Home</a> · <a href="/en/download.html">Download</a></p></body></html>
