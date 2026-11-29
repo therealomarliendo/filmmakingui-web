@@ -1,2 +1,6 @@
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /demo/static/
+Disallow: /ir/
+
+Sitemap: https://filmmakingui.com/sitemap.xml
