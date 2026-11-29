@@ -31,13 +31,15 @@
       <p class="nota-campo">${t("app.red.diag_nota")}</p>
       <button type="button" class="mini-btn" id="diag-red-boton">${t("app.red.diag_boton")}</button>
       <ul id="diag-red-lista" class="nota-campo" style="list-style:none;padding:0;margin:8px 0"></ul>
-      <p id="diag-red-veredicto" class="nota-campo" role="status"></p></div>`;
+      <p id="diag-red-veredicto" class="nota-campo" role="status"></p>
+      <p class="nota-campo"><a id="diag-red-hayahora" href="https://hayahora.futbol" target="_blank" rel="noopener" hidden></a></p></div>`;
     const boton = cont.querySelector("#diag-red-boton");
     const lista = cont.querySelector("#diag-red-lista");
     const veredicto = cont.querySelector("#diag-red-veredicto");
     boton.addEventListener("click", async () => {
       boton.disabled = true;
       lista.innerHTML = "";
+      cont.querySelector("#diag-red-hayahora").hidden = true;
       veredicto.textContent = t("app.red.diag_comprobando");
       try {
         const r = await fetch("/api/diagnostico-red", { cache: "no-store" });
@@ -51,6 +53,9 @@
           lista.appendChild(li);
         }
         veredicto.textContent = (textosVeredicto()[d.veredicto] || "") + (d.sugerir_warp ? " " + t("app.red.diag_warp") : "");
+        const enlace = cont.querySelector("#diag-red-hayahora");
+        enlace.textContent = t("app.red.diag_hayahora");
+        enlace.hidden = d.veredicto !== "bloqueo_probable";
       } catch (err) {
         veredicto.textContent = t("app.red.diag_error", { message: err.message });
       } finally {

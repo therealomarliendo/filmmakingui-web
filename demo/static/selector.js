@@ -290,7 +290,7 @@ ${recomVia}` : "";
     posicionar(reg.btn, panel);
     reg.btn.setAttribute("aria-expanded", "true");
     reg.wrap.classList.add("sel-abierto");
-    abierto = { sel, reg, panel, velo, filas, activo: -1, buscar: "", buscarT: 0 };
+    abierto = { sel, reg, panel, velo, filas, activo: -1, buscar: "", buscarT: 0, ancla: reg.btn.getBoundingClientRect().top };
     const inicial = filas.findIndex((f) => f.opt.index === sel.selectedIndex);
     marcarActivo(inicial >= 0 ? inicial : filas.findIndex((f) => !f.off));
 
@@ -371,7 +371,9 @@ ${recomVia}` : "";
     cerrar();
   }, true);
   window.addEventListener("scroll", (e) => {
-    if (abierto && !abierto.panel.contains(e.target) && !movil.matches) cerrar();
+    if (!abierto || abierto.panel.contains(e.target) || movil.matches) return;
+    // 1.33.9: solo si el botón se ha movido (dentro de una ventana modal llegan avisos de desplazamientos ya hechos antes de abrir)
+    if (Math.abs(abierto.reg.btn.getBoundingClientRect().top - abierto.ancla) > 2) cerrar();
   }, true);
   // Al cambiar el tamano de la ventana el panel se recoloca (en movil es una
   // hoja inferior y no depende del tamano: el teclado virtual tambien dispara resize).

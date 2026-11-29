@@ -299,6 +299,7 @@ const Asistente = (() => {
 
   async function refrescar() {
     if (!conv || !raiz?.isConnected) return;
+    if (window.Pestana && !window.Pestana.activa()) { clearTimeout(sondeo); sondeo = setTimeout(refrescar, 3000); return; }   // 1.33.8: solo la pestaña que se mira sondea
     try { actualizar(await api(`/api/asistente/conversaciones/${conv.id}`)); } catch (e) { /* se reintenta en el siguiente ciclo */ }
   }
 

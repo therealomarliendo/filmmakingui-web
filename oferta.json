@@ -1,6 +1,18 @@
 {
  "ofertas": [
   {
+   "version": "1.33.11",
+   "fecha": "2026-11-29",
+   "sha256": "9de59bae9e18ed5dc31d91975fca5e6bc14c1a01cca11882d11ad343dcb33616",
+   "tam": 54924349,
+   "firma": "m7Y_skH1p0HPr3sg5LGhseO-npbRS-or4ZMMBnq8M-jnG3d7HGVg5GV8dPiFiyOk7ApOrTH1Ju7QhaWNRKcgAA",
+   "novedades": {
+    "es": "Cine\n- Paso a paso: barra de pasos, un solo botón de progreso y ajustes en ⚙. Animatic gratis.\n- Animar y sincronizar los labios en un solo camino; corregido un fallo que podía repetir un lote de vídeos.\n- Personajes: descripción limpia, grupos de varias personas y hojas de personaje en Fotos.\n\nAsistente\n- El plan sale completo antes de aprobar: vídeo y lip-sync sumados en el total.\n- Si una acción tarda, la app avisa de que sigue en marcha y no la lanza dos veces.\n\nMotor\n- Si el motor se cierra o se cuelga, vuelve solo. El aviso se quita al reconectar.\n- Diagnóstico exportable (sin claves) y aviso si la red está bloqueando.\n\nInterfaz y API\n- Ajustes y editores en ventanas.\n- Tokens de la API con tope diario, caducidad y permisos; se muestran una sola vez.\n- API: fotograma propio en un plano, audio propio en el montaje y borrado de proyectos vacíos.\n- API: cola de trabajos, resultados reutilizables como referencia, lista de voces y los modelos de Higgsfield.\n- Kling 4.0 también por fal.",
+    "en": "Cine\n- Step by step: a step bar, a single progress button and ⚙ settings. Free animatic.\n- One path to animate and lip-sync; fixed a bug that could repeat a video batch.\n- Characters: clean descriptions, multi-person groups and character sheets in Photos.\n\nAssistant\n- The whole plan is shown before approval: video and lip-sync added into the total.\n- If an action takes long, the app says it is still running and never launches it twice.\n\nEngine\n- If the engine closes or hangs, it comes back on its own. The notice goes away on reconnect.\n- Exportable diagnostics (no keys) and a notice when your network is blocking.\n\nInterface and API\n- Settings and editors open in windows.\n- API tokens with daily cap, expiry and permissions; shown only once.\n- API: your own frame in a shot, your own audio in a montage and deletion of empty projects.\n- API: job queue, results reusable as references, voice list and Higgsfield models.\n- Kling 4.0 through fal as well."
+   },
+   "url": "https://github.com/therealomarliendo/filmmakingui-descargas/releases/download/v1.33.11/FilmmakingUI-1.33.11.zip"
+  },
+  {
    "version": "1.33.2",
    "fecha": "2026-11-22",
    "sha256": "ec9ec27b673daa404dc38183635a45950361fa39f467cc33f7bae3c2c1447680",

@@ -9,7 +9,7 @@
 
   async function actualizar() {
     const chip = document.getElementById("nav-caducidad");
-    if (!chip) return;
+    if (!chip || window.Pestana && !window.Pestana.activa()) return;
     try {
       const r = await fetch("/api/licencia");
       if (!r.ok) return;

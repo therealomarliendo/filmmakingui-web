@@ -1,21 +1,21 @@
 {
- "version": "1.33.5",
- "fecha": "2026-11-25",
+ "version": "1.33.11",
+ "fecha": "2026-11-29",
  "espejo": true,
  "archivos": {
   "instalador": {
-   "nombre": "FilmmakingUI-1.33.5-windows-x64-setup.exe",
-   "tam": 133797083,
-   "sha256": "b788ad8b1e422e890717bdf8fae7fce0d66fe017594e4179bd14fc76eaf3bd69",
+   "nombre": "FilmmakingUI-1.33.11-windows-x64-setup.exe",
+   "tam": 133956785,
+   "sha256": "3e4403efcdff5ce478dfbbde59d3ef3e92518b86540c821c7d4980f6d090b993",
    "url": "https://github.com/therealomarliendo/filmmakingui-descargas/releases/latest/download/FilmmakingUI-Setup.exe",
-   "url_version": "https://github.com/therealomarliendo/filmmakingui-descargas/releases/download/v1.33.5/FilmmakingUI-1.33.5-windows-x64-setup.exe"
+   "url_version": "https://github.com/therealomarliendo/filmmakingui-descargas/releases/download/v1.33.11/FilmmakingUI-1.33.11-windows-x64-setup.exe"
   },
   "portable": {
-   "nombre": "FilmmakingUI-1.33.5-windows-x64-portable.zip",
-   "tam": 91283848,
-   "sha256": "9bd79e916b04573a128c390e7e12e4eba6f89968fcb3fdf6032436cfaa64d146",
+   "nombre": "FilmmakingUI-1.33.11-windows-x64-portable.zip",
+   "tam": 91505893,
+   "sha256": "b6488182258c81f4f1ee7f31feab69313edbf06c2850b3a8e32650369bcec53c",
    "url": "https://github.com/therealomarliendo/filmmakingui-descargas/releases/latest/download/FilmmakingUI-Portable.zip",
-   "url_version": "https://github.com/therealomarliendo/filmmakingui-descargas/releases/download/v1.33.5/FilmmakingUI-1.33.5-windows-x64-portable.zip"
+   "url_version": "https://github.com/therealomarliendo/filmmakingui-descargas/releases/download/v1.33.11/FilmmakingUI-1.33.11-windows-x64-portable.zip"
   }
  }
 }

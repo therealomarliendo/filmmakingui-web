@@ -36,7 +36,7 @@ const CinePasos = (() => {
   const json = (m, c) => ({ method: m, headers: { "Content-Type": "application/json" }, body: JSON.stringify(c) });
   const base = () => `/api/proyectos/${encodeURIComponent(cineProyecto)}`;
   const hayProyecto = () => !!cineProyecto && cineProyecto !== PROYECTO_SUELTOS;
-  const raiz = () => document.querySelector(".cine-toolbar")?.parentElement || null;
+  const raiz = () => document.getElementById("cine-galeria")?.parentElement || null;   // la barra puede estar dentro de la ventana de ajustes
 
   // ── Barra de pasos ──────────────────────────────────────────────────────────────────────────────────────────────────
   function nombrePaso(p) {
@@ -175,11 +175,84 @@ const CinePasos = (() => {
     return estado.total ? "hecho" : "";
   }
 
+  // ── Lo que abre cada ⚙ sale en la ventana modal de la app: la página de abajo no se mueve ──────────────────────────────────
+  let ajustesAbiertos = null;      // {tipo, clave}: si la galería se repinta con la ventana abierta, se vuelve a abrir sobre lo nuevo
+  const marcarBoton = (b, abierto) => b?.setAttribute("aria-expanded", String(abierto));
+  function alCerrarAjustes(motivo) { if (motivo !== "desconectado") ajustesAbiertos = null; }
+
+  // Mueve `nodos` dentro de `caja` y devuelve cómo dejarlos donde estaban.
+  function prestar(caja, nodos) {
+    const sitios = nodos.filter(Boolean).map((n) => { const marca = document.createComment("modal"); n.before(marca); caja.appendChild(n); return [n, marca]; });
+    return () => sitios.forEach(([n, marca]) => { if (marca.isConnected) marca.replaceWith(n); else marca.remove(); });
+  }
+
   function alternarGlobal() {
     const r = raiz();
-    const abierto = !r.classList.contains("cp-aj-global");
-    r.classList.toggle("cp-aj-global", abierto);
-    document.querySelector(".cp-engranaje-global")?.setAttribute("aria-expanded", String(abierto));
+    if (!r || r.querySelector(".cp-modal-global.modal-app")) return;
+    const boton = document.querySelector(".cp-engranaje-global");
+    const enStoryboard = ui.paso === "storyboard";
+    const panel = document.getElementById("cine-panel");
+    const caja = document.createElement("div");
+    caja.className = "cp-modal-global";
+    r.appendChild(caja);
+    let devolver = null;
+    ajustesAbiertos = { tipo: "global" };
+    Modal.abrir(caja, {
+      titulo: I18N.t("app.planoCardHtml.cp_ajustes"), hueco: enStoryboard && panel ? panel : false,
+      preparar: () => {
+        r.classList.add("cp-aj-global");
+        const cabecera = [...document.querySelectorAll("#cine-galeria > :not(#escenas-cont):not(.cargando):not(.vacio):not(.modal-hueco)")];
+        const avisos = [...r.querySelectorAll(":scope > .banner-hg")];       // solo se ven con los ajustes: van dentro, no empujan la página
+        devolver = prestar(caja, [...avisos, document.querySelector(".cine-toolbar"), ...(enStoryboard ? [panel] : []), ...cabecera]);
+        marcarBoton(boton, true);
+      },
+      alCerrar: (motivo) => { devolver?.(); caja.remove(); r.classList.remove("cp-aj-global"); marcarBoton(boton, false); alCerrarAjustes(motivo); refrescarPrincipal(); },
+    });
+  }
+
+  function abrirPlano(card) {
+    const boton = card.querySelector(".cp-card-cfg");
+    ajustesAbiertos = { tipo: "plano", clave: `${card.dataset.escena}/${card.dataset.plano}` };
+    Modal.abrir(card, {
+      titulo: `${I18N.t("app.planoCardHtml.cp_ajustes")} · ${card.dataset.plano}`, hueco: true,
+      preparar: () => { card.classList.add("cfg-abierto"); marcarBoton(boton, true); },
+      alCerrar: (motivo) => { card.classList.remove("cfg-abierto"); marcarBoton(boton, false); alCerrarAjustes(motivo); },
+    });
+    aplicarReglas();
+  }
+
+  function abrirEscena(sec) {
+    const boton = sec.querySelector(".cp-escena-cfg");
+    const caja = document.createElement("div");
+    caja.className = "cp-modal-escena";
+    sec.appendChild(caja);
+    let devolver = null;
+    ajustesAbiertos = { tipo: "escena", clave: sec.dataset.escena || sec.querySelector(".escena-id-tag")?.textContent || "" };
+    const nombre = sec.querySelector(".escena-header h3")?.firstChild?.textContent?.trim() || "";
+    Modal.abrir(caja, {
+      titulo: `${I18N.t("app.planoCardHtml.cp_ajustes")}${nombre ? ` · ${nombre}` : ""}`,
+      preparar: () => {
+        sec.classList.add("cfg-abierto");
+        devolver = prestar(caja, [...sec.querySelectorAll(".look-chips, .escena-header-actions, .escena-edit-panel, .anadir-plano-panel, .prompts-lote-panel, .escena-dialogos")]);
+        marcarBoton(boton, true);
+      },
+      alCerrar: (motivo) => { devolver?.(); caja.remove(); sec.classList.remove("cfg-abierto"); marcarBoton(boton, false); alCerrarAjustes(motivo); },
+    });
+    aplicarReglas();
+  }
+
+  const claveEscena = (sec) => sec.dataset.escena || sec.querySelector(".escena-id-tag")?.textContent || "";
+  function reabrirAjustes() {
+    const a = ajustesAbiertos;
+    if (!a || Modal.abiertos()) return;
+    if (a.tipo === "global") { alternarGlobal(); return; }
+    if (a.tipo === "plano") {
+      const card = [...document.querySelectorAll("#cine-galeria .plano-card[data-cp]")].find((c) => `${c.dataset.escena}/${c.dataset.plano}` === a.clave);
+      if (card) abrirPlano(card);
+    } else {
+      const sec = [...document.querySelectorAll("#cine-galeria .escena-seccion[data-cp]")].find((x) => claveEscena(x) === a.clave);
+      if (sec) abrirEscena(sec);
+    }
   }
 
   // ── ⚙ por tarjeta de plano y por escena ──────────────────────────────────────────────────────────────────────────────
@@ -197,6 +270,7 @@ const CinePasos = (() => {
     });
     marcarDesactualizados();
     aplicarModelosRecordados();
+    reabrirAjustes();
   }
 
   function alClickGaleria(e) {
@@ -204,10 +278,7 @@ const CinePasos = (() => {
     if (!b) return;
     e.stopPropagation();
     const caja = b.closest(".plano-card, .escena-seccion");
-    const abierto = !caja.classList.contains("cfg-abierto");
-    caja.classList.toggle("cfg-abierto", abierto);
-    b.setAttribute("aria-expanded", String(abierto));
-    if (abierto) aplicarReglas();
+    if (b.classList.contains("cp-card-cfg")) abrirPlano(caja); else abrirEscena(caja);
   }
 
   // Marca «desactualizado» en la tarjeta (lo afectado en pasos posteriores), sin quitar nada.
@@ -573,6 +644,7 @@ const CinePasos = (() => {
     if (!document.getElementById("cine-pasos")) montar();
     if (hayProyecto() && proyectoCargado !== cineProyecto) {
       proyectoCargado = cineProyecto;
+      ajustesAbiertos = null;
       const proyecto = cineProyecto;
       estado = null;
       Object.assign(ui, { paso: "storyboard", modelos: {}, formato: "normal", idioma: "auto" });

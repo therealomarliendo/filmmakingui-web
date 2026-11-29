@@ -100,6 +100,7 @@ const PRECIOS_VIDEO = {
   "kling-v3-turbo-pro": 0.14,
   "kling-o3-pro": 0.112,
   "kling-o3-pro-audio": 0.14,
+  "kling-4": { "720p": 0.157, "1080p": 0.235, "4k": 0.549 },
   // alibaba/happy-horse/v1.1/image-to-video -- precio fijo por segundo pero
   // depende de la resolucion (no de tokens), por eso es objeto como Seedance
   // y no numero simple como Kling. No admite "480p".
@@ -165,6 +166,7 @@ const NOMBRES_MODELO_VIDEO = {
   "h3-max-turbo": "MiniMax H3 Max Turbo",
   "pixverse-v6": "PixVerse V6",
   "gemini-omni-flash-1.1": "Gemini Omni Flash 1.1",
+  "kling-4": "Kling 4.0 (fal)",
   "kling-v3-turbo-std": I18N.t("app.NOMBRES_MODELO_VIDEO.kling_3_0_turbo_standard"),
   "kling-v3-turbo-pro": I18N.t("app.NOMBRES_MODELO_VIDEO.kling_3_0_turbo_pro"),
   "kling-o3-pro": I18N.t("app.NOMBRES_MODELO_VIDEO.kling_o3_pro_sin_audio"),
@@ -1471,7 +1473,7 @@ function agruparPorGama(tipo, opciones, extra = "") {
 
 // 1.33.4: orden por FAMILIA (todos los Kling juntos, del mejor al peor), «Recomendados» arriba según las pruebas de Omar y ningún proveedor en los nombres.
 const VIDEO_RECOMENDADOS = ["kling-video/v4.0/image-to-video", "kling-video/v4.0/reference-to-video", "seedance-2-5", "wan-3-i2v"];
-const KLING_ORDEN = ["kling-video/v4.0/image-to-video", "kling-video/v4.0/reference-to-video", "kling-v3-turbo-pro", "kling-v3-turbo-std", "kling-o3-pro",
+const KLING_ORDEN = ["kling-video/v4.0/image-to-video", "kling-video/v4.0/reference-to-video", "kling-4", "kling-v3-turbo-pro", "kling-v3-turbo-std", "kling-o3-pro",
   "kling-o3-pro-audio", "kling-video/o3/image-reference", "kling-video/v3.0-turbo/image-to-video"];
 const VIDEO_FAMILIAS = [["Kling", /kling/i], ["Seedance", /seedance/i], ["Wan", /(^|\/)wan/i], ["MiniMax", /^h3|minimax|hailuo/i]];
 const NO_RECOMENDADO_FAL = { "kling-v3-turbo-pro": "kling-video/v3.0-turbo/image-to-video", "kling-v3-turbo-std": "kling-video/v3.0-turbo/image-to-video",
@@ -1685,6 +1687,7 @@ function esperarJob(jobId, etiqueta = "", opciones = {}) {
   let fallandoDesde = null;
   return new Promise((resolve, reject) => {
     const tick = async () => {
+      if (window.Pestana && !window.Pestana.activa()) { setTimeout(tick, 2000); return; }   // 1.33.8: solo la pestaña que se mira consulta al motor
       try {
         let job;
         try {
@@ -6002,7 +6005,7 @@ function bindAnadirEscenaPanel() {
   document.getElementById("btn-anadir-escena")?.addEventListener("click", () => {
     const panel = document.getElementById("anadir-escena-panel");
     if (!panel) return;
-    anadirEscenaAbierto = !anadirEscenaAbierto;
+    anadirEscenaAbierto = panel.classList.contains("hidden");
     panel.classList.toggle("hidden", !anadirEscenaAbierto);
     if (anadirEscenaAbierto && !anadirEscenaPrecargado) {
       precargarLookProyectoEnConfigCinematografica(lookProyectoActual);
@@ -10779,6 +10782,7 @@ async function mostrarAjustes() {
     <div id="ajustes-reportes"></div>
     <div id="ajustes-prioridad"></div>
     <div id="ajustes-fallos"></div>
+    <div id="ajustes-diagnostico-motor"></div>
     <div id="ajustes-guion-via"></div>
     <div class="panel-crear ajustes-tutoriales" id="ajustes-tutoriales">
       <button type="button" class="mini-btn" id="btn-reiniciar-tutoriales">${I18N.t("app.mostrarAjustes.reiniciar_todos_los_tutoriales")}</button>
@@ -10797,6 +10801,7 @@ async function mostrarAjustes() {
   await cargarAjustesIdioma();
   await cargarAjustesLicencia();
   window.DiagnosticoRed?.pintar(document.getElementById("ajustes-diagnostico-red"));
+  window.DiagnosticoMotor?.pintar(document.getElementById("ajustes-diagnostico-motor"));
   window.Actualizaciones?.pintarAjustes(document.getElementById("ajustes-actualizaciones"));
   await cargarAjustesTunel();
   await cargarAjustesCarpetas();
@@ -12364,11 +12369,11 @@ async function cargarAvisoMotorIA() {
 }
 cargarAvisoMotorIA();
 refrescarSaldoFal();
-setInterval(() => { cargarAvisoMotorIA(); refrescarSaldoFal(); }, 300000);
+setInterval(() => { if (!(window.Pestana && !window.Pestana.activa())) { cargarAvisoMotorIA(); refrescarSaldoFal(); } }, 300000);
 window.addEventListener("hashchange", () => { cargarAvisoMotorIA(); refrescarSaldoFal(); });
 actualizarGastoSesion();
 // 1.31.2: la caja SESIÓN se actualiza sola cada 15 s mientras la ventana está visible (el gasto de la IA de texto no termina en un trabajo)
-setInterval(() => { if (!document.hidden) actualizarGastoSesion(); }, 15000);
+setInterval(() => { if (!document.hidden && !(window.Pestana && !window.Pestana.activa())) actualizarGastoSesion(); }, 15000);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) actualizarGastoSesion(); });
 mostrarAvisosModelos();
 

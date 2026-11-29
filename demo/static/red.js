@@ -44,15 +44,122 @@
   };
 
   const fetchOriginal = window.fetch.bind(window);
+  function sinConexion(e) {
+    if (window.Motor) window.Motor.avisar();      // 1.33.8: comprueba /salud; solo si de verdad no responde, banner con «Reiniciar el motor»
+    const err = new TypeError(texto("app.red.sin_conexion"));
+    err.sinConexion = true;
+    err.causa = e;
+    return err;
+  }
+
+  // ── Acciones largas (1.33.8) ────────────────────────────────────────────────────────────────────────────────────────
+  // Cada POST/PUT/PATCH/DELETE de /api/ lleva un id único. Si la conexión se corta o Cloudflare responde 502/504/52x (corta a los
+  // 100 s), el trabajo PUEDE seguir en marcha: se repite la misma petición con el mismo id y el servidor nunca la ejecuta dos
+  // veces (devuelve el resultado o «sigue en marcha»). Nunca se muestra «servidor caído» mientras el servidor responde a /salud.
+  const ESTADOS_NUBE = new Set([502, 504, 520, 521, 522, 523, 524, 525, 526, 527, 530]);
+  const LIMITE_REPETIR_MS = 10 * 60 * 1000;
+  const LIMITE_SONDEO_MS = 6 * 60 * 60 * 1000;
+  const dormir = (ms) => new Promise((r) => setTimeout(r, ms));
+  let avisosActivos = 0, avisoEl = null;
+  function avisoSigue(on) {
+    avisosActivos = Math.max(0, avisosActivos + (on ? 1 : -1));
+    if (avisosActivos > 0 && !avisoEl && document.body) {
+      avisoEl = document.createElement("div");
+      avisoEl.id = "red-aviso";
+      avisoEl.className = "red-aviso";
+      avisoEl.setAttribute("role", "status");
+      avisoEl.textContent = texto("app.red.trabajo_sigue");
+      document.body.appendChild(avisoEl);
+    } else if (avisosActivos === 0 && avisoEl) {
+      avisoEl.remove();
+      avisoEl = null;
+    }
+  }
+  function nuevoId() {
+    const a = new Uint8Array(16);
+    (window.crypto || {}).getRandomValues ? crypto.getRandomValues(a) : a.forEach((_, i) => { a[i] = Math.random() * 256; });
+    return Array.from(a, (b) => b.toString(16).padStart(2, "0")).join("");
+  }
+  function esAccion(entrada, init) {
+    if (typeof entrada !== "string" && !(entrada instanceof URL)) return false;
+    const metodo = String((init && init.method) || "GET").toUpperCase();
+    if (!["POST", "PUT", "PATCH", "DELETE"].includes(metodo)) return false;
+    let u;
+    try { u = new URL(String(entrada), location.href); } catch (e) { return false; }
+    return u.origin === location.origin && u.pathname.startsWith("/api/") && !u.pathname.startsWith("/api/solicitudes/");
+  }
+
+  async function esperarSolicitud(id, init) {
+    const inicio = Date.now();
+    let fallos = 0;
+    avisoSigue(true);
+    try {
+      while (Date.now() - inicio < LIMITE_SONDEO_MS) {
+        await dormir(Math.min(2000 + fallos * 1000, 8000));
+        let r;
+        try {
+          r = await fetchOriginal(`/api/solicitudes/${id}`, { signal: init && init.signal, cache: "no-store" });
+        } catch (e) {
+          if (e && e.name === "AbortError") throw e;
+          fallos++;
+          if (fallos >= 3 && window.Motor) window.Motor.avisar();
+          continue;
+        }
+        if (ESTADOS_NUBE.has(r.status) || (r.status >= 500 && !r.headers.get("X-Solicitud-Listo"))) { fallos++; continue; }
+        fallos = 0;
+        if (r.status === 202 && r.headers.get("X-Solicitud-Pendiente")) continue;
+        return r;                               // la respuesta real de la acción (con su estado y su cuerpo)
+      }
+      throw sinConexion(null);
+    } finally {
+      avisoSigue(false);
+    }
+  }
+
+  async function enviarAccion(entrada, init) {
+    const id = nuevoId();
+    const cabeceras = new Headers((init && init.headers) || {});
+    cabeceras.set("X-Solicitud-Id", id);
+    const opciones = { ...(init || {}), headers: cabeceras };
+    const inicio = Date.now();
+    let espera = 2000, avisado = false, ultimoError = null;
+    try {
+      for (;;) {
+        let r = null;
+        try {
+          r = await fetchOriginal(entrada, opciones);
+        } catch (e) {
+          if (e && e.name === "AbortError") throw e;
+          ultimoError = e;
+        }
+        if (r && !ESTADOS_NUBE.has(r.status)) {
+          if (r.status === 202 && r.headers.get("X-Solicitud-Pendiente")) {
+            if (avisado) { avisoSigue(false); avisado = false; }
+            return await esperarSolicitud(id, init);
+          }
+          return r;
+        }
+        if (Date.now() - inicio > LIMITE_REPETIR_MS) {
+          if (r) return r;
+          throw sinConexion(ultimoError);
+        }
+        if (!avisado) { avisoSigue(true); avisado = true; }
+        if (!r && window.Motor) window.Motor.avisar();
+        await dormir(espera);
+        espera = Math.min(espera * 1.5, 8000);   // se repite con el MISMO id: el servidor no relanza nada
+      }
+    } finally {
+      if (avisado) avisoSigue(false);
+    }
+  }
+
   window.fetch = async function (...args) {
+    if (esAccion(args[0], args[1])) return enviarAccion(args[0], args[1]);
     try {
       return await fetchOriginal(...args);
     } catch (e) {
       if (e && e.name === "AbortError") throw e;
-      const err = new TypeError(texto("app.red.sin_conexion"));
-      err.sinConexion = true;
-      err.causa = e;
-      throw err;
+      throw sinConexion(e);
     }
   };
 })();

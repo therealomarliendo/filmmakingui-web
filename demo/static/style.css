@@ -3556,7 +3556,7 @@ html.mt-con-pantalla-completa .aviso-importar { display: none; }
 
 /* ── Reparto de voces (1.33.4): modal con el fondo desenfocado ── */
 .modal-reparto-velo {
-  position: fixed; inset: 0; z-index: 60; display: flex; align-items: flex-start; justify-content: center; overflow-y: auto;
+  position: fixed; inset: 0; z-index: 960; display: flex; align-items: flex-start; justify-content: center; overflow-y: auto;
   padding: var(--sp-9) var(--sp-6); background: color-mix(in srgb, var(--lienzo) 62%, transparent);
   -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
 }
@@ -3712,7 +3712,6 @@ html.mt-con-pantalla-completa .aviso-importar { display: none; }
 .cine-min .plano-card .cp-stale { position: absolute; left: 8px; bottom: 8px; z-index: 3; background: rgba(217, 130, 43, .95); color: #1a1208; border-radius: 6px; padding: 3px 8px; font: 600 11px/1.3 var(--f-ui); max-width: calc(100% - 16px); }
 .cine-min .plano-card.cp-desactualizado { border-color: #D9822B; }
 /* Tarjeta con el ⚙ abierto: ocupa el ancho y ordena lo suyo: 1 audio, 2 actuación, 3 modelos + coste, 4 prompt, 5 resto */
-.cine-min .escena-seccion .grid > .plano-card.cfg-abierto { grid-column: 1 / -1; }
 .cine-min .plano-card.cfg-abierto .card-body { display: flex; flex-direction: column; gap: var(--sp-4); }
 .cine-min .plano-card.cfg-abierto .animar-panel, .cine-min .plano-card.cfg-abierto .animar-panel.hidden, .cine-min .plano-card.cfg-abierto .animar-sync, .cine-min .plano-card.cfg-abierto .animar-sync.hidden { display: contents !important; }
 .cine-min .plano-card.cfg-abierto .card-body > * { order: 60; }
@@ -3763,7 +3762,7 @@ html.mt-con-pantalla-completa .aviso-importar { display: none; }
 .cp-principal:not(:disabled) { background: var(--acento); border-color: var(--acento); color: var(--tinta-sobre-gasto); }
 .cp-principal:disabled { opacity: .55; cursor: not-allowed; }
 .cp-accion { min-height: 56px; }
-.cine-min:not(.cp-aj-global) > .banner-hg { display: none !important; }
+.cine-min > .banner-hg { display: none !important; }        /* 1.33.9: se ve dentro de la ventana de ajustes, no empujando la página */
 .cp-animatic-btn { display: none; }
 .cine-min[data-paso="audio"] .cp-animatic-btn { display: inline-flex; }
 .cine-min .plano-card .cp-revisar { position: absolute; left: 8px; top: 40px; z-index: 3; background: rgba(192, 57, 43, .95); color: #fff; border-radius: 6px; padding: 3px 8px; font: 600 11px/1.3 var(--f-ui); max-width: calc(100% - 16px); }
@@ -3777,3 +3776,78 @@ html.mt-con-pantalla-completa .aviso-importar { display: none; }
 .cp-dialogo-ro .cp-dlg-quien { display: block; font-size: 11px; font-weight: 600; letter-spacing: .02em; color: var(--texto-mute, var(--texto-dim)); margin-bottom: 2px; }
 .cp-dialogo-ro q { quotes: none; font-style: italic; overflow-wrap: anywhere; }
 .cp-dialogo-ro q { display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* 1.33.8 — aviso «el motor no responde» (static/motor.js) */
+.motor-aviso { position: fixed; left: 50%; top: 12px; transform: translateX(-50%); z-index: 10000; max-width: min(720px, calc(100vw - 32px)); padding: 12px 16px; border-radius: 10px; background: var(--panel); color: var(--texto); border: 1px solid var(--borde); box-shadow: 0 6px 24px rgba(0,0,0,.25); }
+.motor-aviso.motor-cortado, .motor-aviso.motor-reiniciando { border-color: var(--acento); }
+.motor-aviso.motor-vuelto { border-color: var(--ok, #3c9a5f); }
+.motor-fila { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.motor-fila span { flex: 1 1 280px; }
+.motor-ruta { margin: 8px 0 0; font-size: 12px; color: var(--texto-2); overflow-wrap: anywhere; user-select: all; }
+
+/* 1.33.8 — aviso «el trabajo sigue en marcha» (static/red.js) */
+.red-aviso { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 10000; padding: 8px 14px; border-radius: 999px; background: var(--panel); color: var(--texto); border: 1px solid var(--borde); box-shadow: 0 4px 16px rgba(0,0,0,.25); font-size: 13px; }
+
+/* 1.33.8 — varias pestañas abiertas (static/pestanas.js) y Exportar diagnóstico (static/diagnostico_motor.js) */
+.aviso-pestanas { position: fixed; left: 50%; top: 56px; transform: translateX(-50%); z-index: 9000; display: flex; gap: 10px; align-items: center; max-width: min(720px, calc(100vw - 32px)); padding: 8px 12px; border-radius: 10px; background: var(--panel); color: var(--texto); border: 1px solid var(--acento); box-shadow: 0 4px 16px rgba(0,0,0,.25); font-size: 13px; line-height: 1.35; }
+.diag-motor .nota-campo { display: block; margin: 6px 0; }
+.diag-motor-ruta { user-select: all; overflow-wrap: anywhere; }
+
+/* ── 1.33.10: la ventana modal de toda la app (static/modal.js) ── */
+html { scrollbar-gutter: stable; }
+html.modal-abierto { overflow: hidden; }
+/* z: por encima de la barra lateral del móvil (900) y por debajo de visores (1000), selectores de la galería, diálogos y desplegables */
+.modal-app-velo { position: fixed; inset: 0; z-index: 950; background: color-mix(in srgb, var(--lienzo) 62%, transparent); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); animation: modal-fundido .18s ease-out; }
+.modal-app {
+  position: fixed !important; inset: 0 !important; z-index: 951 !important; margin: auto !important; box-sizing: border-box; overflow: auto !important;
+  width: min(760px, calc(100vw - 32px)) !important; height: fit-content !important; max-width: none !important; max-height: calc(100dvh - 48px) !important;
+  padding: var(--sp-8) !important; background: var(--panel) !important; border: 1px solid var(--borde-panel) !important; border-radius: 12px !important;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, .5); animation: modal-entra .18s ease-out; overscroll-behavior: contain;
+}
+.modal-app:focus { outline: none; }
+.modal-estrecho.modal-app { width: min(440px, calc(100vw - 32px)) !important; }
+.modal-app-barra { position: sticky; top: calc(-1 * var(--sp-8)); z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: var(--sp-5); order: -100;
+  margin: calc(-1 * var(--sp-8)) calc(-1 * var(--sp-8)) var(--sp-5); padding: var(--sp-5) var(--sp-8); background: var(--panel); border-bottom: 1px solid var(--borde-suave); }
+.modal-app-titulo { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.modal-x { flex: 0 0 auto; width: 36px; height: 36px; border-radius: 8px; border: 1px solid var(--borde); background: transparent; color: var(--texto); font-size: 15px; cursor: pointer; }
+.modal-x:hover { background: var(--panel-hueco); }
+.modal-x[hidden] { display: none; }
+.modal-x-antigua { align-self: flex-end; margin-bottom: calc(-1 * var(--sp-6)); }
+.modal-app > summary { display: none !important; }
+.modal-app.modal-saliendo { animation: modal-sale .15s ease-in forwards; }
+.modal-app-velo.modal-saliendo { animation: modal-desvanece .15s ease-in forwards; }
+.modal-reparto-velo { animation: modal-fundido .18s ease-out; }
+.modal-reparto-velo > .modal-reparto { animation: modal-entra .18s ease-out; }
+.modal-reparto-velo.modal-saliendo { animation: modal-desvanece .14s ease-in forwards; }
+.modal-reparto-velo.modal-saliendo > .modal-reparto { animation: modal-sale .14s ease-in forwards; }
+@keyframes modal-entra { from { opacity: 0; transform: translateY(10px) scale(.98); } to { opacity: 1; transform: none; } }
+@keyframes modal-sale { from { opacity: 1; transform: none; } to { opacity: 0; transform: translateY(8px) scale(.98); } }
+@keyframes modal-fundido { from { opacity: 0; } to { opacity: 1; } }
+@keyframes modal-desvanece { from { opacity: 1; } to { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .modal-app, .modal-app-velo, .modal-reparto-velo, .modal-reparto-velo > .modal-reparto { animation: none !important; } }
+@media (max-width: 640px) {
+  .modal-app, .modal-estrecho.modal-app { width: 100vw !important; height: 100dvh !important; max-height: 100dvh !important; border-radius: 0 !important; border: 0 !important; }
+  .modal-reparto-velo { padding: 0 !important; }
+  .modal-reparto-velo > .modal-reparto { width: 100% !important; max-width: none !important; min-height: 100dvh; max-height: none; border-radius: 0; border: 0; }
+}
+/* Cine: lo que abre cada engranaje */
+.modal-app.plano-card { display: flex !important; flex-direction: column; transform: none !important; }
+.modal-app.plano-card > * { flex: 0 0 auto; }
+.modal-app.plano-card .plano-media img, .modal-app.plano-card .plano-media video { max-height: 38vh; object-fit: contain; }
+.modal-app.plano-card .cp-card-cfg { display: none; }
+.cp-modal-escena, .cp-modal-global { display: flex; flex-direction: column; gap: var(--sp-6); }
+.cp-modal-global .cine-toolbar { display: flex; }
+/* Ajustes → API */
+.api-tabla tr.api-caducado { opacity: .5; filter: grayscale(1); }
+.api-enlaces { display: flex; flex-wrap: wrap; gap: var(--sp-6); }
+.api-enlace { background: none; border: 0; padding: 0; color: var(--texto-3); text-decoration: underline; cursor: pointer; font: inherit; }
+.api-vacio { display: flex; flex-direction: column; align-items: flex-start; gap: var(--sp-4); }
+.api-modal { display: flex; flex-direction: column; gap: var(--sp-5); }
+.api-modal input:not([type="checkbox"]), .api-modal select { width: 100%; box-sizing: border-box; }
+/* 1.33.9: aviso del motor con X, contador y «Reintentar ahora» */
+.motor-aviso { width: max-content; box-sizing: border-box; }
+.motor-x { flex: 0 0 auto; width: 30px; height: 30px; border-radius: 6px; border: 1px solid var(--borde); background: transparent; color: var(--texto); cursor: pointer; }
+.motor-fila .motor-texto { flex: 1 1 240px; }
+.motor-acciones { margin-top: 10px; }
+.motor-acciones .motor-intentos { flex: 1 1 160px; font-variant-numeric: tabular-nums; }
+.motor-como { margin: 8px 0 0; font-size: 13px; }

@@ -103,7 +103,7 @@
         <p class="nota-campo">${I18N.t("fallos.ajustes_texto")}</p>
         <label class="ei-check"><input type="checkbox" id="fa-auto" ${e.automaticos ? "checked" : ""} ${e.disponible ? "" : "disabled"}> ${I18N.t("fallos.ajustes_activar")}</label>
         ${e.disponible ? "" : `<p class="nota-campo fa-motivo" role="status">${I18N.t("fallos.ajustes_sin_servicio")}</p>`}
-        <p class="nota-campo"><a href="https://filmmakingui.com/privacidad" target="_blank" rel="noopener">${I18N.t("fallos.ajustes_privacidad")}</a>
+        <p class="nota-campo"><a href="https://filmmakingui.com/legal/privacidad" target="_blank" rel="noopener">${I18N.t("fallos.ajustes_privacidad")}</a>
           · <button type="button" class="mini-btn" id="fa-reportar-ajustes">${I18N.t("fallos.boton")}</button></p>
       </section>
       <section class="panel-crear ajustes-fallos ajustes-embudo">

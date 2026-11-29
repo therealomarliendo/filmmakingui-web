@@ -41,6 +41,7 @@
   }
 
   async function comprobar() {
+    if (window.Pestana && !window.Pestana.activa()) return;
     try {
       const r = await fetch("/api/licencia", { cache: "no-store" });
       if (!r.ok) return;

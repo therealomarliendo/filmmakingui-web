@@ -146,6 +146,8 @@
   };
 
   window.avisar = function (mensaje, opciones = {}) {
+    // 1.33.8: «el motor no responde» no es un aviso con «Aceptar»: lo muestra el banner de static/motor.js, con «Reiniciar el motor».
+    if (window.Motor && window.Motor.esCorte(mensaje)) { window.Motor.avisar(); return Promise.resolve(); }
     const d = { ...deducirAviso(mensaje), ...opciones };
     const etiquetas = { error: I18N.t("dialogo.etiquetas.error"), aviso: I18N.t("dialogo.etiquetas.aviso"), info: I18N.t("dialogo.etiquetas.aviso") };
     const clasesTag = { error: "dlg-tag-peligro", aviso: "dlg-tag-aviso", info: "dlg-tag-aviso" };
