@@ -104,7 +104,7 @@
     <div class="tarjeta">
       <span class="etq etq-aviso">SI TIENES SMART APP CONTROL</span>
       <h3>Portable de respaldo</h3>
-      <p><code>FilmmakingUI-…-windows-x64-portable.zip</code>. Funciona aunque Smart App Control esté activo. Ver la <a href="#portable">sección 4</a>.</p>
+      <p><code>FilmmakingUI-…-windows-x64-portable.zip</code>. Funciona con Smart App Control activo si desbloqueas el zip antes de extraerlo. Ver la <a href="#portable">sección 4</a>.</p>
     </div>
   </div>
   <p>¿No sabes cuál te toca? Mira primero si tienes <a href="#smart-app-control">Smart App Control activo</a>: si lo está, usa la portable; si no, el instalador.</p>
@@ -154,7 +154,7 @@
   <p>Abre <strong>PowerShell</strong> y escribe:</p>
   <div class="terminal">PS&gt; <span class="c">(Get-MpComputerStatus).SmartAppControlState</span><br>On</div>
   <p><code>On</code> = activado (usa la portable). <code>Eval</code> = en evaluación. <code>Off</code> = desactivado.</p>
-  <div class="nota">No te recomendamos desactivar Smart App Control para instalar FilmmakingUI: una vez desactivado, Windows no permite volver a activarlo sin reinstalar el sistema. La portable de respaldo existe precisamente para no tener que hacerlo.</div>
+  <div class="nota">No hace falta desactivar Smart App Control para usar FilmmakingUI: para eso está la portable. Si lo desactivas, las actualizaciones recientes de Windows permiten volver a activarlo sin reinstalar (si tienes apagados los datos de diagnóstico opcionales, Windows puede pedirte restablecer el equipo).</div>
   <figure>
     <div class="win" role="img" aria-label="Ilustración de un aviso de bloqueo de Smart App Control">
       <div class="bloqueo"><div class="escudo">!</div><div><h4>Smart App Control bloqueó una aplicación</h4><p>FilmmakingUI-1.1.0-windows-x64-setup.exe</p></div></div>
@@ -166,7 +166,8 @@
   <p>Arranca con el Python oficial, firmado por la Python Software Foundation, que Smart App Control sí permite. Funciona igual que la versión instalada.</p>
   <ol class="pasos">
     <li>Descarga <code>FilmmakingUI-…-windows-x64-portable.zip</code>.</li>
-    <li>Haz clic derecho → <strong>Extraer todo…</strong> y elige una carpeta, por ejemplo <code>Documentos\FilmmakingUI</code>.</li>
+    <li><strong>Antes de extraer:</strong> clic derecho sobre el zip → <strong>Propiedades</strong>, marca <strong>Desbloquear</strong> (abajo, en la pestaña «General») y pulsa <strong>Aceptar</strong>. Sin este paso, Smart App Control bloquea <code>FilmmakingUI.bat</code>. Hazlo solo con el zip descargado de filmmakingui.com.</li>
+    <li>Haz clic derecho → <strong>Extraer todo…</strong>, elige una carpeta, por ejemplo <code>Documentos\FilmmakingUI</code>, y espera a que termine. Si ya lo habías extraído sin desbloquear, borra esa carpeta y repite desde el paso anterior.</li>
     <li>Abre <strong>FilmmakingUI.bat</strong>. La primera vez se abre el navegador para crear tu usuario y contraseña.</li>
     <li>Si Editar imagen, Editar vídeo o Secuencia avisan de que <strong>falta ffmpeg</strong>, abre <strong>Instalar ffmpeg.bat</strong> una vez (usa <code>winget</code>, el instalador de Microsoft) y vuelve a abrir FilmmakingUI.</li>
   </ol>

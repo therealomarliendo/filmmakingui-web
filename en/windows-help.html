@@ -104,7 +104,7 @@
     <div class="tarjeta">
       <span class="etq etq-aviso">IF YOU HAVE SMART APP CONTROL</span>
       <h3>Fallback portable</h3>
-      <p><code>FilmmakingUI-…-windows-x64-portable.zip</code>. It works even with Smart App Control turned on. See <a href="#portable">section 4</a>.</p>
+      <p><code>FilmmakingUI-…-windows-x64-portable.zip</code>. It works with Smart App Control turned on if you unblock the zip before extracting it. See <a href="#portable">section 4</a>.</p>
     </div>
   </div>
   <p>Not sure which one you need? First check whether <a href="#smart-app-control">Smart App Control is on</a>: if it is, use the portable; if not, the installer.</p>
@@ -154,7 +154,7 @@
   <p>Open <strong>PowerShell</strong> and type:</p>
   <div class="terminal">PS&gt; <span class="c">(Get-MpComputerStatus).SmartAppControlState</span><br>On</div>
   <p><code>On</code> = turned on (use the portable). <code>Eval</code> = in evaluation. <code>Off</code> = turned off.</p>
-  <div class="nota">We do not recommend turning off Smart App Control to install FilmmakingUI: once it is off, Windows does not let you turn it back on without reinstalling the system. The fallback portable exists precisely so you don&#39;t have to.</div>
+  <div class="nota">You do not need to turn Smart App Control off to use FilmmakingUI: that is what the portable is for. If you do, recent Windows updates let you turn it back on without reinstalling (if optional diagnostic data is off, Windows may ask you to reset the computer).</div>
   <figure>
     <div class="win" role="img" aria-label="Illustration of a Smart App Control block notice">
       <div class="bloqueo"><div class="escudo">!</div><div><h4>Smart App Control blocked an app</h4><p>FilmmakingUI-1.1.0-windows-x64-setup.exe</p></div></div>
@@ -166,7 +166,8 @@
   <p>It starts with the official Python, signed by the Python Software Foundation, which Smart App Control does allow. It works just like the installed version.</p>
   <ol class="pasos">
     <li>Download <code>FilmmakingUI-…-windows-x64-portable.zip</code>.</li>
-    <li>Right-click → <strong>Extract All…</strong> and choose a folder, for example <code>Documents\FilmmakingUI</code>.</li>
+    <li><strong>Before extracting:</strong> right-click the zip → <strong>Properties</strong>, tick <strong>Unblock</strong> (at the bottom of the «General» tab) and click <strong>OK</strong>. Without this step, Smart App Control blocks <code>FilmmakingUI.bat</code>. Do it only with the zip downloaded from filmmakingui.com.</li>
+    <li>Right-click → <strong>Extract All…</strong>, choose a folder, for example <code>Documents\FilmmakingUI</code>, and wait until it finishes. If you had already extracted it without unblocking, delete that folder and repeat from the previous step.</li>
     <li>Open <strong>FilmmakingUI.bat</strong>. The first time, the browser opens so you can create your username and password.</li>
     <li>If Edit image, Edit video or Continuous sequence warn that <strong>ffmpeg is missing</strong>, open <strong>Instalar ffmpeg.bat</strong> once (it uses <code>winget</code>, Microsoft&#39;s installer) and open FilmmakingUI again.</li>
   </ol>
