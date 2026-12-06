@@ -35,6 +35,18 @@
     "en": "**Cine**\r\n- Pick the orientation (vertical or horizontal) when creating a project.\r\n- Kling 4.0 available in Cine, first in “Recommended”.\r\n- “Animate scene” opens a panel with model, duration per shot, resolution, “With audio” and the total cost before spending anything.\r\n- “Send to Montage” (project or scene): if a montage already exists you can update it or create a new one. Montage opens in its own view with “Back to Cine”.\r\n- Duplicate buttons removed.\r\n\r\n**Providers and Assistant**\r\n- Automatic provider with fallback: if one runs out of balance, the app uses another.\r\n- Provider status in the sidebar and in Settings, with “I recharged”.\r\n- The Assistant has a hard spending cap that includes its own calls, a single visual review per delivery and an Anthropic fallback for the AI.\r\n- Per-word pronunciation so voices read names and hard words correctly.\r\n\r\n**Voices and characters**\r\n- Voice cast with native Spanish voices.\r\n- Clone a voice (with permission) or design one with ElevenLabs from the character editor; “Your account voices” come first.\r\n- Character editor in a window with tabs and several reference photos per character.\r\n\r\n**Montage**\r\n- The preview no longer stays black, the playhead stays within the duration and you can drag from the Gallery onto the track.\r\n- Edit subtitle text: the properties panel opens with the field on top; double-click on the track or in the preview.\r\n- The editor works offline."
    },
    "url": "https://github.com/therealomarliendo/filmmakingui-descargas/releases/download/v1.33.5/FilmmakingUI-1.33.5.zip"
+  },
+  {
+   "version": "1.36.0",
+   "fecha": "2026-12-06",
+   "sha256": "6c520392ab2541b98a4193fcdf25c66ebd792c3a5055efa3d97a343e7f7a7653",
+   "tam": 191452498,
+   "firma": "5pawmDTKB3yZxamftUpuH5wVOVhSaFY1hD5zO9n6EGLyLFbXG2DN1pvsu4XqZvT1vLV69KcpbKmhlAQ8xJp3Aw",
+   "novedades": {
+    "es": "Versión 1.36.0.",
+    "en": "Version 1.36.0."
+   },
+   "url": "https://github.com/therealomarliendo/filmmakingui-descargas/releases/download/v1.36.0/FilmmakingUI-1.36.0.zip"
   }
  ]
 }
