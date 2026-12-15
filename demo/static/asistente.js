@@ -262,6 +262,7 @@ const Asistente = (() => {
     $("#as-pasar").classList.toggle("hidden", !(hayProducido && !conv.trabajando));
     $("#as-modelo").value = aj.modelo;
     $("#as-opus").checked = !!aj.modelo_plan;
+    $("#as-revisar").checked = !!conv.revisa_tomas;
     if (document.activeElement !== $("#as-tope")) $("#as-tope").value = tope.toFixed(2);
     $("#as-titulo").textContent = conv.titulo;
   }
@@ -459,6 +460,7 @@ const Asistente = (() => {
                 <label class="mt-campo"><span>${I18N.t("asistente.modelo")}</span><select id="as-modelo">${info.modelos.map((m) => `<option value="${esc(m.id)}">${esc(m.nombre)}</option>`).join("")}</select></label>
                 <label class="mt-campo" title="${esc(I18N.t("asistente.prioridad_ayuda"))}"><span>${I18N.t("asistente.prioridad")}</span><select id="as-prioridad" data-prioridad></select></label>
                 <label class="ei-check" title="${esc(I18N.t("asistente.opus_ayuda"))}"><input type="checkbox" id="as-opus"> ${I18N.t("asistente.opus")}</label>
+                <label class="ei-check" title="${esc(I18N.t("asistente.revisar_ayuda"))}"><input type="checkbox" id="as-revisar"> ${I18N.t("asistente.revisar_tomas")}</label>
                 <label class="mt-campo"><span>${I18N.t("asistente.tope")}</span><input type="number" id="as-tope" min="0.1" max="1000" step="0.1"></label>
               </div>
               <div class="as-gasto"><span id="as-gasto"></span><div class="as-barra-caja"><div id="as-barra" class="as-barra"></div></div></div>
@@ -512,6 +514,7 @@ const Asistente = (() => {
     });
     $("#as-modelo").addEventListener("change", (e) => api(`/api/asistente/conversaciones/${conv.id}/ajustes`, { ...json("PUT", { modelo: e.target.value }) }).then(actualizar).catch((x) => avisar(x.message)));
     $("#as-opus").addEventListener("change", (e) => api(`/api/asistente/conversaciones/${conv.id}/ajustes`, json("PUT", { modelo_plan: e.target.checked ? "claude-opus-5-5" : "" })).then(actualizar).catch((x) => avisar(x.message)));
+    $("#as-revisar").addEventListener("change", (e) => api(`/api/asistente/conversaciones/${conv.id}/ajustes`, json("PUT", { revisar_tomas: e.target.checked })).then(actualizar).catch((x) => avisar(x.message)));
     $("#as-tope").addEventListener("change", (e) => api(`/api/asistente/conversaciones/${conv.id}/ajustes`, json("PUT", { tope: Number(e.target.value) })).then(actualizar).catch((x) => { avisar(x.message); refrescar(); }));
     // El contenedor de la vista (main) se reutiliza: el escuchador va en el interior, que se vuelve a crear en cada montaje.
     $(".as-wrap").addEventListener("click", (ev) => {

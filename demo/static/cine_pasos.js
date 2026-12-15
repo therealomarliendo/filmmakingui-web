@@ -307,10 +307,10 @@ const CinePasos = (() => {
   // ── Opciones que no aplican al paso actual: visibles pero desactivadas, con su motivo ─────────────────────────────────────────
   // grupo → [paso donde se resuelve, selectores dentro de la tarjeta]
   const GRUPOS_TARJETA = {
-    imagenes: { paso: "imagenes", nota: "cp_nota_imagenes", sel: [".select-modelo-plano", '[data-accion="regenerar"]', '[data-accion="ver-prompt-regenerar"]', '[data-accion="editar"]', '[data-accion="crear-personaje-toma"]'] },
+    imagenes: { paso: "imagenes", nota: "cp_nota_imagenes", sel: [".select-modelo-plano", '[data-accion="regenerar"]', '[data-accion="comparar-modelos"]', '[data-accion="ver-prompt-regenerar"]', '[data-accion="editar"]', '[data-accion="crear-personaje-toma"]'] },
     audio: { paso: "audio", nota: "cp_nota_audio", sel: [".plano-dialogo", ".as-audio", ".as-bloque-cancion"] },
     video: { paso: "video", nota: "cp_nota_video", sel: [".campo-animar-modelo", ".campo-animar-duracion", ".campo-animar-resolucion", ".campo-animar-prompt", ".as-metodo", ".as-bloque-actuacion",
-      ".as-modelo-ls", ".as-prompt-det", ".campo-animar-audio", ".animar-avanzado", '[data-accion="animar"]', '[data-accion="lanzar-animar"]', '[data-accion="cobertura"]', ".hg-extras"] },
+      ".as-modelo-ls", ".as-prompt-det", ".campo-animar-audio", ".animar-avanzado", '[data-accion="cobertura"]', ".hg-extras", ".cam-preset", ".cam-intensidad", ".cam-lente", ".cam-encuadre", ".cam-resolucion", ".cam-previz", ".cam-usar-h3"] },
   };
 
   function poner(el, inactivo, titulo) {
@@ -389,13 +389,15 @@ const CinePasos = (() => {
     if (el.matches(".select-modelo-plano, .select-modelo-escena, #select-modelo-todo-pendiente, .campo-anadir-modelo")) clave = "imagen";
     else if (el.matches(".campo-animar-modelo")) clave = "video";
     else if (el.matches(".as-modelo-ls")) clave = "lipsync";
+    if (el.dataset.camPoniendo) return;                       // 1.36.5: modelo puesto por la cámara del plano: no se propaga
+    if (clave === "video") delete el.dataset.camAuto;
     if (!clave || !el.value || ui.modelos[clave] === el.value) return;
     ui.modelos[clave] = el.value;
     clearTimeout(alCambiarModelo.t);
     alCambiarModelo.t = setTimeout(() => api(`${base()}/cine-ui`, json("PUT", { modelos: { [clave]: el.value } })).catch(() => {}), 300);
     // El resto de selectores del mismo tipo siguen al elegido (un modelo por defecto por proyecto, no por tarjeta).
     document.querySelectorAll(clave === "imagen" ? ".select-modelo-plano, .select-modelo-escena, #select-modelo-todo-pendiente" : clave === "video" ? ".campo-animar-modelo" : "").forEach((s) => {
-      if (s === el || s.value === el.value || ![...s.options].some((o) => o.value === el.value)) return;
+      if (s === el || s.dataset.camAuto || s.value === el.value || ![...s.options].some((o) => o.value === el.value)) return;
       s.value = el.value;
       s.dispatchEvent(new Event("change", { bubbles: true }));       // con burbuja: el manejador de la galería reajusta resolución, duración y coste de esa tarjeta
     });
@@ -410,7 +412,7 @@ const CinePasos = (() => {
     sels(".select-modelo-plano, .select-modelo-escena, #select-modelo-todo-pendiente", ui.modelos.imagen);
     // Vídeo: el recordado; si no hay, Kling 4.0 (los planos con caras no deben ir a un modelo «Estricto» que las bloquea).
     document.querySelectorAll(".campo-animar-modelo").forEach((s) => {
-      if (s.dataset.cpModelo) return;
+      if (s.dataset.cpModelo || s.dataset.camAuto) return;
       const meta = modeloVideoDefecto();
       if (meta && [...s.options].some((o) => o.value === meta)) {
         s.dataset.cpModelo = "1";
@@ -434,7 +436,7 @@ const CinePasos = (() => {
   function modeloVideoDefecto() {
     if (ui.modelos.video) return ui.modelos.video;
     if (typeof hgEstadoCine !== "undefined" && hgEstadoCine.configurada) return KLING4;
-    return "kling-v3-turbo-std";
+    return "kling-4";
   }
 
   // ── Botón de progreso de cada paso ──────────────────────────────────────────────────────────────────────────────────────
@@ -505,33 +507,37 @@ const CinePasos = (() => {
     if (ui.paso === "storyboard") {
       const ta = document.getElementById("storyboard-json");
       const editando = cineModo === "storyboard" && ta && visible(ta);
+      // 1.35.1: un storyboard recién preparado y sin guardar manda sobre lo anterior: se resuelve lo que falte aquí abajo y «Continuar a Imágenes» lo guarda.
+      const guardar = cineModo === "guion" ? document.getElementById("btn-guardar-secuencia") : null;
+      if (guardar?.guardar && !guardar.closest(".hidden")) return guardarYContinuar("guion", guardar.guardar);
       if (editando && estado?.total && ta.dataset.cpBase !== undefined && ta.dataset.cpBase !== ta.value) {
         const b = document.getElementById("btn-guardar-storyboard");
+        const pendientes = resolRecPendientes("storyboard");
+        if (pendientes) return falta(I18N.t("app.planoCardHtml.cp_falta_recursos", { n: pendientes }));
         return { texto: I18N.t("app.planoCardHtml.cp_guardar_storyboard"), coste: 0, falta: "", accion: () => b?.click() };
       }
       if (estado?.hechos?.storyboard) return continuarA("storyboard");
       if (cineModo === "guion") {
-        const guardar = document.getElementById("btn-guardar-secuencia");
-        if (visible(guardar)) return { texto: I18N.t("app.planoCardHtml.cp_guardar_storyboard"), coste: null, falta: "", accion: () => guardar.click() };
         const generar = document.getElementById("btn-generar-secuencia");
         if (!(document.getElementById("guion-texto")?.value || "").trim()) return falta(I18N.t("app.planoCardHtml.cp_falta_guion"));
-        return { texto: I18N.t("app.planoCardHtml.cp_crear_storyboard"), coste: costeDeTexto(generar?.textContent), falta: "", accion: () => generar?.click() };
+        return { texto: I18N.t("app.planoCardHtml.cp_crear_storyboard"), coste: costeDeTexto(generar?.textContent), falta: "", accion: () => generar?.click(), gasta: true };
       }
       if (cineModo === "plano") {
         const b = document.getElementById("btn-generar-plano");
         if (!(document.getElementById("plano-prompt")?.value || "").trim()) return falta(I18N.t("app.planoCardHtml.cp_falta_plano"));
-        return { texto: I18N.t("app.planoCardHtml.cp_crear_plano"), coste: costeDeTexto(b?.textContent), falta: "", accion: () => b?.click() };
+        return { texto: I18N.t("app.planoCardHtml.cp_crear_plano"), coste: costeDeTexto(b?.textContent), falta: "", accion: () => b?.click(), gasta: true };
       }
-      const b = document.getElementById("btn-guardar-storyboard");
       if (!(ta?.value || "").trim()) return falta(I18N.t("app.planoCardHtml.cp_falta_json"));
       if (visible(document.querySelector("#storyboard-validacion .errores"))) return falta(I18N.t("app.planoCardHtml.cp_falta_errores_json"));
-      return { texto: I18N.t("app.planoCardHtml.cp_crear_storyboard"), coste: 0, falta: "", accion: () => b?.click() };
+      return guardarYContinuar("storyboard", guardarStoryboardJson);
     }
     if (!estado || !estado.total) return falta(I18N.t("app.planoCardHtml.cp_falta_storyboard"));
     if (ui.paso === "imagenes") {
       const btn = document.getElementById("btn-generar-todo-pendiente");
-      if (r.imagenes.sin && btn) return { texto: I18N.t("app.planoCardHtml.cp_crear_imagenes"), coste: costeDeTexto(btn.textContent), falta: "", accion: () => btn.click() };
-      if (estado.hechos.imagenes) return continuarA("imagenes");
+      if (r.imagenes.sin && btn) return { texto: I18N.t("app.planoCardHtml.cp_crear_imagenes"), coste: costeDeTexto(btn.textContent), falta: "", accion: () => btn.click(), gasta: true };
+      // 1.35.1: la pantalla ya enseña todas las imágenes pero el estado del servidor es de antes de terminar el lote: se vuelve a pedir (antes el botón se quedaba parado).
+      if (!estado.hechos.imagenes) await recargarEstado();
+      if (estado?.hechos?.imagenes) return continuarA("imagenes");
       return falta(I18N.t("app.planoCardHtml.cp_falta_imagenes_hechas"));
     }
     if (ui.paso === "audio") {
@@ -543,13 +549,13 @@ const CinePasos = (() => {
       if (!pend) return continuarA("audio");
       let coste = null;
       try { const e = await api(`${base()}/voces/estimar`, json("POST", { seleccion: null })); coste = e.n ? e.coste_total : 0; } catch (err) { coste = null; }
-      return { texto: I18N.t("app.planoCardHtml.cp_crear_audios"), coste, falta: "", accion: () => crearAudios() };
+      return { texto: I18N.t("app.planoCardHtml.cp_crear_audios"), coste, falta: "", accion: () => crearAudios(), gasta: true };
     }
     if (ui.paso === "video") {
       if (!r.imagenes.ok) return falta(I18N.t("app.planoCardHtml.cp_falta_imagenes"));
       let plan = null;
       try { plan = await planVideos(); } catch (err) { return falta(err.message); }
-      if (plan.n) return { texto: I18N.t("app.planoCardHtml.cp_generar_videos"), coste: plan.coste_total, falta: "", accion: () => generarVideos() };
+      if (plan.n) return { texto: I18N.t("app.planoCardHtml.cp_generar_videos"), coste: plan.coste_total, falta: "", accion: () => generarVideos(), gasta: true };
       if (estado.hechos.video) return continuarA("video");
       const nBloq = (plan.bloqueados || []).length;
       const nSinAccion = (plan.saltados || []).filter((x) => /sin movimiento_video/.test(x.motivo || "")).length;
@@ -561,12 +567,25 @@ const CinePasos = (() => {
     return { texto: I18N.t("app.planoCardHtml.cp_llevar_a_montaje"), coste: 0, falta: "", accion: () => Dialogos.enviarAMontaje(cineProyecto) };
   }
 
+  // 1.35.1: con los recursos resueltos en la pantalla, un solo botón: guarda el storyboard (clic explícito, se avisa del archivo) y abre Imágenes.
+  function guardarYContinuar(prefijo, guardar) {
+    const pendientes = resolRecPendientes(prefijo);
+    if (pendientes) return { texto: I18N.t("app.planoCardHtml.cp_continuar", { siguiente: nombrePaso("imagenes") }), coste: null, falta: I18N.t("app.planoCardHtml.cp_falta_recursos", { n: pendientes }), accion: null };
+    return { texto: I18N.t("app.planoCardHtml.cp_continuar", { siguiente: nombrePaso("imagenes") }), coste: null, falta: "", continuar: true,
+      nota: I18N.t("app.planoCardHtml.cp_nota_se_guarda", { archivo: `${cineProyecto}_cine.json` }),
+      accion: async () => { if (!(await guardar())) return; await recargarEstado(); irAPaso("imagenes"); } };
+  }
+
   function textoBase() {
     return { storyboard: I18N.t("app.planoCardHtml.cp_crear_storyboard"), imagenes: I18N.t("app.planoCardHtml.cp_crear_imagenes"), audio: I18N.t("app.planoCardHtml.cp_crear_audios"),
       video: I18N.t("app.planoCardHtml.cp_generar_videos"), montaje: I18N.t("app.planoCardHtml.cp_llevar_a_montaje") }[ui.paso];
   }
 
   let accionPrincipal = null;
+  // 1.35.1 (gasto sin querer): el botón principal es el mismo para «Guardar», «Continuar» y «Crear imágenes». Cuando pasa a una acción que
+  // gasta, queda desactivado un instante: un doble clic sobre «Guardar storyboard» o «Continuar» nunca llega a la acción de pago.
+  const ARMAR_PRINCIPAL_MS = 900;
+  let accionArmada = "", temporizadorArmar = null;
   async function refrescarPrincipal() {
     const boton = document.getElementById("cp-principal");
     if (!boton) return;
@@ -582,12 +601,25 @@ const CinePasos = (() => {
     delete boton.dataset.calculando;
     accionPrincipal = d.accion;
     boton.disabled = !d.accion;
+    const firma = d.gasta ? `${cineProyecto}·${ui.paso}·${d.texto}` : "";
+    if (!firma) { accionArmada = ""; delete boton.dataset.armando; }
+    else if (d.accion && firma !== accionArmada) {
+      boton.disabled = true;
+      boton.dataset.armando = "1";
+      clearTimeout(temporizadorArmar);
+      temporizadorArmar = setTimeout(() => {
+        if (boton.dataset.armando !== "1" || boton.dataset.calculando) return;
+        accionArmada = firma;
+        delete boton.dataset.armando;
+        boton.disabled = false;
+      }, ARMAR_PRINCIPAL_MS);
+    }
     boton.textContent = d.coste == null ? d.texto : (d.coste > 0 ? `${d.texto} · ≈ ${usd(d.coste)}` : `${d.texto} · ${I18N.t("app.planoCardHtml.cp_gratis")}`);
     boton.classList.toggle("btn-gasto", d.coste != null && d.coste > 0);
     boton.classList.toggle("cp-continuar", !!d.continuar);
     const falta = document.getElementById("cp-falta");
-    falta.textContent = d.accion ? "" : d.falta;
-    falta.classList.toggle("hidden", !!d.accion || !d.falta);
+    falta.textContent = d.accion ? (d.nota || "") : d.falta;
+    falta.classList.toggle("hidden", !falta.textContent);
   }
 
   async function ejecutarPrincipal() {
@@ -613,7 +645,7 @@ const CinePasos = (() => {
   }
   async function planVideos() {
     const o = opcionesVideoPorDefecto();
-    return api(`${base()}/animar-todo/plan`, json("POST", { seleccion: null, mudo: false, modelo: o.modelo, duracion: "voz", resolucion: o.resolucion }));
+    return api(`${base()}/animar-todo/plan`, json("POST", { seleccion: null, mudo: false, modelo: o.modelo, duracion: "voz", resolucion: o.resolucion, camara_auto: true }));
   }
   async function generarVideos() {
     const o = await panelAnimar(null, true, I18N.t("app.planoCardHtml.cp_generar_videos"));
@@ -653,13 +685,32 @@ const CinePasos = (() => {
         if (proyecto !== cineProyecto) return;
         Object.assign(ui, { paso: d.paso, modelos: d.modelos || {}, formato: d.formato || "normal", idioma: d.idioma || "auto" });
       } catch (e) { /* proyecto sin datos: empieza por el storyboard */ }
-    } else if (!hayProyecto()) { proyectoCargado = null; estado = null; storyboardAbierto = null; }
+    } else if (!hayProyecto()) { proyectoCargado = null; estado = null; storyboardAbierto = null; ui.paso = "storyboard"; }   // «_sueltos»: formulario de plano único + galería, nunca el paso del proyecto anterior
     const proyectoAhora = cineProyecto;
     await recargarEstado();
     if (proyectoAhora !== cineProyecto) return;
+    empezarPorElGuion();
     aplicarPaso();
   }
 
-  return { montar, alPintarGaleria, irAPaso, modeloVideoDefecto, recargarEstado, estado: () => ({ ...ui }), pasos: PASOS };
+  // 1.35.1: un proyecto sin storyboard SIEMPRE empieza por el guion. «JSON (avanzado)» se abre cuando ya hay algo que ver y editar: nunca
+  // un JSON vacío pidiendo que se pegue (aunque la última pestaña usada fuera esa).
+  function empezarPorElGuion() {
+    const pestana = document.querySelector('.modo-toggle .tab-btn[data-modo="storyboard"]');
+    if (!pestana || cineProyecto === "_sueltos") return;
+    const sinStoryboard = !hayProyecto() || (!!estado && !estado.total);
+    pestana.disabled = sinStoryboard;
+    pestana.title = sinStoryboard ? I18N.t("app.planoCardHtml.cp_json_despues") : "";
+    if (!sinStoryboard || cineModo !== "storyboard") return;
+    cineModo = "guion";
+    document.querySelectorAll(".modo-toggle .tab-btn").forEach((b) => b.classList.toggle("active", b.dataset.modo === "guion"));
+    fijarRutaDe("cine", ["cine", cineModo, cineProyecto], { reemplazar: true });
+    renderPanelCine();
+  }
+
+  let temporizadorRefrescar = null;
+  const refrescarPronto = () => { clearTimeout(temporizadorRefrescar); temporizadorRefrescar = setTimeout(refrescarPrincipal, 120); };
+
+  return { montar, alPintarGaleria, irAPaso, modeloVideoDefecto, recargarEstado, refrescarPrincipal: refrescarPronto, estado: () => ({ ...ui }), pasos: PASOS };
 })();
 window.CinePasos = CinePasos;

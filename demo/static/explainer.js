@@ -192,7 +192,7 @@ const Explainer = (() => {
               (opciones.imagen_modelos || []).map((m) => opt(m.id, `${m.nombre} · $${Number(m.coste).toFixed(3)}`, e.imagen_modelo || "")).join("")}</select></div>
           <div><label>${I18N.t("explainer.video_modelo")}</label>
             <select data-campo="video_modelo">${opt("", I18N.t("explainer.como_el_explainer"), e.video_modelo || "")}${
-              opciones.video_modelos.map((m) => opt(m.id, m.id, e.video_modelo || "")).join("")}</select></div>
+              opciones.video_modelos.map((m) => opt(m.id, m.nombre || m.id, e.video_modelo || "")).join("")}</select></div>
           <div><label>${I18N.t("explainer.estilo_visual")}</label>
             <select data-campo="estilo_visual">${opt("", I18N.t("explainer.como_el_explainer"), e.estilo_visual || "")}${
               opciones.estilos.map((x) => opt(x, I18N.t(`explainer.estilo_${x}`), e.estilo_visual || "")).join("")}</select></div>
@@ -204,7 +204,7 @@ const Explainer = (() => {
             <select data-campo="voz_modelo">${opt("", I18N.t("explainer.como_el_explainer"), e.voz ? e.voz.modelo : "")}${
               opciones.voces.map((v) => opt(v.id, v.nombre, e.voz ? e.voz.modelo : "")).join("")}</select></div>
           <div><label>${I18N.t("explainer.voz")}</label>
-            <select data-campo="voz_voz" ${e.voz ? "" : "disabled"}>${modeloVoz.voces.map((x) => opt(x, x, voz.voz)).join("")}</select></div>
+            <select data-campo="voz_voz">${modeloVoz.voces.map((x) => opt(x, x, voz.voz)).join("")}</select></div>
           <div><label>${I18N.t("explainer.velocidad")}</label>
             ${Velocidad.campo({ "data-campo": "voz_velocidad" }, voz.velocidad, !e.voz)}</div>
         </div>
@@ -336,7 +336,7 @@ const Explainer = (() => {
             <div><label>${I18N.t("explainer.animacion")}</label>
               <select id="ex-animacion">${opciones.animaciones.map((m) => opt(m, I18N.t(`explainer.anim_${m}`), a.animacion)).join("")}</select></div>
             <div><label>${I18N.t("explainer.video_modelo")}</label>
-              <select id="ex-video-modelo">${opciones.video_modelos.map((m) => opt(m.id, m.id, a.video_modelo)).join("")}</select></div>
+              <select id="ex-video-modelo">${opciones.video_modelos.map((m) => opt(m.id, m.nombre || m.id, a.video_modelo)).join("")}</select></div>
             <div><label>${I18N.t("explainer.lipsync_modelo")}</label>
               <select id="ex-lipsync-modelo">${(opciones.lipsync_modelos || []).map((m) => opt(m.id, m.nombre, a.lipsync_modelo)).join("")}</select></div>
           </div>
@@ -539,11 +539,14 @@ const Explainer = (() => {
     raiz.querySelectorAll(".ex-escena textarea, .ex-escena select, .ex-escena input").forEach((c) => c.addEventListener("change", async () => {
       try { await guardar({ repintar: true }); } catch (err) { msg(err.message, true); }
     }));
+    Voz.selector($("#ex-voz-modelo"), $("#ex-voz"), { actual: actual.voz });
     Voz.muestraEn($("#ex-voz-modelo"), $("#ex-voz"), { idioma: actual.idioma });
     // Voz propia de cada escena: «Escuchar» solo cuando la escena tiene motor propio (si no, usa la del Explainer).
     raiz.querySelectorAll(".ex-escena").forEach((n) => {
       const m = n.querySelector('[data-campo="voz_modelo"]');
       const v = n.querySelector('[data-campo="voz_voz"]');
+      const suya = actual.escenas.find((x) => x.id === n.dataset.id)?.voz;
+      if (m && v) Voz.selector(m, v, { actual: suya || { modelo: actual.voz.modelo, voz: actual.voz.voz } });
       if (m && v && m.value) Voz.muestraEn(m, v, { idioma: actual.idioma });
     });
     $("#ex-plan").addEventListener("click", escribirGuion);

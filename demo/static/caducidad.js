@@ -14,7 +14,7 @@
       const r = await fetch("/api/licencia");
       if (!r.ok) return;
       const d = await r.json();
-      if (!d.valida || d.dias_restantes == null || d.dias_restantes > AVISAR_DESDE_DIAS) {
+      if (d.tienda_store || !d.valida || d.dias_restantes == null || d.dias_restantes > AVISAR_DESDE_DIAS) {   // Store: sin «Renovar»
         chip.classList.add("hidden");
         return;
       }

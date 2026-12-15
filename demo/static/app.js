@@ -101,6 +101,12 @@ const PRECIOS_VIDEO = {
   "kling-o3-pro": 0.112,
   "kling-o3-pro-audio": 0.14,
   "kling-4": { "720p": 0.157, "1080p": 0.235, "4k": 0.549 },
+  "flux-3-i2v": { "720p": 0.17, "1080p": 0.29, "1440p": 0.32, "2160p": 0.47 },
+  "flux-3-t2v": { "720p": 0.17, "1080p": 0.29, "1440p": 0.32, "2160p": 0.47 },
+  "flux-3-draft-i2v": { "720p": 0.06 },
+  "flux-3-draft-t2v": { "720p": 0.06 },
+  "happy-wan-i2v": { "480p": 0.05, "720p": 0.10, "1080p": 0.20 },
+  "happy-wan-t2v": { "480p": 0.05, "720p": 0.10, "1080p": 0.20 },
   // alibaba/happy-horse/v1.1/image-to-video -- precio fijo por segundo pero
   // depende de la resolucion (no de tokens), por eso es objeto como Seedance
   // y no numero simple como Kling. No admite "480p".
@@ -122,6 +128,9 @@ const PRECIOS_VIDEO = {
   "h3-max-turbo": { "480p": 0.025, "768p": 0.04, "1080p": 0.08 },
   "pixverse-v6": { "360p": 0.025, "540p": 0.035, "720p": 0.045, "1080p": 0.09 },
   "gemini-omni-flash-1.1": { "360p": 0.03, "720p": 0.10, "1080p": 0.15 },
+  // Veo 3.1 por fal (mismos números que costes.py): $/s sin audio y con audio; solo 4, 6 u 8 s.
+  "veo-3.1-fast": { "720p": 0.10, "1080p": 0.10, "4k": 0.30 }, "veo-3.1-fast-audio": { "720p": 0.15, "1080p": 0.15, "4k": 0.35 },
+  "veo-3.1": { "720p": 0.20, "1080p": 0.20, "4k": 0.40 }, "veo-3.1-audio": { "720p": 0.40, "1080p": 0.40, "4k": 0.60 },
   // alibaba/wan-3.0(-prime)/(image|reference)-to-video -- a diferencia de
   // Seedance, Wan NO bloquea imagenes de referencia con caras generadas por
   // IA, asi que es la opcion recomendada para animar planos CON personajes
@@ -130,6 +139,13 @@ const PRECIOS_VIDEO = {
   "wan-3-ref": { "480p": 0.05, "720p": 0.10, "1080p": 0.20 },
   "wan-3-prime-i2v": { "480p": 0.068, "720p": 0.14, "1080p": 0.28 },
   "wan-3-prime-ref": { "480p": 0.068, "720p": 0.14, "1080p": 0.28 },
+  // Vivix W1.2 (experimental, con tu key): precios de oferta publicados el 5-dic-2026 (mismos números que core/vivix.py).
+  "vivix-w1": { "720p": 0.005, "1080p": 0.01, "1440p": 0.015 },
+  "vivix-w1-fast": { "720p": 0.016, "1080p": 0.03, "1440p": 0.045 },
+  "vivix-w1-ultrafast": { "720p": 0.028, "1080p": 0.04, "1440p": 0.06 },
+  // MAGI-2 (Sand.ai) por Higgsfield: tarifa pública hasta que haya generaciones reales (core/magi2.py).
+  "magi-2": { "1080p": 0.08 }, "magi-2-mudo": { "1080p": 0.08 }, "magi-2-hf": { "1080p": 0.08 }, "magi-2-hf-mudo": { "1080p": 0.08 },
+  "happyhorse-1.1-ws": { "480p": 0.07, "720p": 0.14, "1080p": 0.18 }, "happywan-ws": { "480p": 0.05, "720p": 0.10, "1080p": 0.20 },
 };
 
 // Modelos que facturan por TOKENS en ByteDance directo, sin formula publica
@@ -166,7 +182,21 @@ const NOMBRES_MODELO_VIDEO = {
   "h3-max-turbo": "MiniMax H3 Max Turbo",
   "pixverse-v6": "PixVerse V6",
   "gemini-omni-flash-1.1": "Gemini Omni Flash 1.1",
+  "veo-3.1-fast": I18N.t("app.NOMBRES_MODELO_VIDEO.veo_fast_mudo"),
+  "veo-3.1-fast-audio": I18N.t("app.NOMBRES_MODELO_VIDEO.veo_fast_audio"),
+  "veo-3.1": I18N.t("app.NOMBRES_MODELO_VIDEO.veo_mudo"),
+  "veo-3.1-audio": I18N.t("app.NOMBRES_MODELO_VIDEO.veo_audio"),
   "kling-4": "Kling 4.0 (fal)",
+  "magi-2": I18N.t("app.NOMBRES_MODELO_VIDEO.magi_2_ws"), "magi-2-mudo": I18N.t("app.NOMBRES_MODELO_VIDEO.magi_2_ws_mudo"),
+  "magi-2-hf": I18N.t("app.NOMBRES_MODELO_VIDEO.magi_2"), "magi-2-hf-mudo": I18N.t("app.NOMBRES_MODELO_VIDEO.magi_2_mudo"),
+  "happyhorse-1.1-ws": "HappyHorse 1.1 (WaveSpeed)", "happywan-ws": "HappyWan (WaveSpeed)",
+  "vivix-w1": "Vivix W1 (experimental)", "vivix-w1-fast": "Vivix W1 Fast (experimental)", "vivix-w1-ultrafast": "Vivix W1 UltraFast (experimental)",
+  "flux-3-i2v": "FLUX 3 · I2V",
+  "flux-3-t2v": "FLUX 3 · T2V",
+  "flux-3-draft-i2v": "FLUX 3 Draft · I2V",
+  "flux-3-draft-t2v": "FLUX 3 Draft · T2V",
+  "happy-wan-i2v": "HappyWan · I2V",
+  "happy-wan-t2v": "HappyWan · T2V",
   "kling-v3-turbo-std": I18N.t("app.NOMBRES_MODELO_VIDEO.kling_3_0_turbo_standard"),
   "kling-v3-turbo-pro": I18N.t("app.NOMBRES_MODELO_VIDEO.kling_3_0_turbo_pro"),
   "kling-o3-pro": I18N.t("app.NOMBRES_MODELO_VIDEO.kling_o3_pro_sin_audio"),
@@ -206,6 +236,13 @@ const ETIQUETAS_MODELO_VIDEO = {
   "h3-max-turbo": I18N.t("app.ETIQUETAS_MODELO_VIDEO.h3_max_turbo"),
   "pixverse-v6": I18N.t("app.ETIQUETAS_MODELO_VIDEO.pixverse_v6"),
   "gemini-omni-flash-1.1": I18N.t("app.ETIQUETAS_MODELO_VIDEO.gemini_omni_flash_1_1"),
+  "veo-3.1-fast": I18N.t("app.ETIQUETAS_MODELO_VIDEO.veo_3_1_fast"),
+  "veo-3.1-fast-audio": I18N.t("app.ETIQUETAS_MODELO_VIDEO.veo_3_1_fast_audio"),
+  "veo-3.1": I18N.t("app.ETIQUETAS_MODELO_VIDEO.veo_3_1"),
+  "veo-3.1-audio": I18N.t("app.ETIQUETAS_MODELO_VIDEO.veo_3_1_audio"),
+  "vivix-w1": I18N.t("app.ETIQUETAS_MODELO_VIDEO.vivix_w1"),
+  "vivix-w1-fast": I18N.t("app.ETIQUETAS_MODELO_VIDEO.vivix_w1_fast"),
+  "vivix-w1-ultrafast": I18N.t("app.ETIQUETAS_MODELO_VIDEO.vivix_w1_ultrafast"),
   "seedance-2-fast-ref": I18N.t("app.ETIQUETAS_MODELO_VIDEO.seedance_2_fast_ref_acepta"),
   "seedance-2-ref": I18N.t("app.ETIQUETAS_MODELO_VIDEO.seedance_2_ref_acepta_caras"),
   "wan-3-i2v": I18N.t("app.ETIQUETAS_MODELO_VIDEO.wan_3_i2v_acepta_caras"),
@@ -239,6 +276,10 @@ const HG_SLUGS_VIDEO_CINE = [
   "kling-video/v4.0/reference-to-video",
   "kling-video/o3/image-reference",
   "kling-video/v3.0-turbo/image-to-video",
+  "alibaba/happy-wan/image-to-video",        // 1.36.7: HappyWan y HappyWan Prime
+  "alibaba/happy-wan/reference-to-video",
+  "alibaba/happy-wan-prime/image-to-video",
+  "alibaba/happy-wan-prime/reference-to-video",
 ];
 
 // 1.33.4: estos modelos de Higgsfield son el MISMO que uno de fal que ya sale en el desplegable (el proveedor lo elige la app, con respaldo si falla).
@@ -365,7 +406,7 @@ function leerCosteReal(input) {
 let falSinSaldo = false;   // 1.33.4: si se sabe que fal no tiene saldo, el modelo por defecto sale de otro proveedor con saldo
 // ¿El modelo solo se puede pedir a fal (sin equivalente en otro proveedor)? Con fal sin saldo, los selectores lo avisan ANTES de pulsar.
 function modeloEsSoloFal(v) {
-  if (!v || esModeloHiggsfield(v) || FAL_CON_PROVEEDOR_AUTO.includes(v) || v === MODELO_SEEDREAM_ID || MODELOS_VIDEO_BYTEDANCE.includes(v) || /^dola-seedream/.test(v)) return false;
+  if (!v || esModeloHiggsfield(v) || FAL_CON_PROVEEDOR_AUTO.includes(v) || v === MODELO_SEEDREAM_ID || MODELOS_VIDEO_BYTEDANCE.includes(v) || /^dola-seedream/.test(v) || /^vivix-/.test(v)) return false;
   if (/^openai\/gpt-image-2\.5\/(flare|sunburst)/.test(v)) return false;     // Flare/Sunburst 2.5 tienen respaldo en Higgsfield
   return PRECIOS_VIDEO[v] !== undefined || v.startsWith("fal-ai/") || v.startsWith("openai/") || v === MODELO_BARATO_ID || v === MODELO_PRO_ID;
 }
@@ -462,7 +503,7 @@ function hgOpcionCineHtml(slug, seleccionActual) {
 }
 
 // Selector de modelo de IMAGEN de Cine: los de siempre + grupo Higgsfield.
-function opcionesModeloImagenCineHtml(seleccionActual = MODELO_BARATO_ID) {
+function opcionesModeloImagenCineHtml(seleccionActual = MODELO_SEEDREAM_ID) {
   if (seleccionActual === MODELO_BARATO_ID && falSinSaldo && hgEstadoCine.configurada) seleccionActual = MODELO_SEEDREAM_ID;   // el automático lo manda a Higgsfield
   const hg = hgSlugsSinDuplicados(hgEstadoCine.modelos_imagen || []).map((s) => hgOpcionCineHtml(s, seleccionActual)).join("");
   return opcionesModeloImagenHtml(seleccionActual) + (hg ? `<optgroup label="${I18N.t("app.opcionesModeloImagenCineHtml.higgsfield")}">${hg}</optgroup>` : "");
@@ -676,6 +717,10 @@ const MODELO_SEEDREAM_BYTEPLUS_ID = "dola-seedream-5-0-pro-260628";
 const MODELO_FLUX2_FLASH_ID = "fal-ai/flux-2/flash";
 const PRECIO_IMAGEN_FLUX2_FLASH = 0.01;
 const PRECIO_FLUX2_POR_REF = 0.005;
+// Kling Image 4.0 (fal): precio a 2K más cada referencia, como costes.py.
+const MODELO_KLING_IMAGEN_ID = "kling/v4/text-to-image";
+const PRECIO_IMAGEN_KLING = 0.063;
+const PRECIO_KLING_IMAGEN_POR_REF = 0.003;
 
 // Precio de un modelo de imagen por su id -- unico lugar donde vive esta
 // tabla en el frontend, para no repetir el if/else en cada sitio que
@@ -691,6 +736,7 @@ function precioModeloImagen(modeloId, nRefs = 0, proporcion = null) {
   if (modeloId === MODELO_BARATO_ID) return PRECIO_IMAGEN_BARATO;
   if (modeloId === MODELO_FLUX2_FLASH_ID) return Math.round((PRECIO_IMAGEN_FLUX2_FLASH + PRECIO_FLUX2_POR_REF * Math.min(Math.max(nRefs, 0), 4)) * 10000) / 10000;
   if (modeloId === MODELO_SEEDREAM_ID) return PRECIO_IMAGEN_SEEDREAM;
+  if (modeloId === MODELO_KLING_IMAGEN_ID) return Math.round((PRECIO_IMAGEN_KLING + PRECIO_KLING_IMAGEN_POR_REF * Math.min(Math.max(nRefs, 0), 10)) * 10000) / 10000;
   if (modeloId === MODELO_SEEDREAM_BYTEPLUS_ID) return PRECIO_IMAGEN_SEEDREAM_BYTEPLUS;
   // Higgsfield: coste estimado (medido o extrapolado); null = desconocido.
   if (esModeloImagenHiggsfield(modeloId)) return hgCostesCine.get(modeloId)?.coste ?? null;
@@ -713,6 +759,7 @@ function etiquetaModeloImagen(modeloId) {
   if (esGptImage(modeloId)) return tituloGptImage(modeloId);
   if (modeloId === MODELO_BARATO_ID) return I18N.t("app.etiquetaModeloImagen.nano_banana_normal");
   if (modeloId === MODELO_FLUX2_FLASH_ID) return "FLUX.2 Flash";
+  if (modeloId === MODELO_KLING_IMAGEN_ID) return "Kling Image 4.0";
   if (modeloId === MODELO_SEEDREAM_ID) return I18N.t("app.etiquetaModeloImagen.seedream_5_0_pro");
   if (modeloId === MODELO_SEEDREAM_BYTEPLUS_ID) return I18N.t("app.etiquetaModeloImagen.seedream_5_0_pro_bytedance");
   if (esModeloImagenHiggsfield(modeloId)) return I18N.t("app.etiquetaModeloImagen.higgsfield", { v: hgModeloRegistro(modeloId)?.titulo || modeloId, v2: hgCostesCine.get(modeloId)?.texto || I18N.t("app.etiquetaModeloImagen.coste_desconocido") });
@@ -744,19 +791,21 @@ function datosModeloImagen(id) {
     });
   }
   if (id === MODELO_FLUX2_FLASH_ID) return datosOpcion({ nombre: "FLUX.2 Flash", desc: I18N.t("app.datosModeloImagen.flux2_flash_desc", { porRef: fmtUsdPrecio(PRECIO_FLUX2_POR_REF) }), precio: `${fmtUsdPrecio(PRECIO_IMAGEN_FLUX2_FLASH)}/img`, real: true, etiquetas: ["fal", I18N.t("app.datosModeloImagen.estimado")] });
+  if (id === MODELO_KLING_IMAGEN_ID) return datosOpcion({ nombre: "Kling Image 4.0", desc: I18N.t("app.datosModeloImagen.kling_imagen_desc", { porRef: fmtUsdPrecio(PRECIO_KLING_IMAGEN_POR_REF) }), precio: `${fmtUsdPrecio(PRECIO_IMAGEN_KLING)}/img`, real: true, etiquetas: ["fal"] });
   if (id === MODELO_BARATO_ID) return datosOpcion({ nombre: I18N.t("app.datosModeloImagen.normal"), desc: I18N.t("app.datosModeloImagen.nano_banana_el_mas_barato"), precio: I18N.t("app.datosModeloImagen.img", { PRECIO_IMAGEN_BARATO: PRECIO_IMAGEN_BARATO }), real: true, etiquetas: ["fal"] });
   if (id === MODELO_SEEDREAM_ID) return datosOpcion({ nombre: I18N.t("app.datosModeloImagen.seedream_5_0_pro"), desc: I18N.t("app.datosModeloImagen.calidad_intermedia"), precio: I18N.t("app.datosModeloImagen.img_2", { PRECIO_IMAGEN_SEEDREAM: PRECIO_IMAGEN_SEEDREAM }), real: true, etiquetas: [etiquetaProveedorDe(id, "fal")] });
   if (id === MODELO_SEEDREAM_BYTEPLUS_ID) return datosOpcion({ nombre: I18N.t("app.datosModeloImagen.seedream_5_0_pro"), desc: I18N.t("app.datosModeloImagen.directo_por_bytedance_sin_recargo"), precio: I18N.t("app.datosModeloImagen.img_3", { PRECIO_IMAGEN_SEEDREAM_BYTEPLUS: PRECIO_IMAGEN_SEEDREAM_BYTEPLUS }), real: true, etiquetas: [I18N.t("app.datosModeloImagen.bytedance")] });
   return datosOpcion({ nombre: I18N.t("app.datosModeloImagen.pro"), desc: I18N.t("app.datosModeloImagen.nano_banana_pro_el_de"), precio: I18N.t("app.datosModeloImagen.img_4", { PRECIO_IMAGEN_PRO: PRECIO_IMAGEN_PRO }), real: true, etiquetas: ["fal"] });
 }
 
-function opcionesModeloImagenHtml(seleccionActual = MODELO_BARATO_ID) {
+function opcionesModeloImagenHtml(seleccionActual = MODELO_SEEDREAM_ID) {
   const sel = (id) => (id === seleccionActual ? "selected" : "");
   const html = `
     <option value="${MODELO_FLUX2_FLASH_ID}" ${sel(MODELO_FLUX2_FLASH_ID)} ${datosModeloImagen(MODELO_FLUX2_FLASH_ID)}>${I18N.t("app.opcionesModeloImagenHtml.flux2_flash_img", { precio: fmtUsdPrecio(PRECIO_IMAGEN_FLUX2_FLASH) })}</option>
     <option value="${MODELO_BARATO_ID}" ${sel(MODELO_BARATO_ID)} ${datosModeloImagen(MODELO_BARATO_ID)}>${I18N.t("app.opcionesModeloImagenHtml.normal_img", { PRECIO_IMAGEN_BARATO: PRECIO_IMAGEN_BARATO })}</option>
     <option value="${MODELO_SEEDREAM_ID}" ${sel(MODELO_SEEDREAM_ID)} ${datosModeloImagen(MODELO_SEEDREAM_ID)}>${I18N.t("app.opcionesModeloImagenHtml.seedream_5_0_pro_img", { PRECIO_IMAGEN_SEEDREAM: PRECIO_IMAGEN_SEEDREAM })}</option>
     ${seleccionActual === MODELO_SEEDREAM_BYTEPLUS_ID ? `<option value="${MODELO_SEEDREAM_BYTEPLUS_ID}" selected ${datosModeloImagen(MODELO_SEEDREAM_BYTEPLUS_ID)}>${I18N.t("app.opcionesModeloImagenHtml.seedream_5_0_pro_bytedance", { PRECIO_IMAGEN_SEEDREAM_BYTEPLUS: PRECIO_IMAGEN_SEEDREAM_BYTEPLUS })}</option>` : ""}
+    <option value="${MODELO_KLING_IMAGEN_ID}" ${sel(MODELO_KLING_IMAGEN_ID)} ${datosModeloImagen(MODELO_KLING_IMAGEN_ID)}>${I18N.t("app.opcionesModeloImagenHtml.kling_imagen_img", { precio: fmtUsdPrecio(PRECIO_IMAGEN_KLING) })}</option>
     <option value="${MODELO_PRO_ID}" ${sel(MODELO_PRO_ID)} ${datosModeloImagen(MODELO_PRO_ID)}>${I18N.t("app.opcionesModeloImagenHtml.pro_img", { PRECIO_IMAGEN_PRO: PRECIO_IMAGEN_PRO })}</option>
     ${opcionesGptImageHtml(seleccionActual)}`;
   return agruparOpcionesHtml("imagen", html);
@@ -779,7 +828,7 @@ const GPT_25_PRECIOS = {
   "4:3": [0.00402, 0.00903, 0.03612], "3:4": [0.00474, 0.01029, 0.04116], "3:2": [0.00588, 0.01317, 0.05268], "2:3": [0.00474, 0.01029, 0.04116],
 };
 const GPT_26_PRECIOS = {
-  "16:9": [0.01851, 0.03138, 0.03945], "9:16": [0.01992, 0.03396, 0.04116], "1:1": [0.02469, 0.04347, 0.05268],
+  "16:9": [0.01851, 0.03138, 0.03945], "9:16": [0.01851, 0.03138, 0.03945], "1:1": [0.02469, 0.04347, 0.05268],
   "4:3": [0.01689, 0.02979, 0.03612], "3:4": [0.01992, 0.03396, 0.04116], "3:2": [0.02469, 0.04347, 0.05268], "2:3": [0.01992, 0.03396, 0.04116],
 };
 const GPT_IMAGE = {
@@ -856,7 +905,7 @@ function opcionesGptImageHtml(seleccionActual) {
 
 // Maximo de imagenes de referencia de un modelo de imagen (null = sin limite
 // documentado). Mismos datos que app.max_referencias_imagen (un test lo comprueba).
-const MAX_REFS_MODELO_IMAGEN = { [MODELO_PRO_ID]: 14, [MODELO_SEEDREAM_ID]: 10, "alibaba/qwen-image-3/edit": 3, [MODELO_FLUX2_FLASH_ID]: 4 };
+const MAX_REFS_MODELO_IMAGEN = { [MODELO_PRO_ID]: 14, [MODELO_SEEDREAM_ID]: 10, "alibaba/qwen-image-3/edit": 3, [MODELO_FLUX2_FLASH_ID]: 4, "kling/v4/text-to-image": 10 };
 function maxRefsModeloImagen(id) {
   if (esGptImage(id)) return GPT_IMAGE[gptSeparar(id).base].maxRefs;
   return MAX_REFS_MODELO_IMAGEN[id] ?? null;
@@ -978,12 +1027,12 @@ function planosGaleria(claves = null, escenaId = null) {
 const N_REFS_PERSONAJE = 1;
 const N_REFS_UBICACION = 1;
 const N_REFS_PROP = 1;
-const COSTE_CREAR_PERSONAJE = N_REFS_PERSONAJE * PRECIO_IMAGEN_BARATO;
-const COSTE_CREAR_UBICACION = N_REFS_UBICACION * PRECIO_IMAGEN_BARATO;
+const COSTE_CREAR_PERSONAJE = N_REFS_PERSONAJE * PRECIO_IMAGEN_SEEDREAM;
+const COSTE_CREAR_UBICACION = N_REFS_UBICACION * PRECIO_IMAGEN_SEEDREAM;
 // Regenerar las referencias de un personaje/ubicacion/prop: el backend usa sus
 // valores por defecto (1 referencia con el modelo barato).
-const COSTE_REGENERAR_ELEMENTO = PRECIO_IMAGEN_BARATO;
-const COSTE_CREAR_PROP = N_REFS_PROP * PRECIO_IMAGEN_BARATO;
+const COSTE_REGENERAR_ELEMENTO = PRECIO_IMAGEN_SEEDREAM;
+const COSTE_CREAR_PROP = N_REFS_PROP * PRECIO_IMAGEN_SEEDREAM;
 
 function fmtUsd(valor) {
   // Por debajo de un centimo (GPT Image low) tres decimales, nunca "$0.00".
@@ -1010,14 +1059,16 @@ async function cargarUmbralConfirmacion() {
 }
 cargarUmbralConfirmacion();
 
-async function confirmarGasto(mensaje, coste, proveedor = null) {
+// `lote`: cuántos elementos se generan de una vez. Un lote (más de uno) se confirma SIEMPRE, aunque quede bajo el umbral (1.35.1).
+async function confirmarGasto(mensaje, coste, proveedor = null, { lote = 0 } = {}) {
   const conocido = typeof coste === "number" && Number.isFinite(coste);
   // 1.0.14: en los lotes, si el coste supera el saldo conocido del proveedor,
   // se avisa siempre (aunque este por debajo del umbral de confirmacion).
   const aviso = proveedor && conocido ? await avisoSaldo(proveedor, coste) : "";
-  if (aviso) return confirmarAccion(`${mensaje}\n\n${aviso}`);
-  if (conocido && coste <= umbralConfirmacion) return true;
-  return confirmarAccion(conocido ? mensaje : I18N.t("app.confirmarGasto.coste_desconocido_no_se_puede", { mensaje: mensaje }));
+  const gasto = { tipo: "gasto" };
+  if (aviso) return confirmarAccion(`${mensaje}\n\n${aviso}`, gasto);
+  if (conocido && coste <= umbralConfirmacion && !(lote > 1)) return true;
+  return confirmarAccion(conocido ? mensaje : I18N.t("app.confirmarGasto.coste_desconocido_no_se_puede", { mensaje: mensaje }), gasto);
 }
 
 // ── Saldo de los proveedores (1.0.14, GET /api/saldos) ──────────────────────
@@ -1028,6 +1079,7 @@ function proveedorDeModelo(modelo) {
   if (MODELOS_VIDEO_BYTEDANCE.includes(modelo) || /^dola-seedream/.test(modelo)) return "byteplus";
   if (/^(openai|fal-ai|bytedance\/seedream)\//.test(modelo)) return "fal";
   if (esModeloHiggsfield(modelo)) return "higgsfield";
+  if (/^vivix-/.test(modelo)) return "vivix";
   return "fal";
 }
 
@@ -1181,7 +1233,7 @@ async function calcularFaltantesYCoste(secuencia) {
     faltantes.personajes_faltantes.length * COSTE_CREAR_PERSONAJE +
     faltantes.ubicaciones_faltantes.length * COSTE_CREAR_UBICACION +
     faltantes.props_faltantes.length * COSTE_CREAR_PROP;
-  const costePlanos = resumen.totalPlanos * PRECIO_IMAGEN_BARATO;
+  const costePlanos = resumen.totalPlanos * PRECIO_IMAGEN_SEEDREAM;
 
   return {
     resumen, faltantes,
@@ -1472,7 +1524,11 @@ function agruparPorGama(tipo, opciones, extra = "") {
 }
 
 // 1.33.4: orden por FAMILIA (todos los Kling juntos, del mejor al peor), «Recomendados» arriba según las pruebas de Omar y ningún proveedor en los nombres.
-const VIDEO_RECOMENDADOS = ["kling-video/v4.0/image-to-video", "kling-video/v4.0/reference-to-video", "seedance-2-5", "wan-3-i2v"];
+const VIDEO_RECOMENDADOS = ["kling-video/v4.0/image-to-video", "kling-video/v4.0/reference-to-video", "kling-4", "bytedance/seedance-2.5/image-to-video",
+  "seedance-2-5", "wan-3-i2v"];
+// Por defecto (30-nov-2026, como core/modelos_defecto): Kling 4.0 en vídeo y Seedream 5.0 Pro en imagen. MiniMax H3 queda en «Más modelos».
+const MODELO_VIDEO_DEF = "kling-4";
+const VIDEO_BAJA_CALIDAD = ["h3-max", "h3-max-turbo"];
 const KLING_ORDEN = ["kling-video/v4.0/image-to-video", "kling-video/v4.0/reference-to-video", "kling-4", "kling-v3-turbo-pro", "kling-v3-turbo-std", "kling-o3-pro",
   "kling-o3-pro-audio", "kling-video/o3/image-reference", "kling-video/v3.0-turbo/image-to-video"];
 const VIDEO_FAMILIAS = [["Kling", /kling/i], ["Seedance", /seedance/i], ["Wan", /(^|\/)wan/i], ["MiniMax", /^h3|minimax|hailuo/i]];
@@ -1484,7 +1540,9 @@ function agruparVideoPorFamilia(items) {
   const rangoKling = (id) => { const i = KLING_ORDEN.indexOf(id); return i < 0 ? 50 : i; };
   const rec = VIDEO_RECOMENDADOS.map((id) => items.find((x) => x.id === id)).filter(Boolean);
   const grupos = new Map();
-  items.filter((x) => !rec.includes(x)).forEach((x) => {
+  const bajos = items.filter((x) => VIDEO_BAJA_CALIDAD.includes(x.id)).map((x) => ({ ...x,
+    html: x.html.replace("</option>", ` · ${escapeHtml(I18N.t("app.gama.baja_calidad"))}</option>`) }));
+  items.filter((x) => !rec.includes(x) && !VIDEO_BAJA_CALIDAD.includes(x.id)).forEach((x) => {
     const f = familiaVideoDe(x.id);
     if (!grupos.has(f)) grupos.set(f, []);
     grupos.get(f).push(x);
@@ -1492,12 +1550,12 @@ function agruparVideoPorFamilia(items) {
   const nombres = [...VIDEO_FAMILIAS.map(([n]) => n), I18N.t("app.hgOpcionesVideoCineHtml.otros")].filter((n) => grupos.has(n));
   const ord = (n, l) => l.sort((a, b) => (n === "Kling" ? rangoKling(a.id) - rangoKling(b.id) : (orden.get(a.id) ?? 1e6) - (orden.get(b.id) ?? 1e6)));
   const g = (etiqueta, l) => (l.length ? `<optgroup label="${escapeHtml(etiqueta)}">${l.map((o) => o.html).join("")}</optgroup>` : "");
-  return g(I18N.t("app.gama.recomendados"), rec) + nombres.map((n) => g(n, ord(n, grupos.get(n)))).join("");
+  return g(I18N.t("app.gama.recomendados"), rec) + nombres.map((n) => g(n, ord(n, grupos.get(n)))).join("") + g(I18N.t("app.gama.mas_modelos"), bajos);
 }
 
-// Modelo de vídeo por defecto: el barato de fal; si se sabe que fal no tiene saldo y Higgsfield sí está configurado, Kling 4.0 (el mejor en las pruebas).
+// Modelo de vídeo por defecto: Kling 4.0; si fal no tiene saldo y Higgsfield está configurado, el de Higgsfield.
 function modeloVideoPorDefecto(pedido) {
-  return (pedido === "seedance-1.5-pro" && falSinSaldo && hgEstadoCine.configurada) ? "kling-video/v4.0/image-to-video" : pedido;
+  return (pedido === MODELO_VIDEO_DEF && falSinSaldo && hgEstadoCine.configurada) ? "kling-video/v4.0/image-to-video" : pedido;
 }
 
 function opcionesModeloVideoHtml(seleccionActual) {
@@ -1562,7 +1620,9 @@ function costoEstimadoTexto(modelo, duracion, resolucion) {
   if (precioPorSegundo == null) return "";
   const segundos = Number(duracion);
   if (!segundos || segundos <= 0) return "";
-  return ` (~$${(precioPorSegundo * segundos).toFixed(2)} a ${segundos}s${resolucion ? `, ${resolucion}` : ""})`;
+  const oferta = /^vivix-/.test(modelo) ? ` · ${I18N.t("app.costoEstimadoTexto.oferta_vivix")}` : "";
+  const total = precioPorSegundo * segundos;
+  return ` (~$${total.toFixed(oferta && total < 0.1 ? 3 : 2)} a ${segundos}s${resolucion ? `, ${resolucion}` : ""})${oferta}`;
 }
 
 // ──────────────────────────────────────────────
@@ -1696,6 +1756,11 @@ function esperarJob(jobId, etiqueta = "", opciones = {}) {
           if (!r.ok) throw Object.assign(new Error(`/api/jobs/${jobId} -> ${r.status}`), { reintentable: true });
           job = await r.json();
           fallandoDesde = null;
+          if (job.estado === "procesando") {      // 1.36.6: «en cola en Higgsfield» no es un fallo
+            const previo = jobsActivos.get(jobId) || {};
+            jobsActivos.set(jobId, { ...previo, etiqueta: (etiqueta || jobId) + (job.aviso ? ` — ${job.aviso}` : ""), estado: "procesando", inicio, estimadoMs });
+            renderJobsActivos();
+          }
         } catch (err) {
           const reintentable = err.reintentable || err instanceof TypeError; // TypeError = fallo de red
           if (!reintentable) throw err;
@@ -2307,6 +2372,7 @@ const VISTAS_RUTA = {
   marketing: ([categoria]) => mostrarMarketing(categoriaMarketingDeRuta(categoria)),
   continua: ([id]) => mostrarContinua(id || undefined),
   galeria: () => mostrarGaleria(),
+  publicar: () => window.Publicar.montar(main),
   personajes: () => mostrarPersonajes(),
   ubicaciones: () => mostrarUbicaciones(),
   props: () => mostrarProps(),
@@ -2568,7 +2634,7 @@ const MARKETING_MODELOS_MULTI_REF = ["wan-3-ref", "wan-3-prime-ref"];
 
 // Modelos de imagen de Higgsfield que Marketing ofrece (producto y campaña), además de los de siempre (1.33.3).
 const MARKETING_MODELOS_HG = [];   // 1.33.4: Seedream y GPT Image 2.5 Flare/Sunburst van con el proveedor automático (mismo modelo que el de fal): un solo modelo en la lista
-function opcionesModeloImagenMarketingHtml(seleccionActual = MODELO_BARATO_ID) {
+function opcionesModeloImagenMarketingHtml(seleccionActual = MODELO_SEEDREAM_ID) {
   const hg = (hgEstadoCine.modelos_imagen || []).filter((s) => MARKETING_MODELOS_HG.includes(s)).map((s) => hgOpcionCineHtml(s, seleccionActual)).join("");
   return opcionesModeloImagenHtml(seleccionActual) + (hg ? `<optgroup label="${I18N.t("app.opcionesModeloImagenCineHtml.higgsfield")}">${hg}</optgroup>` : "");
 }
@@ -2633,7 +2699,7 @@ async function renderPanelMarketing(categoria) {
 
       ${!esVideo || esUgc ? `
       <label>${I18N.t("app.renderPanelMarketing.modelo_de_imagen", { v: esUgc ? " (frame base)" : "" })}</label>
-      <select id="marketing-modelo-imagen">${opcionesModeloImagenMarketingHtml(MODELO_BARATO_ID)}</select>
+      <select id="marketing-modelo-imagen">${opcionesModeloImagenMarketingHtml(MODELO_SEEDREAM_ID)}</select>
       <div id="marketing-res-imagen-bloque" class="hidden">
         <label>${I18N.t("app.renderPanelMarketing.resolucion_imagen")}</label>
         <select id="marketing-res-imagen">
@@ -2647,7 +2713,7 @@ async function renderPanelMarketing(categoria) {
 
       ${esVideo ? `
       <label>${I18N.t("app.renderPanelMarketing.modelo_de_video")}</label>
-      <select id="marketing-modelo-video">${opcionesModeloVideoHtml(esUgc ? "wan-3-i2v" : "seedance-1.5-pro")}</select>
+      <select id="marketing-modelo-video">${opcionesModeloVideoHtml(MODELO_VIDEO_DEF)}</select>
       <label>${I18N.t("app.renderPanelMarketing.duracion_segundos_o_auto")}</label>
       <input id="marketing-duracion" value="5">
       <label>${I18N.t("app.renderPanelMarketing.resolucion")}</label>
@@ -3039,7 +3105,7 @@ function marketingAnimarPanelHtml() {
       ${Object.entries(MARKETING_PRESETS.motion).map(([id, etiqueta]) => `<option value="${id}">${escapeHtml(etiqueta)}</option>`).join("")}
     </select>
     <label>${I18N.t("app.marketingAnimarPanelHtml.modelo_de_video")}</label>
-    <select class="animar-modelo">${opcionesModeloVideoHtml("seedance-1.5-pro")}</select>
+    <select class="animar-modelo">${opcionesModeloVideoHtml(MODELO_VIDEO_DEF)}</select>
     <label>${I18N.t("app.marketingAnimarPanelHtml.duracion_segundos_o_auto")}</label>
     <input class="animar-duracion" value="5">
     <label>${I18N.t("app.marketingAnimarPanelHtml.resolucion")}</label>
@@ -3210,7 +3276,7 @@ function mostrarExterna() {
       <p class="ayuda-campo hidden" id="externa-audio-ayuda">${I18N.t("app.mostrarExterna.con_audio_ayuda")}</p>
       <div id="externa-campos-video" class="externa-campos-video">
         <label class="campo-t campo-t-ancho"><span class="etiqueta-campo">${I18N.t("app.mostrarExterna.t_prompt")}</span><textarea id="externa-prompt" placeholder="${I18N.t("app.mostrarExterna.prompt_de_movimiento_en_ingles")}" required></textarea></label>
-        <label class="campo-t"><span class="etiqueta-campo">${I18N.t("app.mostrarExterna.t_modelo")}</span><select id="externa-modelo">${opcionesModeloVideoHtml("kling-o3-pro")}</select></label>
+        <label class="campo-t"><span class="etiqueta-campo">${I18N.t("app.mostrarExterna.t_modelo")}</span><select id="externa-modelo">${opcionesModeloVideoHtml(MODELO_VIDEO_DEF)}</select></label>
         <label class="campo-t"><span class="etiqueta-campo">${I18N.t("app.mostrarExterna.t_duracion")}</span><input id="externa-duracion" value="5" placeholder='segundos o "auto"'></label>
         <span class="costo-estimado" id="externa-costo"></span>
         <label class="campo-t"><span class="etiqueta-campo">${I18N.t("app.mostrarExterna.t_resolucion")}</span><select id="externa-resolucion"></select></label>
@@ -3292,7 +3358,7 @@ function mostrarExterna() {
     const caja = document.getElementById("externa-extra");
     caja.classList.toggle("hidden", modo === "normal");
     if (modo === "normal") {
-      modeloSel.innerHTML = opcionesModeloVideoHtml("kling-o3-pro");
+      modeloSel.innerHTML = opcionesModeloVideoHtml(MODELO_VIDEO_DEF);
       actualizarSelectResolucion(resolucionSel, modeloSel.value);
       actualizarCosto();
       return;
@@ -3686,6 +3752,11 @@ function bindSueltosSeccion(cont) {
 // ──────────────────────────────────────────────
 
 const EDITAR_VIDEO_MODOS = {
+  // Modo por defecto para cambiar a una persona: foto nueva (GPT Image) + avatar con el audio original (core/recrear.py).
+  recrear: {
+    etiqueta: I18N.t("app.EDITAR_VIDEO_MODOS.recrear"),
+    descripcion: I18N.t("app.EDITAR_VIDEO_MODOS.recrear_descripcion"),
+  },
   // Brief "Editar imagen + Motion control", Fase 2 -- panel propio en
   // static/motion_control.js (renderPanelMotionControl).
   motionControl: {
@@ -3696,6 +3767,10 @@ const EDITAR_VIDEO_MODOS = {
     etiqueta: I18N.t("app.EDITAR_VIDEO_MODOS.animar_personaje"),
     descripcion: I18N.t("app.EDITAR_VIDEO_MODOS.tu_personaje_ejecuta_el_movimiento"),
   },
+  wanReplace: {
+    etiqueta: I18N.t("app.EDITAR_VIDEO_MODOS.reemplazar_personaje_wan"),
+    descripcion: I18N.t("app.EDITAR_VIDEO_MODOS.alternativa_a_reemplazar_personaje_con"),
+  },
   recast: {
     etiqueta: I18N.t("app.EDITAR_VIDEO_MODOS.recast"),
     descripcion: I18N.t("app.EDITAR_VIDEO_MODOS.recast_descripcion"),
@@ -3703,10 +3778,6 @@ const EDITAR_VIDEO_MODOS = {
   swap: {
     etiqueta: I18N.t("app.EDITAR_VIDEO_MODOS.reemplazar_personaje"),
     descripcion: I18N.t("app.EDITAR_VIDEO_MODOS.el_video_se_mantiene_intacto"),
-  },
-  wanReplace: {
-    etiqueta: I18N.t("app.EDITAR_VIDEO_MODOS.reemplazar_personaje_wan"),
-    descripcion: I18N.t("app.EDITAR_VIDEO_MODOS.alternativa_a_reemplazar_personaje_con"),
   },
   // 1.33.1: edición de un vídeo con IA (Kling O3/Omni/4.0/4.0 Flash, Genjutsu Restyle y Light, vía Higgsfield) -- panel en static/editar_video_ia.js.
   editarIA: {
@@ -3724,9 +3795,13 @@ const EDITAR_VIDEO_MODOS = {
 // si se activa enhance_identity -- mismos numeros que costes.py
 // PRECIO_MOTION_CONTROL_POR_SEGUNDO/PRECIO_MOTION_CONTROL_ENHANCE_IDENTITY.
 const PRECIO_MOTION_CONTROL_POR_SEGUNDO = 0.06;
-// MiniMax recast: cifra alta SIN CONFIRMAR (la ficha de fal dice $0.05/unidad y su ejemplo de 6 s suma $3.49); mínimo 5 s.
-// Mismo número que costes.py PRECIO_MINIMAX_RECAST_POR_SEGUNDO.
-const PRECIO_MINIMAX_RECAST_POR_SEGUNDO = 0.6;
+// MiniMax recast: salida por segundo (mínimo 5 s) más los tokens del vídeo de entrada. Mismos números que costes.py coste_minimax_recast;
+// con los planos detectados manda el cálculo del servidor (/api/videos/duracion).
+const PRECIOS_MINIMAX_RECAST_SALIDA = { "768P": 0.085, "1080P": 0.17 };
+function costeMinimaxRecast(segundos, resolucion, delServidor) {
+  if (delServidor && delServidor[resolucion] != null) return delServidor[resolucion];
+  return Math.max(segundos, 5) * PRECIOS_MINIMAX_RECAST_SALIDA[resolucion] + Math.max(segundos * 6750 - 4096, 0) / 1000 * 0.022;
+}
 const PRECIO_MOTION_CONTROL_ENHANCE_IDENTITY = 0.08;
 
 // Precio de fal-ai/pixverse/swap: FIJO por resolucion hasta 5s de video de
@@ -3758,15 +3833,20 @@ function costoPixverseSwapTexto(segundos, resolucion) {
   if (!s || s <= 0) return "";
   const base = PRECIOS_PIXVERSE_SWAP[resolucion] ?? PRECIOS_PIXVERSE_SWAP["720p"];
   const coste = s > PIXVERSE_SWAP_DURACION_UMBRAL_DOBLE ? base * 2 : base;
-  return ` (~${fmtUsd(coste)} a ${s.toFixed(1)}s, ${resolucion}${s > PIXVERSE_SWAP_DURACION_UMBRAL_DOBLE ? (" " + I18N.t("app.costoPixverseSwapTexto.costo_duplicado_por_superar_5s") + "") : ""})`;
+  return ` (~${fmtUsd(coste)} a ${s.toFixed(1)}s = ${fmtUsd(coste / s)}/s, ${resolucion}${s > PIXVERSE_SWAP_DURACION_UMBRAL_DOBLE ? (" " + I18N.t("app.costoPixverseSwapTexto.costo_duplicado_por_superar_5s") + "") : ""})`;
 }
 
-function costoWanReplaceTexto(segundos, resolucion) {
+// fal cobra Wan por fotogramas (16 = un segundo facturado); sin fps conocidos se suponen 30. Mismo cálculo que costes.py.
+function costeWanReplace(segundos, resolucion, delServidor) {
+  if (delServidor && delServidor[resolucion] != null) return delServidor[resolucion];
+  return segundos * 30 / 16 * (PRECIOS_WAN_ANIMATE_REPLACE[resolucion] ?? PRECIOS_WAN_ANIMATE_REPLACE["480p"]);
+}
+
+function costoWanReplaceTexto(segundos, resolucion, delServidor) {
   const s = Number(segundos);
   if (!s || s <= 0) return "";
-  const precio = PRECIOS_WAN_ANIMATE_REPLACE[resolucion] ?? PRECIOS_WAN_ANIMATE_REPLACE["480p"];
-  const coste = s * precio;
-  return ` (~${fmtUsd(coste)} a ${s.toFixed(1)}s, ${resolucion})`;
+  const coste = costeWanReplace(s, resolucion, delServidor);
+  return ` (~${fmtUsd(coste)} a ${s.toFixed(1)}s = ${fmtUsd(coste / s)}/s, ${resolucion})`;
 }
 
 // Metadatos REALES del video (no una estimacion escrita a mano, a diferencia
@@ -3881,13 +3961,14 @@ async function renderPanelEditarVideo(modo) {
   const esAnimar = modo === "animar";
   const esSwap = modo === "swap";
   const esRecast = modo === "recast";
+  const esRecrear = modo === "recrear";
   const esWanReplace = modo === "wanReplace" || esRecast;  // el modo MiniMax comparte el panel de Wan (vídeo + referencia + resolución)
 
   panel.innerHTML = `
     <p class="nota-orientacion-proyecto">${escapeHtml(info.etiqueta)}: ${escapeHtml(info.descripcion)}</p>
     ${esAnimar ? `<p class="aviso-mismatch"><span class="etq-aviso">${I18N.t("app.renderPanelEditarVideo.aviso")}</span> ${I18N.t("app.renderPanelEditarVideo.el_fondo_del_video_que")}</p>` : ""}
     ${esWanReplace && !esRecast ? `<p class="nota-campo">${I18N.t("app.renderPanelEditarVideo.este_modo_usa_fal_misma")}</p>` : ""}
-    ${esSwap || (esWanReplace && !esRecast) ? `<p class="aviso-mismatch"><span class="etq-aviso">${I18N.t("app.renderPanelEditarVideo.aviso")}</span> ${I18N.t("app.renderPanelEditarVideo.experimental_reemplazo")}</p>` : ""}
+    ${esSwap || esWanReplace ? `<p class="aviso-mismatch"><span class="etq-aviso">${I18N.t("app.renderPanelEditarVideo.aviso")}</span> ${I18N.t("app.renderPanelEditarVideo.experimental_reemplazo")}</p>` : ""}
     ${esRecast ? `<p class="nota-campo">${I18N.t("app.renderPanelEditarVideo.recast_guia")}</p>` : ""}
     <p class="nota-campo">${I18N.t("app.renderPanelEditarVideo.sugerencia_para_probar_recorta_tus", { v: "" })}</p>
     <form id="form-editar-video" class="panel-crear">
@@ -3912,11 +3993,26 @@ async function renderPanelEditarVideo(modo) {
       <label><input type="checkbox" id="ev-enhance-identity"> ${I18N.t("app.renderPanelEditarVideo.mejorar_transferencia_de_identidad_facial")}</label>
       ` : ""}
 
+      ${esRecrear ? `
+      <label>${I18N.t("app.renderPanelEditarVideo.recrear_modelo")}</label>
+      <select id="ev-avatar"><option value="avatar-kling-std" selected>Kling AI Avatar v2 Standard</option><option value="avatar-kling-pro">Kling AI Avatar v2 Pro</option></select>
+      <label>${I18N.t("app.renderPanelEditarVideo.recrear_segundo")}</label>
+      <input type="number" id="ev-segundo" min="0" step="0.1" value="0.5">
+      <label>${I18N.t("app.renderPanelEditarVideo.recrear_vestuario")}</label>
+      <select id="ev-vestuario"><option value="personaje" selected>${I18N.t("app.renderPanelEditarVideo.recrear_vestuario_personaje")}</option><option value="original">${I18N.t("app.renderPanelEditarVideo.recrear_vestuario_original")}</option></select>
+      <label>${I18N.t("app.renderPanelEditarVideo.recrear_formato")}</label>
+      <select id="ev-formato"><option value="original" selected>${I18N.t("app.renderPanelEditarVideo.recrear_formato_original")}</option><option value="9:16">9:16</option><option value="16:9">16:9</option><option value="1:1">1:1</option><option value="4:5">4:5</option></select>
+      <label>${I18N.t("app.renderPanelEditarVideo.recrear_indicacion")}</label>
+      <textarea id="ev-recrear-prompt" maxlength="500"></textarea>
+      <label>${I18N.t("app.renderPanelEditarVideo.recrear_imagen")}</label>
+      <input type="file" id="ev-imagen-hecha" accept="image/png,image/jpeg,image/webp">
+      ` : ""}
+
       ${esSwap ? `
       <label>${I18N.t("app.renderPanelEditarVideo.que_reemplazar")}</label>
       <select id="ev-modo-swap">
-        <option value="person" selected>${I18N.t("app.renderPanelEditarVideo.cambiar_persona")}</option>
-        <option value="object">${I18N.t("app.renderPanelEditarVideo.cambiar_objeto")}</option>
+        <option value="person">${I18N.t("app.renderPanelEditarVideo.cambiar_persona")}</option>
+        <option value="object" selected>${I18N.t("app.renderPanelEditarVideo.cambiar_objeto")}</option>
         <option value="background">${I18N.t("app.renderPanelEditarVideo.cambiar_fondo")}</option>
       </select>
       <label>${I18N.t("app.renderPanelEditarVideo.resolucion")}</label>
@@ -3930,7 +4026,7 @@ async function renderPanelEditarVideo(modo) {
       ${esWanReplace ? `
       <label>${I18N.t("app.renderPanelEditarVideo.resolucion")}</label>
       <select id="ev-wan-resolucion">
-        ${esRecast ? `<option value="768P">768p</option><option value="1080P" selected>1080p</option>`
+        ${esRecast ? `<option value="768P" selected>768p</option><option value="1080P">1080p</option>`
           : `<option value="480p">480p</option><option value="580p">580p</option><option value="720p" selected>720p</option>`}
       </select>
       ` : ""}
@@ -3959,14 +4055,51 @@ async function renderPanelEditarVideo(modo) {
   const wanResolucionSel = esWanReplace ? document.getElementById("ev-wan-resolucion") : null;
 
   let duracionDetectada = null;
+  let sondaVideo = null;   // planos y precio de MiniMax calculados por el servidor
+  let medidas = null;      // ancho y alto del vídeo (para el precio de la imagen en «Recrear»)
+  let turnoPlan = 0;
+  const personajeElegido = () => contPersonajes.querySelector(".miniatura-select.seleccionado")?.dataset.nombre || "";
+  const pedirPlanRecrear = async (duracion, personaje) => {
+    const f = new FormData();
+    f.append("duracion", duracion);
+    f.append("ancho", medidas?.ancho || 1080);
+    f.append("alto", medidas?.alto || 1920);
+    f.append("personaje", personaje);
+    f.append("modelo_avatar", document.getElementById("ev-avatar").value);
+    f.append("formato", document.getElementById("ev-formato").value);
+    f.append("imagen_hecha", document.getElementById("ev-imagen-hecha").files.length ? "true" : "false");
+    const r = await fetch("/api/videos/recrear/estimar", { method: "POST", body: f });
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.detail || r.status);
+    return d;
+  };
+  const textoPlanRecrear = (p) => I18N.t(p.modelo_imagen ? "app.renderPanelEditarVideo.recrear_desglose" : "app.renderPanelEditarVideo.recrear_desglose_propia",
+    { imagen: fmtUsd(p.imagen), avatar: fmtUsd(p.avatar), n: p.tramos, salida: p.salida.replace("x", "×") });
 
   const actualizarCosto = () => {
+    if (esRecrear) {
+      const turno = ++turnoPlan;
+      if (!duracionDetectada) return pintarCoste(costoEl, "");
+      pedirPlanRecrear(duracionDetectada, personajeElegido())
+        .then((p) => { if (turno === turnoPlan) pintarCoste(costoEl, ` (~${fmtUsd(p.coste_total)} ${textoPlanRecrear(p)})`); })
+        .catch(() => { if (turno === turnoPlan) pintarCoste(costoEl, ""); });
+      return;
+    }
     if (esRecast) {
-      pintarCoste(costoEl, duracionDetectada ? ` (~${fmtUsd(Math.max(duracionDetectada, 5) * PRECIO_MINIMAX_RECAST_POR_SEGUNDO)} ${I18N.t("app.renderPanelEditarVideo.recast_sin_confirmar")})` : "");
+      if (!duracionDetectada) return pintarCoste(costoEl, "");
+      const planoLargo = Math.max(0, ...(sondaVideo?.planos || []));
+      if (planoLargo > (sondaVideo?.plano_maximo_recast || 15) + 0.05) {
+        videoErrorEl.textContent = I18N.t("app.renderPanelEditarVideo.recast_plano_largo", { v: planoLargo.toFixed(1) });
+        videoErrorEl.classList.remove("hidden");
+        return pintarCoste(costoEl, "");
+      }
+      videoErrorEl.classList.add("hidden");
+      const total = costeMinimaxRecast(duracionDetectada, wanResolucionSel.value, sondaVideo?.coste_recast);
+      pintarCoste(costoEl, ` (~${fmtUsd(total)} ${I18N.t("app.renderPanelEditarVideo.coste_por_segundo", { v: fmtUsd(total / duracionDetectada), n: sondaVideo?.planos?.length || 1 })})`);
       return;
     }
     if (esWanReplace) {
-      pintarCoste(costoEl, costoWanReplaceTexto(duracionDetectada, wanResolucionSel.value));
+      pintarCoste(costoEl, costoWanReplaceTexto(duracionDetectada, wanResolucionSel.value, sondaVideo?.coste_wan));
       return;
     }
     if (duracionDetectada == null) {
@@ -3984,6 +4117,7 @@ async function renderPanelEditarVideo(modo) {
   videoInput.addEventListener("change", async () => {
     const archivo = videoInput.files[0];
     duracionDetectada = null;
+    sondaVideo = null;
     videoErrorEl.classList.add("hidden");
     if (!archivo) {
       duracionEl.textContent = "";
@@ -3994,6 +4128,7 @@ async function renderPanelEditarVideo(modo) {
     duracionEl.textContent = I18N.t("app.renderPanelEditarVideo.leyendo_metadatos_del_video");
     const meta = await leerMetadatosVideo(archivo);
     duracionDetectada = meta.duracion;
+    medidas = meta;
     duracionEl.textContent = meta.duracion != null
       ? I18N.t("app.renderPanelEditarVideo.duracion_detectada_s", { v: meta.duracion.toFixed(1), v2: meta.ancho && meta.alto ? ` -- ${meta.ancho}x${meta.alto}` : "" })
       : I18N.t("app.renderPanelEditarVideo.no_se_pudo_leer_la");
@@ -4005,7 +4140,7 @@ async function renderPanelEditarVideo(modo) {
     // duracion de ENTRADA. Si ffprobe no esta disponible o falla, el backend
     // devuelve duracion: null y se queda con la lectura del navegador de
     // arriba -- nunca se inventa, ni se bloquea el flujo por esto.
-    if (esAnimar || esSwap || esWanReplace) {
+    if (esAnimar || esSwap || esWanReplace || esRecrear) {
       const archivoDeEsteCambio = archivo;
       try {
         const fdProbe = new FormData();
@@ -4016,6 +4151,7 @@ async function renderPanelEditarVideo(modo) {
         // -- si ya no es el mismo, este resultado quedo viejo, se descarta.
         if (r.ok && data.duracion != null && videoInput.files[0] === archivoDeEsteCambio) {
           duracionDetectada = data.duracion;
+          sondaVideo = data;
           duracionEl.textContent = I18N.t("app.renderPanelEditarVideo.duracion_verificada_ffprobe_s", { v: data.duracion.toFixed(1), v2: meta.ancho && meta.alto ? ` -- ${meta.ancho}x${meta.alto}` : "" });
           actualizarCosto();
         }
@@ -4049,6 +4185,14 @@ async function renderPanelEditarVideo(modo) {
   // static/editar_imagen.js): se carga como imagen de referencia.
   aplicarFotogramaPendienteEditarVideo(imagenRefInput, contPersonajes);
 
+  if (esRecrear) {
+    ["ev-avatar", "ev-formato"].forEach((id) => document.getElementById(id).addEventListener("change", actualizarCosto));
+    document.getElementById("ev-imagen-hecha").addEventListener("change", (e) => {
+      document.getElementById("ev-vestuario").disabled = !!e.target.files.length;   // con una imagen ya hecha no hay nada que vestir
+      actualizarCosto();
+    });
+    contPersonajes.addEventListener("click", () => setTimeout(actualizarCosto, 0));
+  }
   if (enhanceCheckbox) enhanceCheckbox.addEventListener("change", actualizarCosto);
   if (modoSwapSel) modoSwapSel.addEventListener("change", actualizarCosto);
   if (resolucionSel) resolucionSel.addEventListener("change", actualizarCosto);
@@ -4067,7 +4211,8 @@ async function renderPanelEditarVideo(modo) {
       estadoEl.textContent = I18N.t("app.renderPanelEditarVideo.sube_un_video");
       return;
     }
-    if (!personaje && !imagenArchivo && !imagenRuta) {
+    const imagenHecha = esRecrear ? document.getElementById("ev-imagen-hecha").files[0] : null;
+    if (!personaje && !imagenArchivo && !imagenRuta && !imagenHecha) {
       estadoEl.textContent = I18N.t("app.renderPanelEditarVideo.elige_un_personaje_del_registro");
       return;
     }
@@ -4081,7 +4226,27 @@ async function renderPanelEditarVideo(modo) {
 
     let url, etiquetaJob, confirmMsg;
     let costeGasto = null;
-    if (esAnimar) {
+    if (esRecrear) {
+      const avatar = document.getElementById("ev-avatar").value;
+      fd.append("modelo_avatar", avatar);
+      fd.append("segundo", document.getElementById("ev-segundo").value || "0.5");
+      fd.append("prompt", document.getElementById("ev-recrear-prompt").value.trim());
+      fd.append("vestuario", document.getElementById("ev-vestuario").value);
+      fd.append("formato", document.getElementById("ev-formato").value);
+      if (imagenHecha) fd.append("imagen_hecha", imagenHecha);
+      let p;
+      try {
+        p = await pedirPlanRecrear(segundos, personaje);
+      } catch (err) {
+        estadoEl.textContent = err.message;
+        return;
+      }
+      costeGasto = p.coste_total;
+      confirmMsg = I18N.t("app.renderPanelEditarVideo.recrear_confirmar", { v: personaje || (imagenHecha ? imagenHecha.name : I18N.t("app.renderPanelEditarVideo.imagen_de_referencia_subida")),
+        coste: fmtUsd(p.coste_total), desglose: textoPlanRecrear(p) });
+      url = "/api/editar-video/recrear";
+      etiquetaJob = I18N.t("app.renderPanelEditarVideo.recrear_etiqueta", { v: personaje || videoArchivo.name });
+    } else if (esAnimar) {
       const prompt = document.getElementById("ev-prompt").value.trim();
       const enhanceIdentity = enhanceCheckbox.checked;
       fd.append("prompt", prompt);
@@ -4111,7 +4276,7 @@ async function renderPanelEditarVideo(modo) {
       const resolucion = wanResolucionSel.value;
       fd.append("resolucion", resolucion);
       fd.append("prompt", document.getElementById("ev-recast-prompt").value.trim());
-      const coste = Math.max(segundos, 5) * PRECIO_MINIMAX_RECAST_POR_SEGUNDO;
+      const coste = costeMinimaxRecast(segundos, resolucion, sondaVideo?.coste_recast);
       costeGasto = coste;
       confirmMsg = I18N.t("app.renderPanelEditarVideo.recast_confirmar", { v: personaje || I18N.t("app.renderPanelEditarVideo.imagen_de_referencia_subida"),
         resolucion: resolucion, coste: fmtUsd(coste) });
@@ -4120,7 +4285,7 @@ async function renderPanelEditarVideo(modo) {
     } else {
       const resolucion = wanResolucionSel.value;
       fd.append("resolucion", resolucion);
-      const coste = segundos * (PRECIOS_WAN_ANIMATE_REPLACE[resolucion] ?? PRECIOS_WAN_ANIMATE_REPLACE["480p"]);
+      const coste = costeWanReplace(segundos, resolucion, sondaVideo?.coste_wan);
       costeGasto = coste;
       confirmMsg = I18N.t("app.renderPanelEditarVideo.reemplazar_personaje_con_wan", { v: personaje ? I18N.t("app.renderPanelEditarVideo.personaje", { personaje: personaje }) : I18N.t("app.renderPanelEditarVideo.imagen_de_referencia_subida"), resolucion: resolucion })
         + I18N.t("app.renderPanelEditarVideo.coste_estimado_2", { coste: fmtUsd(coste), v: duracionDetectada != null ? ` (a ${segundos.toFixed(1)}s)` : (" " + I18N.t("app.renderPanelEditarVideo.no_se_pudo_detectar_la") + "") });
@@ -4238,8 +4403,8 @@ function selectorNRefsModeloSinteticoHtml(tipo) {
     <label class="campo-n-refs">${I18N.t("app.selectorNRefsModeloSinteticoHtml.modelo")}
       <select name="modelo" class="select-modelo-sintetico">
         ${agruparOpcionesHtml("imagen", `
-        <option value="${MODELO_BARATO_ID}" selected ${datosModeloImagen(MODELO_BARATO_ID)}>${I18N.t("app.selectorNRefsModeloSinteticoHtml.normal_0_039_img")}</option>
-        <option value="${MODELO_SEEDREAM_ID}" ${datosModeloImagen(MODELO_SEEDREAM_ID)}>${I18N.t("app.selectorNRefsModeloSinteticoHtml.seedream_5_0_pro_0")}</option>
+        <option value="${MODELO_BARATO_ID}" ${datosModeloImagen(MODELO_BARATO_ID)}>${I18N.t("app.selectorNRefsModeloSinteticoHtml.normal_0_039_img")}</option>
+        <option value="${MODELO_SEEDREAM_ID}" selected ${datosModeloImagen(MODELO_SEEDREAM_ID)}>${I18N.t("app.selectorNRefsModeloSinteticoHtml.seedream_5_0_pro_0")}</option>
         <option value="${MODELO_PRO_ID}" ${datosModeloImagen(MODELO_PRO_ID)}>${I18N.t("app.selectorNRefsModeloSinteticoHtml.pro_0_15_img")}</option>
         ${opcionByteplus}
         ${opcionesGptImageHtml(null)}`)}
@@ -4272,7 +4437,7 @@ const TIPOS_CON_MODO_DIRECTA = ["ubicaciones", "personajes"];
 function panelCrearHtml(tipo) {
   const singular = tipo === "personajes" ? "personaje" : tipo === "ubicaciones" ? I18N.t("app.panelCrearHtml.ubicacion") : "prop";
 
-  const costeInicial = N_REFS_SINTETICO_DEFAULT * PRECIO_IMAGEN_BARATO;
+  const costeInicial = N_REFS_SINTETICO_DEFAULT * PRECIO_IMAGEN_SEEDREAM;
   const notaCosteInicial = `<p class="coste-nota coste-nota-sintetico">${I18N.t("app.panelCrearHtml.coste_estimado_ref_con_nano", { N_REFS_SINTETICO_DEFAULT: N_REFS_SINTETICO_DEFAULT, costeInicial: fmtUsd(costeInicial) })}</p>`;
   const selectorModo = TIPOS_CON_MODO_DIRECTA.includes(tipo)
     ? `<div class="campo-modo-foto">
@@ -4302,6 +4467,7 @@ function panelCrearHtml(tipo) {
         <input type="text" name="nombre" placeholder="${I18N.t("app.panelCrearHtml.nombre_ej_protagonista")}" required>
         <textarea name="descripcion" placeholder="${I18N.t("app.panelCrearHtml.descripcion_opcional_en_ingles")}"></textarea>
         <input type="file" name="foto" accept="image/*" multiple required>
+        ${tipo === "personajes" ? `<p class="ayuda-campo aviso-fotos" role="status">${I18N.t("app.panelCrearHtml.fotos_pedir_tres")}</p>` : ""}
         ${campoInstruccionesFotoHtml()}
         <label class="campo-proyecto">${I18N.t("app.panelCrearHtml.proyecto")}
           <select name="proyecto" class="select-proyecto-elemento"><option value="">${I18N.t("app.panelCrearHtml.global_todos_los_proyectos")}</option></select>
@@ -4422,7 +4588,7 @@ function configurarPanelCrear(panel, tipo, refrescar) {
       nombre: fd.get("nombre"),
       descripcion: fd.get("descripcion"),
       n_refs: Number(fd.get("n_refs")) || N_REFS_SINTETICO_DEFAULT,
-      modelo: fd.get("modelo") || MODELO_BARATO_ID,
+      modelo: fd.get("modelo") || MODELO_SEEDREAM_ID,
       proyecto: fd.get("proyecto") || null,
     };
     const costeCrear = costeCrearElemento(tipo, body.modelo, body.n_refs, null);
@@ -4442,6 +4608,7 @@ function configurarPanelCrear(panel, tipo, refrescar) {
       await esperarJob(data.job_id, I18N.t("app.configurarPanelCrear.crear_2", { tipo: tipo, v: fd.get("nombre") }));
       const conAudio = Lipsync.activa("personaje-descripcion");
       refrescar();
+      if (tipo === "personajes" && !conAudio) Hoja.proponer(fd.get("nombre"));
       if (conAudio) Lipsync.trasTarjeta("personaje-descripcion", "personajes", fd.get("nombre"), { destino: "externas/personajes" });
     } catch (err) {
       estadoEl.textContent = I18N.t("app.configurarPanelCrear.error", { message: err.message });
@@ -4449,13 +4616,28 @@ function configurarPanelCrear(panel, tipo, refrescar) {
     }
   });
 
+  // 1.35.1: un personaje necesita 3 fotos (frente, tres cuartos y perfil); con 1 la cara cambia de un plano a otro.
+  const avisoFotos = formFoto.querySelector(".aviso-fotos");
+  const nFotosElegidas = () => formFoto.querySelector('input[name="foto"]').files.length;
+  formFoto.querySelector('input[name="foto"]')?.addEventListener("change", () => {
+    if (!avisoFotos) return;
+    const n = nFotosElegidas();
+    avisoFotos.classList.toggle("aviso-caja", n > 0 && n < 3);
+    avisoFotos.textContent = n === 0 ? I18N.t("app.panelCrearHtml.fotos_pedir_tres")
+      : n === 1 ? I18N.t("app.configurarPanelCrear.fotos_aviso_una")
+      : n < 3 ? I18N.t("app.configurarPanelCrear.fotos_aviso_pocas", { n: n })
+      : I18N.t("app.configurarPanelCrear.fotos_bien", { n: n });
+  });
+
   formFoto.addEventListener("submit", async (e) => {
     e.preventDefault();
+    if (tipo === "personajes" && nFotosElegidas() < 3
+        && !await confirmarAccion(I18N.t("app.configurarPanelCrear.fotos_confirmar", { n: nFotosElegidas(), nombre: formFoto.querySelector('input[name="nombre"]').value.trim() }))) return;
     // new FormData(formFoto) ya incluye n_refs/modelo/instrucciones (y modo,
     // solo en ubicaciones) porque esos campos viven dentro de este <form>.
     const fd = new FormData(formFoto);
     const costeCrearFoto = fd.get("modo") === "directa" ? 0
-      : costeCrearElemento(tipo, fd.get("modelo") || MODELO_BARATO_ID, Number(fd.get("n_refs")) || N_REFS_SINTETICO_DEFAULT,
+      : costeCrearElemento(tipo, fd.get("modelo") || MODELO_SEEDREAM_ID, Number(fd.get("n_refs")) || N_REFS_SINTETICO_DEFAULT,
         fd.getAll("foto").filter((f) => f && f.name).length);
     if (!await confirmarGasto(I18N.t("app.configurarPanelCrear.crear_desde_foto_2", { v: fd.get("nombre"), costeCrearFoto: textoCosteGasto(costeCrearFoto) }), costeCrearFoto)) return;
     const boton = formFoto.querySelector(".btn-crear-foto");
@@ -4470,6 +4652,7 @@ function configurarPanelCrear(panel, tipo, refrescar) {
       const conAudioFoto = Lipsync.activa("personaje-foto");
       const nombreFoto = fd.get("nombre");
       refrescar();
+      if (tipo === "personajes" && !conAudioFoto) Hoja.proponer(nombreFoto);
       if (conAudioFoto) Lipsync.trasTarjeta("personaje-foto", "personajes", nombreFoto, { destino: "externas/personajes" });
     } catch (err) {
       estadoEl.textContent = I18N.t("app.configurarPanelCrear.error", { message: err.message });
@@ -4512,6 +4695,8 @@ function tarjetaConRefs(tipo, elemento, proyectos = []) {
         <div class="card-actions">
           <button type="button" class="mini-btn" data-accion="editar-elemento">${I18N.t("app.tarjetaConRefs.editar")}</button>
           ${refs[0] ? `<a class="mini-btn" data-accion="descargar-elemento" href="${refs[0].split("?")[0]}" download="${escapeHtml(nombre)}.png">${I18N.t("app.visorBotonDescargarHtml.descargar")}</a>` : ""}
+          ${tipo === "personajes" && refs[0] ? `<button type="button" class="mini-btn${elemento.tiene_hoja ? "" : " btn-primary"}" data-accion="hoja-ref" data-nombre="${escapeHtml(nombre)}">${I18N.t(elemento.tiene_hoja ? "hoja.nueva" : "hoja.crear")}</button>
+          <button type="button" class="mini-btn" data-accion="rasgos-personaje" data-nombre="${escapeHtml(nombre)}">${I18N.t("hoja.rasgos")}</button>` : ""}
           ${tipo === "personajes" && refs[0] ? `<button type="button" class="mini-btn" data-accion="con-audio-elemento">${I18N.t("lipsync.con_audio")}</button>` : ""}
           <button type="button" class="mini-btn btn-peligro" data-accion="eliminar-elemento">${I18N.t("app.tarjetaConRefs.eliminar")}</button>
         </div>
@@ -4534,7 +4719,7 @@ function panelEdicionElementoHtml(tipo, elemento, nombre, descripcion, opcionesP
           <div class="edit-sep"></div>
           <textarea class="campo-descripcion-regenerar" placeholder="${I18N.t("app.tarjetaConRefs.descripcion_en_ingles")}">${escapeHtml(descripcion)}</textarea>
           <input type="file" class="campo-fotos-regenerar" accept="image/*" multiple>
-          <button type="button" class="mini-btn btn-gasto" data-accion="regenerar-elemento">${botonCosteHtml(I18N.t("app.tarjetaConRefs.regenerar_refs"), N_REFS_SINTETICO_DEFAULT * PRECIO_IMAGEN_BARATO)}</button>
+          <button type="button" class="mini-btn btn-gasto" data-accion="regenerar-elemento">${botonCosteHtml(I18N.t("app.tarjetaConRefs.regenerar_refs"), N_REFS_SINTETICO_DEFAULT * PRECIO_IMAGEN_SEEDREAM)}</button>
           <p class="estado-linea-regenerar"></p>
         </div>
   `;
@@ -4546,7 +4731,7 @@ const ED_PESTANAS = ["datos", "fotos", "looks", "voz", "hoja"];
 const ED_TITULOS = { datos: () => I18N.t("app.tarjetaConRefs.ed_tab_datos"), fotos: () => I18N.t("app.tarjetaConRefs.ed_tab_fotos"), looks: () => I18N.t("app.tarjetaConRefs.ed_tab_looks"),
   voz: () => I18N.t("app.tarjetaConRefs.ed_tab_voz"), hoja: () => I18N.t("app.tarjetaConRefs.ed_tab_hoja") };
 function panelEditorPersonajeHtml(elemento, nombre, descripcion, opcionesProyecto) {
-  const costeRegenerar = botonCosteHtml(I18N.t("app.tarjetaConRefs.regenerar_refs"), N_REFS_SINTETICO_DEFAULT * PRECIO_IMAGEN_BARATO);
+  const costeRegenerar = botonCosteHtml(I18N.t("app.tarjetaConRefs.regenerar_refs"), N_REFS_SINTETICO_DEFAULT * PRECIO_IMAGEN_SEEDREAM);
   return `
         <div class="edit-panel hidden modal-reparto-velo ed-velo">
           <div class="modal-reparto ed-modal" role="dialog" aria-modal="true" aria-label="${escapeHtml(nombre)}">
@@ -4612,7 +4797,7 @@ function panelEditorPersonajeHtml(elemento, nombre, descripcion, opcionesProyect
 `;
 }
 
-const LOOK_MODELO = "openai/gpt-image-2.6/flare:medium";   // edición que conserva la identidad (Fase C)
+const LOOK_MODELO = "bytedance/seedream/v5/pro";   // edición con referencias (Seedream 5.0 Pro)
 // Looks (1.29.0): mismo personaje con otro vestuario, peinado, pose o expresión (misma cara). No crea un personaje nuevo.
 function looksPanelHtml(elemento) {
   const looks = elemento.looks || [];
@@ -4999,11 +5184,11 @@ async function regenerarElemento(tipo, nombre, card, refrescar) {
   const fotos = card.querySelector(".campo-fotos-regenerar").files;
   const estadoEl = card.querySelector(".estado-linea-regenerar");
   // Personajes (1.33.5): el modelo se elige (Seedream 5.0 Pro recomendado) y un grupo genera EXACTAMENTE su nº de personas.
-  // Ubicaciones y props regeneran con sus valores por defecto: 1 referencia con Nano Banana normal (n_refs=1 y MODELO_BARATO).
+  // Ubicaciones y props regeneran con sus valores por defecto: 1 referencia con Seedream 5.0 Pro (n_refs=1).
   const esPersonaje = tipo === "personajes";
-  const modeloRegenerar = esPersonaje ? (card.querySelector(".campo-regenerar-modelo")?.value || MODELO_SEEDREAM_ID) : MODELO_BARATO_ID;
+  const modeloRegenerar = esPersonaje ? (card.querySelector(".campo-regenerar-modelo")?.value || MODELO_SEEDREAM_ID) : MODELO_SEEDREAM_ID;
   const nGrupo = esPersonaje ? Math.max(0, Math.min(6, parseInt(card.querySelector(".campo-grupo-n")?.value || "0", 10) || 0)) : 0;
-  const costeRegenerar = esPersonaje ? precioModeloImagen(modeloRegenerar, 0, nGrupo > 1 ? "16:9" : "1:1") * N_REFS_SINTETICO_DEFAULT : N_REFS_SINTETICO_DEFAULT * PRECIO_IMAGEN_BARATO;
+  const costeRegenerar = esPersonaje ? precioModeloImagen(modeloRegenerar, 0, nGrupo > 1 ? "16:9" : "1:1") * N_REFS_SINTETICO_DEFAULT : N_REFS_SINTETICO_DEFAULT * PRECIO_IMAGEN_SEEDREAM;
   // 1.33.6: se enseña QUÉ estilo de proyecto se aplicará y se puede regenerar sin él.
   let sinEstilo = false;
   try {
@@ -5166,7 +5351,7 @@ function contadoresPlanoHtml(p) {
     `<button type="button" class="contador ${extra}" data-accion="abrir-visor" data-tipo="${tipo}">${texto}</button>`;
   const partes = [];
   if (nImg) partes.push(boton("imagen", plural(nImg, "toma", "tomas")));
-  if (nVid) partes.push(boton("video", plural(nVid, "video", "videos")));
+  if (nVid) partes.push(boton("video", plural(nVid, I18N.t("app.NOMBRES_MODELO_VIDEO.contador_video"), I18N.t("app.NOMBRES_MODELO_VIDEO.contador_videos"))));
   if (nCob) partes.push(boton("cobertura", plural(nCob, "cobertura", "coberturas"), "contador-cobertura"));
   return partes.length ? partes.join("") : `<span class="contador contador-vacio">${I18N.t("app.contadoresPlanoHtml.sin_tomas")}</span>`;
 }
@@ -5410,6 +5595,9 @@ function visorLateralPlanoHtml(p, it, idx, items, escenaId = "", planoId = "") {
   // 1.33.4: proveedor automático: si hubo que cambiar de proveedor, la tarjeta lo dice («Se usó Higgsfield porque fal no tiene saldo.»).
   const avisoProveedor = t.aviso_proveedor || meta?.aviso_proveedor;
   if (avisoProveedor) fila(I18N.t("app.visorLateralPlanoHtml.proveedor"), escapeHtml(avisoProveedor));
+  if (meta?.camara) fila(I18N.t("app.planoCardHtml.cam_movimiento"), escapeHtml(Camara.nombre(meta.camara.preset)));
+  const avisoCamara = t.aviso_camara || meta?.aviso_camara;
+  if (avisoCamara) fila(I18N.t("app.planoCardHtml.cam_aviso"), escapeHtml(avisoCamara));
   if (meta?.fecha) fila(I18N.t("app.visorLateralPlanoHtml.fecha"), escapeHtml(String(meta.fecha).replace("T", " ").slice(0, 16)));
 
   // Prompt EXACTO con que se genero esta toma (Fase 1). En tomas anteriores
@@ -5596,10 +5784,11 @@ function planoCardHtml(escenaId, p, lentes, propsDisponibles, personajesDisponib
         ${bloqueCosteDesconocido}
         <div class="card-actions">
           <select class="select-modelo-plano" title="${I18N.t("app.planoCardHtml.modelo_de_imagen_para_regenerar")}">
-            ${opcionesModeloImagenCineHtml(MODELO_BARATO_ID)}
+            ${opcionesModeloImagenCineHtml(MODELO_SEEDREAM_ID)}
           </select>${hgExtrasHtml("imagen")}
-          <button type="button" class="mini-btn btn-gasto btn-regenerar" data-accion="regenerar">${botonCosteHtml(etiquetaRegenerar, PRECIO_IMAGEN_BARATO)}</button>
+          <button type="button" class="mini-btn btn-gasto btn-regenerar" data-accion="regenerar">${botonCosteHtml(etiquetaRegenerar, PRECIO_IMAGEN_SEEDREAM)}</button>
           ${botonVerPromptHtml("ver-prompt-regenerar", I18N.t("app.planoCardHtml.ver_editar_prompts"))}
+          <button type="button" class="mini-btn" data-accion="comparar-modelos" title="${escapeHtml(I18N.t("app.planoCardHtml.cmp_ayuda"))}">${I18N.t("app.planoCardHtml.cmp_boton")}</button>
           <button type="button" class="mini-btn" data-accion="animar">${I18N.t("app.planoCardHtml.animar")}</button>
           ${p.imagen_url ? `<button type="button" class="mini-btn" data-accion="crear-personaje-toma" title="${escapeHtml(I18N.t("app.planoCardHtml.crear_personaje_toma_ayuda"))}">${I18N.t("app.planoCardHtml.crear_personaje_toma")}</button>` : ""}
           ${p.tomas_video.length >= 1 ? `<button type="button" class="mini-btn" data-accion="cobertura">${I18N.t("app.planoCardHtml.crear_cobertura")}</button>` : ""}
@@ -5633,10 +5822,11 @@ function planoCardHtml(escenaId, p, lentes, propsDisponibles, personajesDisponib
           ${avisoPersonajeFaltante}
           ${avisoAnimarOrientacion}
           <textarea class="campo-animar-prompt" placeholder="${I18N.t("app.planoCardHtml.prompt_de_movimiento_en_ingles")}">${escapeHtml(p.movimiento_video || p.movimiento || "")}</textarea>
-          <select class="campo-animar-modelo">${opcionesModeloVideoHtml("seedance-1.5-pro")}</select>${hgExtrasHtml("video")}
+          <select class="campo-animar-modelo">${opcionesModeloVideoHtml(MODELO_VIDEO_DEF)}</select>${hgExtrasHtml("video")}
           <input class="campo-animar-duracion" value="5" placeholder='segundos o "auto"'>
           <span class="costo-estimado"></span>
           <select class="campo-animar-resolucion"></select>
+          ${Camara.html()}
           <label class="check-linea"><input type="checkbox" class="campo-animar-audio"> <span class="animar-audio-etq">${I18N.t("app.planoCardHtml.animar_con_audio")}</span></label>
           <p class="ayuda-campo animar-audio-nota hidden">${I18N.t("app.planoCardHtml.animar_con_audio_ayuda")}</p>
           ${AnimarSync.html()}
@@ -5680,7 +5870,7 @@ function escenaSeccionHtml(escena, lentes, propsDisponibles, personajesDisponibl
   // "Regenerar escena completa": todos los planos, con su coste.
   const pendientesIds = escena.planos.filter((p) => !(p.tomas && p.tomas.length)).map((p) => p.id);
   const pendientesEscena = pendientesIds.length;
-  const costeEscena = pendientesEscena * PRECIO_IMAGEN_BARATO;
+  const costeEscena = pendientesEscena * PRECIO_IMAGEN_SEEDREAM;
   const totalEscena = escena.planos.length;
   const tituloBotonEscena = pendientesEscena
     ? I18N.t("app.escenaSeccionHtml.genera_solo_los_plano_s", { pendientesEscena: pendientesEscena })
@@ -5694,13 +5884,13 @@ function escenaSeccionHtml(escena, lentes, propsDisponibles, personajesDisponibl
         </div>
         <div class="escena-header-actions">
           <select class="select-modelo-escena" title="${I18N.t("app.escenaSeccionHtml.modelo_de_imagen_para_generar")}">
-            ${opcionesModeloImagenCineHtml(MODELO_BARATO_ID)}
+            ${opcionesModeloImagenCineHtml(MODELO_SEEDREAM_ID)}
           </select>${hgExtrasHtml("imagen")}
           <button type="button" class="mini-btn btn-gasto btn-generar-escena" data-accion="generar-escena"
                   data-pendientes="${pendientesEscena}" data-pendientes-ids="${escapeHtml(pendientesIds.join(","))}"
                   ${pendientesEscena ? "" : "disabled"} title="${escapeHtml(tituloBotonEscena)}">${botonCosteHtml(I18N.t("app.escenaSeccionHtml.generar_escena"), costeEscena)}</button>
           <button type="button" class="mini-btn btn-gasto btn-regenerar-escena" data-accion="regenerar-escena-completa"
-                  data-total="${totalEscena}" title="${I18N.t("app.escenaSeccionHtml.una_toma_nueva_para_los", { totalEscena: totalEscena })}">${botonCosteHtml(I18N.t("app.escenaSeccionHtml.regenerar_escena_completa"), totalEscena * PRECIO_IMAGEN_BARATO)}</button>
+                  data-total="${totalEscena}" title="${I18N.t("app.escenaSeccionHtml.una_toma_nueva_para_los", { totalEscena: totalEscena })}">${botonCosteHtml(I18N.t("app.escenaSeccionHtml.regenerar_escena_completa"), totalEscena * PRECIO_IMAGEN_SEEDREAM)}</button>
           ${botonVerPromptHtml("ver-prompts-escena", I18N.t("app.escenaSeccionHtml.ver_editar_prompts"))}
           <button type="button" class="mini-btn" data-accion="anadir-plano">${I18N.t("app.escenaSeccionHtml.anadir_plano")}</button>
           <button type="button" class="mini-btn" data-accion="editar-escena">${I18N.t("app.escenaSeccionHtml.editar_escena")}</button>
@@ -5720,8 +5910,8 @@ function escenaSeccionHtml(escena, lentes, propsDisponibles, personajesDisponibl
         <label class="etiqueta-campo">${I18N.t("app.escenaSeccionHtml.lente")}</label>
         <select class="campo-anadir-lente">${opcionesLentesHtml(lentes, null)}</select>
         <label class="etiqueta-campo">${I18N.t("app.escenaSeccionHtml.modelo_imagen")}</label>
-        <select class="campo-anadir-modelo" title="${I18N.t("app.escenaSeccionHtml.modelo_de_imagen_para_este")}">${opcionesModeloImagenCineHtml(MODELO_BARATO_ID)}</select>${hgExtrasHtml("imagen")}
-        <button type="button" class="mini-btn btn-gasto" data-accion="generar-plano-nuevo">${botonCosteHtml(I18N.t("app.escenaSeccionHtml.generar_y_anadir"), PRECIO_IMAGEN_BARATO)}</button>
+        <select class="campo-anadir-modelo" title="${I18N.t("app.escenaSeccionHtml.modelo_de_imagen_para_este")}">${opcionesModeloImagenCineHtml(MODELO_SEEDREAM_ID)}</select>${hgExtrasHtml("imagen")}
+        <button type="button" class="mini-btn btn-gasto" data-accion="generar-plano-nuevo">${botonCosteHtml(I18N.t("app.escenaSeccionHtml.generar_y_anadir"), PRECIO_IMAGEN_SEEDREAM)}</button>
         ${botonVerPromptHtml("ver-prompt-anadir")}
         ${panelPromptHtml("anadir")}
         <p class="estado-linea"></p>
@@ -6203,7 +6393,7 @@ function renderHeaderGaleria(datos) {
     });
     if (!(p.tomas && p.tomas.length)) planosPendientes += 1;
   }));
-  const pendienteEstimado = planosPendientes * PRECIO_IMAGEN_BARATO;
+  const pendienteEstimado = planosPendientes * PRECIO_IMAGEN_SEEDREAM;
   const pl = (n, uno, varios) => `${n} ${n === 1 ? uno : varios}`;
   const cifra = (etq, valor, nota, claseValor = "") => `
       <div class="cifra-caja">
@@ -6218,7 +6408,7 @@ function renderHeaderGaleria(datos) {
     </div>`;
   const botonTodoPendiente = planosPendientes
     ? `<div class="galeria-acciones-globales">
-        <select id="select-modelo-todo-pendiente" title="${I18N.t("app.renderHeaderGaleria.modelo_de_imagen_para_todos")}">${opcionesModeloImagenCineHtml(MODELO_BARATO_ID)}</select>${hgExtrasHtml("imagen")}
+        <select id="select-modelo-todo-pendiente" title="${I18N.t("app.renderHeaderGaleria.modelo_de_imagen_para_todos")}">${opcionesModeloImagenCineHtml(MODELO_SEEDREAM_ID)}</select>${hgExtrasHtml("imagen")}
         <button type="button" class="mini-btn btn-gasto" id="btn-generar-todo-pendiente" data-pendientes="${planosPendientes}">${botonCosteHtml(I18N.t("app.renderHeaderGaleria.generar_todo_lo_pendiente"), pendienteEstimado)}</button>
         <button type="button" class="mini-btn btn-ver-prompt" id="btn-ver-prompts-pendiente">${I18N.t("app.renderHeaderGaleria.ver_editar_prompts")}</button>
       </div>
@@ -6402,7 +6592,7 @@ function bindHeaderListeners(datos) {
     alternarPanelPromptsLote(document.getElementById("prompts-pendiente-panel"), {
       url: `/api/proyectos/${encodeURIComponent(cineProyecto)}/prompts`,
       body: () => ({ seleccion: clavesPendientes(datos),
-                     modelo: document.getElementById("select-modelo-todo-pendiente")?.value || MODELO_BARATO_ID }),
+                     modelo: document.getElementById("select-modelo-todo-pendiente")?.value || MODELO_SEEDREAM_ID }),
       aplicar: (clave, campo, valor) => aplicarEnEdicionPlano(cardDeClave(clave), campo, valor),
     }));
   document.getElementById("select-modelo-todo-pendiente")?.addEventListener("change", (e) => {
@@ -6952,7 +7142,7 @@ async function generarTodoPendiente(datos, clavesForzadas = null) {
   const promptsEditados = promptsEditadosDe(document.getElementById("prompts-pendiente-panel"), pendientes);
   const nEditados = Object.keys(promptsEditados || {}).length;
 
-  const modelo = document.getElementById("select-modelo-todo-pendiente")?.value || MODELO_BARATO_ID;
+  const modelo = document.getElementById("select-modelo-todo-pendiente")?.value || MODELO_SEEDREAM_ID;
   const coste = costePlanosImagen(modelo, planosGaleria(pendientes));
   // Desglose por escena con el MISMO cálculo que el total (GPT Image cobra
   // distinto cada plano). 1.6.1: aquí se usaba una variable `precio` que dejó
@@ -6972,7 +7162,7 @@ async function generarTodoPendiente(datos, clavesForzadas = null) {
   const notaSaldo = await notaSaldoDesconocido(proveedorDeModelo(modelo));
   const confirmado = await confirmarGasto(
     I18N.t("app.generarTodoPendiente.generar_los_planos_pendientes_de", { length: pendientes.length, cineProyecto: cineProyecto, v: nEditados ? (" " + I18N.t("app.generarTodoPendiente.con_el_prompt_editado", { nEditados: nEditados }) + "") : "", modelo: etiquetaModeloImagen(modelo), v2: textoPrecio, desglose: desglose, coste: textoCosteGasto(coste) }) + (notaSaldo ? `\n\n${notaSaldo}` : ""),
-    coste, proveedorDeModelo(modelo),
+    coste, proveedorDeModelo(modelo), { lote: pendientes.length },
   );
   if (!confirmado) return;
 
@@ -6981,7 +7171,7 @@ async function generarTodoPendiente(datos, clavesForzadas = null) {
   if (boton) { boton.disabled = true; boton.textContent = I18N.t("app.generarTodoPendiente.generando"); }
   try {
     const data = await postGeneracionLote(`/api/proyectos/${encodeURIComponent(cineProyecto)}/regenerar`,
-      { seleccion: pendientes, modelo, prompts_editados: promptsEditados,
+      { seleccion: pendientes, modelo, prompts_editados: promptsEditados, confirmado: true,
         parametros_hg: hgExtrasDe(document.getElementById("select-modelo-todo-pendiente")) });
     if (!data) {
       if (boton) { boton.disabled = false; boton.innerHTML = textoBoton; }
@@ -7047,7 +7237,7 @@ function manejarInputCostoEstimado(e) {
   // referencia) y el maximo de referencias del modelo.
   if (e.target.matches(".campo-anadir-modelo, .campo-anadir-personajes, .campo-anadir-props, .campo-anadir-ubicacion")) {
     const seccion = e.target.closest(".escena-seccion");
-    const modelo = seccion.querySelector(".campo-anadir-modelo")?.value || MODELO_BARATO_ID;
+    const modelo = seccion.querySelector(".campo-anadir-modelo")?.value || MODELO_SEEDREAM_ID;
     const boton = seccion.querySelector('[data-accion="generar-plano-nuevo"]');
     if (boton) boton.innerHTML = botonCosteHtml(I18N.t("app.manejarInputCostoEstimado.generar_y_anadir"), costeAnadirPlano(seccion, modelo));
     limitarRefsPlano(modelo, seccion.querySelector(".anadir-plano-panel"));
@@ -7136,12 +7326,13 @@ function manejarClickGaleria(e) {
     "cobertura": () => card.querySelector(".cobertura-panel").classList.toggle("hidden"),
     "guardar-edicion": () => guardarEdicionPlano(escenaId, planoId, card),
     "regenerar": () => regenerarPlano(escenaId, planoId, card),
+    "comparar-modelos": () => compararModelosPlano(escenaId, planoId, card),
     "lanzar-animar": () => lanzarAnimarPlano(escenaId, planoId, card),
     "lanzar-cobertura": () => lanzarCobertura(escenaId, planoId, card),
     "ver-prompt-regenerar": () => {     // UN solo botón: enseña el prompt de la imagen y, debajo, el de la animación
       alternarPanelPrompt(card.querySelector('[data-prompt-panel="regenerar"]'), {
         url: urlPromptPlano(escenaId, planoId),
-        body: () => ({ accion: "regenerar", modelo: card.querySelector(".select-modelo-plano")?.value || MODELO_BARATO_ID }),
+        body: () => ({ accion: "regenerar", modelo: card.querySelector(".select-modelo-plano")?.value || MODELO_SEEDREAM_ID }),
         aplicar: (campo, valor) => aplicarEnEdicionPlano(card, campo, valor),
       });
       alternarPanelPrompt(card.querySelector('[data-prompt-panel="animar"]'), {
@@ -7165,7 +7356,7 @@ function manejarClickGaleria(e) {
     }),
     "ver-prompts-escena": () => alternarPanelPromptsLote(seccion.querySelector(".prompts-lote-panel"), {
       url: `/api/proyectos/${encodeURIComponent(cineProyecto)}/prompts`,
-      body: () => ({ seleccion: [escenaId], modelo: seccion.querySelector(".select-modelo-escena")?.value || MODELO_BARATO_ID }),
+      body: () => ({ seleccion: [escenaId], modelo: seccion.querySelector(".select-modelo-escena")?.value || MODELO_SEEDREAM_ID }),
       aplicar: (clave, campo, valor) => aplicarEnEdicionPlano(cardDeClave(clave), campo, valor),
     }),
     "seleccionar-toma": () => seleccionarToma(escenaId, planoId, Number(btn.dataset.numero)),
@@ -7184,6 +7375,7 @@ function manejarClickGaleria(e) {
       if (!r.ok) { avisar(data.detail || `HTTP ${r.status}`); return; }
       personajesCache = null;   // la lista de personajes se vuelve a pedir
       avisoBreve(I18N.t("app.planoCardHtml.crear_personaje_toma_hecho", { nombre }));
+      Hoja.proponer(nombre);
     },
     "toggle-prop-edicion": () => btn.classList.toggle("seleccionado"),
     "toggle-seleccion": () => btn.classList.toggle("seleccionado"),
@@ -7235,7 +7427,7 @@ async function guardarEscena(escenaId, seccion) {
 // "Regenerar escena completa", aparte y siempre con confirmacion.
 async function generarEscena(escenaId, seccion) {
   const boton = seccion.querySelector('[data-accion="generar-escena"]');
-  const modelo = seccion.querySelector(".select-modelo-escena")?.value || MODELO_BARATO_ID;
+  const modelo = seccion.querySelector(".select-modelo-escena")?.value || MODELO_SEEDREAM_ID;
   const nombre = seccion.querySelector(".escena-header h3")?.textContent?.trim() || escenaId;
   const pendientesIds = (boton.dataset.pendientesIds || "").split(",").filter(Boolean);
   if (!pendientesIds.length) {
@@ -7244,7 +7436,7 @@ async function generarEscena(escenaId, seccion) {
   }
   const costeEscena = costePlanosImagen(modelo, planosGaleria(pendientesIds.map((id) => `${escenaId}/${id}`)));
   const seleccion = pendientesIds.map((id) => `${escenaId}/${id}`);
-    if (!await confirmarGasto(I18N.t("app.generarEscena.generar_los_plano_s_pendientes", { length: pendientesIds.length, nombre: nombre, modelo: etiquetaModeloImagen(modelo), v: textoPromptsEditados(seccion, seleccion), costeEscena: textoCosteGasto(costeEscena) }), costeEscena, proveedorDeModelo(modelo))) return;
+    if (!await confirmarGasto(I18N.t("app.generarEscena.generar_los_plano_s_pendientes", { length: pendientesIds.length, nombre: nombre, modelo: etiquetaModeloImagen(modelo), v: textoPromptsEditados(seccion, seleccion), costeEscena: textoCosteGasto(costeEscena) }), costeEscena, proveedorDeModelo(modelo), { lote: pendientesIds.length })) return;
   await lanzarLoteEscena(escenaId, nombre, boton, seleccion, modelo, I18N.t("app.generarEscena.generar_escena", { nombre: nombre }));
 }
 
@@ -7258,7 +7450,7 @@ function textoPromptsEditados(seccion, seleccion) {
 // por debajo del umbral de Ajustes: es la accion cara de la cabecera.
 async function regenerarEscenaCompleta(escenaId, seccion) {
   const boton = seccion.querySelector('[data-accion="regenerar-escena-completa"]');
-  const modelo = seccion.querySelector(".select-modelo-escena")?.value || MODELO_BARATO_ID;
+  const modelo = seccion.querySelector(".select-modelo-escena")?.value || MODELO_SEEDREAM_ID;
   const nombre = seccion.querySelector(".escena-header h3")?.textContent?.trim() || escenaId;
   const total = Number(boton.dataset.total) || 0;
   const planosEscena = planosGaleria(null, escenaId);
@@ -7279,7 +7471,7 @@ async function lanzarLoteEscena(escenaId, nombre, boton, seleccion, modelo, etiq
   const promptsEditados = promptsEditadosDe(boton.closest(".escena-seccion")?.querySelector(".prompts-lote-panel"), seleccion);
   try {
     const data = await postGeneracionLote(`/api/proyectos/${encodeURIComponent(cineProyecto)}/regenerar`,
-      { seleccion, modelo, prompts_editados: promptsEditados,
+      { seleccion, modelo, prompts_editados: promptsEditados, confirmado: true,   // aquí solo se llega tras confirmar la escena
         parametros_hg: hgExtrasDe(boton.closest(".escena-seccion")?.querySelector(".select-modelo-escena")) });
     if (!data) { restaurar(); return; }
     const job = await esperarJob(data.job_id, etiquetaJob);
@@ -7310,7 +7502,7 @@ function cuerpoAnadirPlano(seccion) {
     ubicacion: sinUbicacionFija ? "__sin_ubicacion__" : (ubicacionSel || null),
     ubicacion_descripcion: (!ubicacionSel || sinUbicacionFija) ? (ubicacionTexto || null) : null,
     lente: seccion.querySelector(".campo-anadir-lente").value || null,
-    modelo: seccion.querySelector(".campo-anadir-modelo")?.value || MODELO_BARATO_ID,
+    modelo: seccion.querySelector(".campo-anadir-modelo")?.value || MODELO_SEEDREAM_ID,
     parametros_hg: hgExtrasDe(seccion.querySelector(".campo-anadir-modelo")),
   };
 }
@@ -7416,10 +7608,75 @@ async function guardarEdicionPlano(escenaId, planoId, card) {
   }
 }
 
+// 1.35.1 (punto 13): «Comparar modelos». El mismo plano con 2-3 modelos, coste a la vista y confirmación; la toma elegida no cambia hasta «Usar esta toma».
+const MODELOS_COMPARAR = [
+  ["bytedance/seedream/v5/pro", "Seedream 5.0 Pro", true],
+  ["openai/gpt-image-2.5/flare:medium", "GPT Image 2.5 Flare (medium)", true],
+  ["fal-ai/nano-banana-pro", "Nano Banana Pro", false],
+];
+async function compararModelosPlano(escenaId, planoId, card) {
+  const base = `/api/proyectos/${encodeURIComponent(cineProyecto)}/escenas/${encodeURIComponent(escenaId)}/planos/${encodeURIComponent(planoId)}`;
+  Modal.crear({ titulo: I18N.t("app.planoCardHtml.cmp_titulo", { plano: `${escenaId}/${planoId}` }), id: "comparar-modal", html: `<div class="comparar-modelos">
+    <p class="ayuda-campo">${escapeHtml(I18N.t("app.planoCardHtml.cmp_intro"))}</p>
+    <div class="cmp-modelos">${MODELOS_COMPARAR.map(([id, nombre, on]) => `<label class="cmp-modelo"><input type="checkbox" value="${escapeHtml(id)}"${on ? " checked" : ""}> ${escapeHtml(nombre)}</label>`).join("")}</div>
+    <p class="cmp-coste estado-linea"></p>
+    <button type="button" class="btn-gasto cmp-generar">${escapeHtml(I18N.t("app.planoCardHtml.cmp_generar"))}</button>
+    <p class="cmp-estado estado-linea"></p>
+    <div class="cmp-resultados"></div></div>` });
+  const raiz = document.getElementById("comparar-modal");
+  const cajas = () => [...raiz.querySelectorAll(".cmp-modelos input:checked")].map((c) => c.value);
+  const costeEl = raiz.querySelector(".cmp-coste"), estadoEl = raiz.querySelector(".cmp-estado"), boton = raiz.querySelector(".cmp-generar"), res = raiz.querySelector(".cmp-resultados");
+  let est = null;
+  const estimar = async () => {
+    est = null; boton.disabled = true;
+    const n = cajas().length;
+    if (n < 2 || n > 3) { costeEl.textContent = I18N.t("app.planoCardHtml.cmp_minimo"); return; }
+    try {
+      const r = await fetch(`${base}/comparar/estimar?modelos=${encodeURIComponent(cajas().join(","))}`);
+      const d = await r.json();
+      if (!r.ok) throw new Error(d.detail || r.status);
+      est = d; costeEl.textContent = I18N.t("app.planoCardHtml.cmp_total", { coste: d.texto }); boton.disabled = false;
+    } catch (err) { costeEl.textContent = I18N.t("app.planoCardHtml.cmp_error", { message: err.message }); }
+  };
+  raiz.querySelectorAll(".cmp-modelos input").forEach((c) => c.addEventListener("change", estimar));
+  estimar();
+  boton.addEventListener("click", async () => {
+    if (boton.disabled || !est) return;
+    boton.disabled = true;     // antes del diálogo: por debajo del umbral no hay diálogo
+    const nombres = est.modelos.map((m) => m.nombre).join(", ");
+    if (!await confirmarGasto(I18N.t("app.planoCardHtml.cmp_confirmar", { nombre: `${escenaId}/${planoId}`, modelos: nombres, coste: est.texto }), est.coste_total)) { boton.disabled = false; return; }
+    estadoEl.textContent = I18N.t("app.planoCardHtml.cmp_generando");
+    try {
+      const r = await fetch(`${base}/comparar`, { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ modelos: est.modelos.map((m) => m.modelo), confirmado: true }) });
+      const d = await r.json();
+      if (!r.ok) throw new Error(d.detail || r.status);
+      const job = await esperarJob(d.job_id, `Comparar ${escenaId}/${planoId}`);
+      const comparacion = (job.resultado || {}).comparacion || [];
+      estadoEl.textContent = "";
+      res.innerHTML = comparacion.map((c, i) => `<figure class="cmp-toma">
+        ${c.ok && c.url ? `<img src="${escapeHtml(c.url)}" alt="${escapeHtml(c.nombre)}" loading="lazy">` : `<p class="estado-linea error">${escapeHtml(I18N.t("app.planoCardHtml.cmp_fallo", { message: c.error || "" }))}</p>`}
+        <figcaption>${escapeHtml(c.nombre)}${c.ok ? ` <button type="button" class="mini-btn cmp-usar" data-i="${i}">${escapeHtml(I18N.t("app.planoCardHtml.cmp_usar"))}</button>` : ""}</figcaption></figure>`).join("");
+      res.querySelectorAll(".cmp-usar").forEach((b) => b.addEventListener("click", async () => {
+        const toma = comparacion[Number(b.dataset.i)].toma;
+        const rr = await fetch(`${base}/toma-seleccionada`, { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ numero: toma }) });
+        if (!rr.ok) { estadoEl.textContent = I18N.t("app.planoCardHtml.cmp_error", { message: (await rr.json()).detail || rr.status }); return; }
+        res.querySelectorAll(".cmp-usar").forEach((x) => { x.disabled = false; x.textContent = I18N.t("app.planoCardHtml.cmp_usar"); });
+        b.disabled = true; b.textContent = I18N.t("app.planoCardHtml.cmp_usada");
+        await refrescarGaleriaSelectivo({ planos: [{ escenaId, planoId }] });
+      }));
+      await refrescarGaleriaSelectivo({ planos: [{ escenaId, planoId }] });
+    } catch (err) {
+      estadoEl.textContent = I18N.t("app.planoCardHtml.cmp_error", { message: err.message });
+    }
+    boton.disabled = false;
+  });
+}
+
 async function regenerarPlano(escenaId, planoId, card) {
   const badge = card.querySelector(".badge");
   const boton = card.querySelector('[data-accion="regenerar"]');
-  const modelo = card.querySelector(".select-modelo-plano")?.value || MODELO_BARATO_ID;
+  const modelo = card.querySelector(".select-modelo-plano")?.value || MODELO_SEEDREAM_ID;
   const costeRegenerarPlano = costePlanoDeCard(card, modelo);
   const promptEditado = promptEditadoDe(card.querySelector('[data-prompt-panel="regenerar"]'));
   if (boton.disabled) return;
@@ -7470,6 +7727,11 @@ function revelaCaraJs(texto) {
 async function lanzarAnimarPlano(escenaId, planoId, card) {
   // 1.33.6: con «Sincronizar labios» el panel hace los dos pasos (animar y luego sincronizar) sin ventana aparte.
   const cajaSync = card.querySelector(".campo-animar-audio");
+  const conCamara = Camara.activa(card.querySelector(".animar-panel"));
+  if (conCamara && cajaSync?.checked) {     // antes de gastar en voz: la cámara y el lip-sync no van juntos
+    card.querySelector(".animar-panel > .estado-linea").textContent = Camara.avisoSinAudio();
+    return;
+  }
   if (cajaSync?.dataset.sync && cajaSync.checked) return AnimarSync.lanzar(card, cineProyecto, escenaId, planoId);
   // 1.33.4: un solo botón «Animar»; con «Con audio» se genera la voz (si falta) y se anima con lip-sync. Sin el interruptor NO se gasta nada en voz.
   if (card.querySelector(".campo-animar-audio")?.checked && typeof Dialogos !== "undefined") {
@@ -7499,14 +7761,23 @@ async function lanzarAnimarPlano(escenaId, planoId, card) {
   const estadoEl = card.querySelector(".animar-panel > .estado-linea");
   const boton = card.querySelector('[data-accion="lanzar-animar"]');
   if (boton.disabled) return;
-  const costeAnimar = esModeloHiggsfield(modelo)
+  let costeAnimar = esModeloHiggsfield(modelo)
     ? costeDeElemento(card.querySelector(".animar-panel .costo-estimado"))
     : costeVideoEstimado(modelo, duracion, resolucion);
   boton.disabled = true;  // antes del dialogo: por debajo del umbral no hay dialogo
+  let camara = null;
+  try {
+    camara = await Camara.preparar(card.querySelector(".animar-panel"));   // coste del servidor y referencias, antes de gastar
+  } catch (err) {
+    estadoEl.textContent = I18N.t("app.lanzarAnimarPlano.error", { message: err.message });
+    boton.disabled = false;
+    return;
+  }
+  if (camara) costeAnimar = camara.coste;
   const planoRev = PLANOS_CINE.get(claveMapaPlano(escenaId, planoId));
   if (planoRev && normalizarNombresJs(planoRev.personajes).length && revelaCaraJs(promptMovimiento) &&
       !await confirmarAccion(I18N.t("app.lanzarAnimarPlano.revelado"), { titulo: I18N.t("app.lanzarAnimarPlano.revelado_titulo"), confirmar: I18N.t("app.lanzarAnimarPlano.revelado_seguir"), cancelar: I18N.t("app.lanzarAnimarPlano.revelado_cancelar"), tipo: "neutro" })) return;
-  if (!await confirmarGasto(I18N.t("app.lanzarAnimarPlano.animar_con_s", { escenaId: escenaId, planoId: planoId, modelo: modelo, duracion: duracion, v: resolucion ? `, ${resolucion}` : "", v2: editado ? (" " + I18N.t("app.lanzarAnimarPlano.con_el_prompt_editado") + "") : "", costeAnimar: textoCosteGasto(costeAnimar) }), costeAnimar)) {
+  if (!await confirmarGasto(I18N.t("app.lanzarAnimarPlano.animar_con_s", { escenaId: escenaId, planoId: planoId, modelo: camara ? "MiniMax H3 Max" : modelo, duracion: duracion, v: camara ? `, ${camara.resolucion}, ${camara.nombre}` : (resolucion ? `, ${resolucion}` : ""), v2: editado ? (" " + I18N.t("app.lanzarAnimarPlano.con_el_prompt_editado") + "") : "", costeAnimar: textoCosteGasto(costeAnimar) }), costeAnimar)) {
     boton.disabled = false;
     return;
   }
@@ -7520,7 +7791,7 @@ async function lanzarAnimarPlano(escenaId, planoId, card) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ prompt_movimiento: promptMovimiento || null, modelo, duracion, resolucion,
                                proveedor: card.querySelector(".campo-animar-proveedor")?.value || null,
-                               parametros_hg: hgExtrasDe(card.querySelector(".campo-animar-modelo")) }),
+                               parametros_hg: hgExtrasDe(card.querySelector(".campo-animar-modelo")), camara: camara?.camara || null }),
       }
     );
     const data = await r.json();
@@ -7633,7 +7904,7 @@ async function registrarCosteRealToma(escenaId, planoId, tipo, numero) {
 }
 
 // 1.31.2 (H3): «Integrar en la escena»: toma NUEVA con un modelo de edición a partir de la imagen actual (reilumina, escala, sombras de contacto).
-const MODELO_INTEGRAR_ID = "openai/gpt-image-2.6/flare:medium";
+const MODELO_INTEGRAR_ID = "bytedance/seedream/v5/pro";
 async function integrarTomaEnEscena(escenaId, planoId, numero) {
   const coste = precioModeloImagen(MODELO_INTEGRAR_ID);
   if (!await confirmarGasto(I18N.t("app.visorLateralPlanoHtml.integrar_confirmar", { escenaId: escenaId, planoId: planoId, numero: numero, coste: textoCosteGasto(coste) }), coste)) return;
@@ -8177,9 +8448,9 @@ async function renderModoPlanoUnico() {
       <select id="plano-lente-select"></select>
 
       <label>${I18N.t("app.renderModoPlanoUnico.modelo_de_imagen")}</label>
-      <select id="plano-modelo-select" title="${I18N.t("app.renderModoPlanoUnico.modelo_de_imagen_para_este")}">${opcionesModeloImagenCineHtml(MODELO_BARATO_ID)}</select>${hgExtrasHtml("imagen")}
+      <select id="plano-modelo-select" title="${I18N.t("app.renderModoPlanoUnico.modelo_de_imagen_para_este")}">${opcionesModeloImagenCineHtml(MODELO_SEEDREAM_ID)}</select>${hgExtrasHtml("imagen")}
 
-      <button type="button" class="mini-btn btn-gasto" id="btn-generar-plano">${botonCosteHtml(I18N.t("app.renderModoPlanoUnico.generar_plano"), PRECIO_IMAGEN_BARATO)}</button>
+      <button type="button" class="mini-btn btn-gasto" id="btn-generar-plano">${botonCosteHtml(I18N.t("app.renderModoPlanoUnico.generar_plano"), PRECIO_IMAGEN_SEEDREAM)}</button>
       <button type="button" class="mini-btn btn-ver-prompt" id="btn-ver-prompt-plano-unico">${I18N.t("app.renderModoPlanoUnico.ver_editar_prompt")}</button>
       ${panelPromptHtml("plano-unico")}
       <p class="estado-linea" id="plano-estado"></p>
@@ -8244,7 +8515,7 @@ function cuerpoPlanoUnico() {
     ubicacion_descripcion: ubicacionSel ? null : (ubicacionTexto || null),
     lente: document.getElementById("plano-lente-select").value || null,
     proyecto: cineProyecto || PROYECTO_SUELTOS,
-    modelo: document.getElementById("plano-modelo-select")?.value || MODELO_BARATO_ID,
+    modelo: document.getElementById("plano-modelo-select")?.value || MODELO_SEEDREAM_ID,
     parametros_hg: hgExtrasDe(document.getElementById("plano-modelo-select")),
   };
 }
@@ -8327,7 +8598,7 @@ function mostrarResultadoPlano(plano, proyecto) {
       <p class="card-desc">${escapeHtml(plano.prompt_final || plano.prompt || "")}</p>
       <div class="animar-panel">
         <textarea class="campo-resultado-movimiento" placeholder="${I18N.t("app.mostrarResultadoPlano.prompt_de_movimiento_en_ingles")}"></textarea>
-        <select class="campo-resultado-modelo">${opcionesModeloVideoHtml("seedance-1.5-pro")}</select>
+        <select class="campo-resultado-modelo">${opcionesModeloVideoHtml(MODELO_VIDEO_DEF)}</select>
         <input class="campo-resultado-duracion" value="5" placeholder='segundos o "auto"'>
         <span class="costo-estimado campo-resultado-costo"></span>
         <select class="campo-resultado-resolucion"></select>
@@ -8771,6 +9042,11 @@ function resolRecCompleto(prefijo) {
   return RESOL_TIPOS.every((t) => st[t].faltantes.every((n) => st[t].mapa[n]));
 }
 
+function resolRecPendientes(prefijo) {
+  const st = resolRecEstado[prefijo];
+  return st ? RESOL_TIPOS.reduce((a, t) => a + st[t].faltantes.filter((n) => !st[t].mapa[n]).length, 0) : 0;
+}
+
 // 1.33.6: qué personaje, ubicación o prop falta por resolver y en qué plano (o escena) aparece, en vez del mensaje genérico.
 // Devuelve "" si no se puede detallar (entonces se usa el aviso de siempre).
 function textoFaltantesResolucion(prefijo, secuencia) {
@@ -9005,6 +9281,7 @@ function resolRecRenderYBind(prefijo, contenedor, faltantes, hooks) {
   // hacer que un reload de fondo re-mostrara el panel con la lista vieja.
   hooks.onFaltantesActualizados?.(faltantes);
   hooks.onCambio?.();
+  if (prefijo !== "anadir-escena") window.CinePasos?.refrescarPrincipal?.();   // 1.35.1: el botón principal dice cuántos quedan
 }
 
 function _resolRecFaltantesActuales(prefijo) {
@@ -9307,7 +9584,7 @@ function resolRecBind(prefijo, contenedor, hooks) {
         // hay dialogo, y sin esto un doble clic regeneraria (y cobraria) dos veces.
         botonRegenerar.disabled = true;
         const descripcion = panel.querySelector(".resol-regenerar-desc").value.trim();
-        if (!await confirmarGasto(I18N.t("app.resolRecBind.regenerar_las_referencias_de_esto", { nombreReal: nombreReal, COSTE_REGENERAR_ELEMENTO: fmtUsd(COSTE_REGENERAR_ELEMENTO), MODELO_BARATO_ID: etiquetaModeloImagen(MODELO_BARATO_ID) }), COSTE_REGENERAR_ELEMENTO)) {
+        if (!await confirmarGasto(I18N.t("app.resolRecBind.regenerar_las_referencias_de_esto", { nombreReal: nombreReal, COSTE_REGENERAR_ELEMENTO: fmtUsd(COSTE_REGENERAR_ELEMENTO), MODELO_BARATO_ID: etiquetaModeloImagen(MODELO_SEEDREAM_ID) }), COSTE_REGENERAR_ELEMENTO)) {
           botonRegenerar.disabled = false;
           return;
         }
@@ -9388,7 +9665,7 @@ async function _resolRecLoteCrearEnviar(prefijo, tipo, nombres, contenedor, hook
   const lista = nombres.map((n) => `  · ${n}`).join("\n");
   const ok = await confirmarGasto(
     I18N.t("app._resolRecLoteCrearEnviar.crear", { length: nombres.length, v: cfg.titulo.toLowerCase(), lista: lista })
-    + I18N.t("app._resolRecLoteCrearEnviar.coste_estimado_1_imagen_con", { coste: fmtUsd(coste), length: nombres.length, coste2: fmtUsd(cfg.coste), MODELO_BARATO_ID: etiquetaModeloImagen(MODELO_BARATO_ID) })
+    + I18N.t("app._resolRecLoteCrearEnviar.coste_estimado_1_imagen_con", { coste: fmtUsd(coste), length: nombres.length, coste2: fmtUsd(cfg.coste), MODELO_BARATO_ID: etiquetaModeloImagen(MODELO_SEEDREAM_ID) })
     + I18N.t("app._resolRecLoteCrearEnviar.la_descripcion_de_cada_uno")
     + (animacion ? I18N.t("app._resolRecLoteCrearEnviar.se_crearan_en_el_estilo", { proyectoActivo: proyectoActivo }) : ""),
     coste,
@@ -9404,7 +9681,7 @@ async function _resolRecLoteCrearEnviar(prefijo, tipo, nombres, contenedor, hook
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          nombre: n, descripcion: _resolRecHumanizar(n), n_refs: N_REFS_SINTETICO_DEFAULT, modelo: MODELO_BARATO_ID,
+          nombre: n, descripcion: _resolRecHumanizar(n), n_refs: N_REFS_SINTETICO_DEFAULT, modelo: MODELO_SEEDREAM_ID,
           proyecto: animacion ? proyectoActivo : null,
         }),
       });
@@ -9419,6 +9696,7 @@ async function _resolRecLoteCrearEnviar(prefijo, tipo, nombres, contenedor, hook
       fallos.push(`${n}: ${err.message}`);
     }
   }
+  if (tipo === "personajes") Hoja.proponer(nombres);
   estadoEl.textContent = "";
   if (fallos.length) avisar(I18N.t("app._resolRecLoteCrearEnviar.error_al_crear_de", { length: fallos.length, length2: nombres.length, v: fallos.join("\n") }));
   resolRecAplicarSiCompleto(prefijo, contenedor, hooks);
@@ -9859,7 +10137,9 @@ function mostrarResultadoGuion(data, proyecto) {
     debounceId = setTimeout(() => actualizarEditorGuion(proyecto), 350);
   });
 
-  document.getElementById("btn-guardar-secuencia").addEventListener("click", () => guardarSecuenciaDesdeGuion(proyecto));
+  const botonGuardarSec = document.getElementById("btn-guardar-secuencia");
+  botonGuardarSec.guardar = () => guardarSecuenciaDesdeGuion(proyecto);   // 1.35.1: lo usa «Continuar a Imágenes» del botón principal
+  botonGuardarSec.addEventListener("click", botonGuardarSec.guardar);
 }
 
 function renderResumenGuion(totalEscenas, totalPlanos) {
@@ -10011,6 +10291,7 @@ async function guardarSecuenciaDesdeGuion(proyectoSugerido) {
     // 1.6.1: guardado -> editor cerrado, aviso y a la galería. Para volver a
     // editar, «Editar JSON». Si falla (catch), el editor sigue abierto.
     await trasGuardarStoryboard("guion", data);
+    return true;
   } catch (err) {
     if (err.errores?.length) renderAvisoErroresGuion(err.errores);
     estadoEl.textContent = I18N.t("app.guardarSecuenciaDesdeGuion.error", { message: err.message });
@@ -10049,7 +10330,7 @@ function renderModoGuionCompleto() {
       </div>
       <div id="storyboard-coherencia"></div>
       <div class="storyboard-acciones">
-        <select id="storyboard-modelo-imagen" title="${I18N.t("app.renderModoGuionCompleto.modelo_de_imagen_para_todos")}">${opcionesModeloImagenCineHtml(MODELO_BARATO_ID)}</select>${hgExtrasHtml("imagen")}
+        <select id="storyboard-modelo-imagen" title="${I18N.t("app.renderModoGuionCompleto.modelo_de_imagen_para_todos")}">${opcionesModeloImagenCineHtml(MODELO_SEEDREAM_ID)}</select>${hgExtrasHtml("imagen")}
         <button type="button" class="mini-btn btn-gasto" id="btn-generar-storyboard">${I18N.t("app.renderModoGuionCompleto.generar_storyboard_completo")}</button>
         <span class="coste-boton" id="storyboard-costo-imagen"></span>
         <button type="button" class="mini-btn btn-ver-prompt" id="btn-ver-prompts-storyboard">${I18N.t("app.renderModoGuionCompleto.ver_editar_prompts")}</button>
@@ -10057,7 +10338,7 @@ function renderModoGuionCompleto() {
       </div>
       <div class="prompts-lote-panel hidden" id="prompts-storyboard-panel"></div>
       <div class="storyboard-acciones">
-        <label class="campo-t"><span class="etiqueta-campo">${I18N.t("app.renderModoGuionCompleto.t_modelo_video")}</span><select id="storyboard-modelo">${opcionesModeloVideoHtml("seedance-1.5-pro")}</select></label>${hgExtrasHtml("video")}
+        <label class="campo-t"><span class="etiqueta-campo">${I18N.t("app.renderModoGuionCompleto.t_modelo_video")}</span><select id="storyboard-modelo">${opcionesModeloVideoHtml(MODELO_VIDEO_DEF)}</select></label>${hgExtrasHtml("video")}
         <label class="campo-t"><span class="etiqueta-campo">${I18N.t("app.renderModoGuionCompleto.t_duracion")}</span><input id="storyboard-duracion" value="5" placeholder='segundos o "auto"'></label>
         <span class="costo-estimado" id="storyboard-costo-estimado"></span>
         <label class="campo-t"><span class="etiqueta-campo">${I18N.t("app.renderModoGuionCompleto.t_resolucion")}</span><select id="storyboard-resolucion"></select></label>
@@ -10112,7 +10393,7 @@ function renderModoGuionCompleto() {
         const datos = JSON.parse(document.getElementById("storyboard-json").value);
         return { proyecto: proyectoActivoCine() || datos.proyecto, escenas: datos.escenas,
                  orientacion: document.getElementById("storyboard-orientacion")?.value || "16:9",
-                 modelo: document.getElementById("storyboard-modelo-imagen")?.value || MODELO_BARATO_ID };
+                 modelo: document.getElementById("storyboard-modelo-imagen")?.value || MODELO_SEEDREAM_ID };
       },
       aplicar: aplicarEnJsonStoryboard,
     }));
@@ -10360,6 +10641,7 @@ async function guardarStoryboardJson() {
     const data = await postGuardarSecuencia(datos.proyecto, datos, document.getElementById("storyboard-orientacion")?.value || "16:9");
     estadoEl.textContent = "";
     await trasGuardarStoryboard("storyboard", data);
+    return true;
   } catch (err) {
     estadoEl.textContent = I18N.t("app.guardarSecuenciaDesdeGuion.error", { message: err.message });
   } finally {
@@ -10391,7 +10673,7 @@ async function generarStoryboard() {
   if (!datos) return;
 
   const orientacion = document.getElementById("storyboard-orientacion")?.value || "16:9";
-  const modelo = document.getElementById("storyboard-modelo-imagen")?.value || MODELO_BARATO_ID;
+  const modelo = document.getElementById("storyboard-modelo-imagen")?.value || MODELO_SEEDREAM_ID;
   const total = datos.escenas.reduce((acc, e) => acc + ((e.planos || []).length), 0);
   const costeStoryboard = costeStoryboardJson(datos, modelo, orientacion);
   // Desactivado ya: la comprobacion de guardado es una llamada al servidor
@@ -10416,7 +10698,7 @@ async function generarStoryboard() {
     boton.disabled = false;
     return;
   }
-  if (!await confirmarGasto(I18N.t("app.generarStoryboard.generar_el_storyboard_completo_plano", { total: total, modelo: etiquetaModeloImagen(modelo), costeStoryboard: textoCosteGasto(costeStoryboard) }), costeStoryboard, proveedorDeModelo(modelo))) {
+  if (!await confirmarGasto(I18N.t("app.generarStoryboard.generar_el_storyboard_completo_plano", { total: total, modelo: etiquetaModeloImagen(modelo), costeStoryboard: textoCosteGasto(costeStoryboard) }), costeStoryboard, proveedorDeModelo(modelo), { lote: total })) {
     boton.disabled = false;
     return;
   }
@@ -10435,7 +10717,7 @@ async function generarStoryboard() {
 
   try {
     const data = await postGeneracionLote("/api/storyboard/generar",
-      { proyecto: datos.proyecto, escenas: datos.escenas, orientacion, modelo,
+      { proyecto: datos.proyecto, escenas: datos.escenas, orientacion, modelo, confirmado: true,
         parametros_hg: hgExtrasDe(document.getElementById("storyboard-modelo-imagen")),
         prompts_editados: promptsEditadosDe(document.getElementById("prompts-storyboard-panel")) });
     if (!data) {
@@ -10467,6 +10749,7 @@ function textoPlanAnimarTodo(plan, proyecto, modelo, duracion, resolucion) {
   const conVoz = plan.filas.length - n("silencioso");
   if (conVoz) lineas.push(I18N.t("app.animarTodo.plan_linea_lipsync", { n: conVoz }));
   if (plan.saltados.length) lineas.push(I18N.t("app.animarTodo.plan_saltados", { n: plan.saltados.length }));
+  if (plan.camaras?.length) lineas.push("", ...plan.camaras);
   if (plan.bloqueados.length) {
     lineas.push("", I18N.t("app.animarTodo.plan_bloqueados", {
       n: plan.bloqueados.length,
@@ -10510,6 +10793,7 @@ function panelAnimar(seleccion, conAudio = true, titulo = "") {
           <option value="voz">${I18N.t("app.estadoProveedores.panelAnimar.duracion_voz")}</option>${[3, 4, 5, 6, 8, 10].map((s) => `<option value="${s}">${s} s</option>`).join("")}</select></label>
         <label class="mt-campo"><span>${I18N.t("app.estadoProveedores.panelAnimar.resolucion")}</span><select class="pa-resolucion"></select></label>
         <label class="check-linea" style="grid-column:1/-1"><input type="checkbox" class="pa-audio" ${conAudio ? "checked" : ""}> ${I18N.t("dialogos.animar_escena_audio")}</label>
+        <label class="check-linea" style="grid-column:1/-1"><input type="checkbox" class="pa-camara" checked> ${I18N.t("app.planoCardHtml.cam_auto")}</label>
       </div>
       <p class="ayuda-campo pa-nota"></p>
       <p class="estado-linea pa-coste" role="status"><strong></strong></p>
@@ -10523,7 +10807,7 @@ function panelAnimar(seleccion, conAudio = true, titulo = "") {
     selModelo.value = pedidoPa && opcionesPa.includes(pedidoPa) ? pedidoPa : modeloRecomendadoPorDefecto(opcionesPa);
     let ultimoPlan = null, secuencia = 0, temporizador = null;
     const cerrar = (v) => { clearTimeout(temporizador); velo.remove(); resolver(v); };
-    const cuerpo = () => ({ seleccion, mudo: !q(".pa-audio").checked, modelo: selModelo.value, duracion: q(".pa-duracion").value, resolucion: selRes.value });
+    const cuerpo = () => ({ seleccion, mudo: !q(".pa-audio").checked, modelo: selModelo.value, duracion: q(".pa-duracion").value, resolucion: selRes.value, camara_auto: q(".pa-camara").checked });
     const refrescarCoste = async () => {
       const yo = ++secuencia, ok = q("[data-ok]"), linea = q(".pa-coste strong");
       ok.disabled = true;
@@ -10542,7 +10826,7 @@ function panelAnimar(seleccion, conAudio = true, titulo = "") {
     };
     const alCambiarModelo = () => { actualizarSelectResolucion(selRes, selModelo.value); refrescarCoste(); };
     selModelo.addEventListener("change", alCambiarModelo);
-    [q(".pa-duracion"), selRes, q(".pa-audio")].forEach((el) => el.addEventListener("change", () => { clearTimeout(temporizador); temporizador = setTimeout(refrescarCoste, 150); }));
+    [q(".pa-duracion"), selRes, q(".pa-audio"), q(".pa-camara")].forEach((el) => el.addEventListener("change", () => { clearTimeout(temporizador); temporizador = setTimeout(refrescarCoste, 150); }));
     q("[data-c]").addEventListener("click", () => cerrar(null));
     q("[data-ok]").addEventListener("click", () => cerrar({ ...cuerpo(), plan: ultimoPlan }));
     alCambiarModelo();
@@ -10571,11 +10855,11 @@ async function animarTodoLote(seleccion = null, mudo = false, opciones = null) {
   const boton = document.getElementById("btn-animar-todo") || { disabled: false };
   const valorDe = (id, defecto) => document.getElementById(id)?.value || defecto;
   // Con `opciones` (las del panel «Animar») no se lee nada de la pantalla; sin ellas (botón «Animar todo» del panel JSON) se usan sus campos.
-  const modelo = opciones?.modelo || valorDe("storyboard-modelo", "seedance-1.5-pro");
+  const modelo = opciones?.modelo || valorDe("storyboard-modelo", MODELO_VIDEO_DEF);
   const duracion = opciones ? (opciones.duracion === "voz" ? "voz" : parseDuracion(String(opciones.duracion))) : parseDuracion(valorDe("storyboard-duracion", "5"));
   const resolucion = opciones?.resolucion ?? valorDe("storyboard-resolucion", "");
   const base = `/api/proyectos/${encodeURIComponent(cineProyecto)}`;
-  const cuerpo = { seleccion, mudo, modelo, duracion, resolucion, parametros_hg: opciones ? null : hgExtrasDe(document.getElementById("storyboard-modelo")) };
+  const cuerpo = { seleccion, mudo, modelo, duracion, resolucion, camara_auto: opciones ? opciones.camara_auto !== false : true, parametros_hg: opciones ? null : hgExtrasDe(document.getElementById("storyboard-modelo")) };
   boton.disabled = true;
   let detenerPoll = false;
   try {
@@ -10588,7 +10872,7 @@ async function animarTodoLote(seleccion = null, mudo = false, opciones = null) {
       if (plan.bloqueados.length) avisar(textoPlanAnimarTodo(plan, cineProyecto, modelo, duracion, resolucion));
       return;
     }
-    if (!await confirmarGasto(textoPlanAnimarTodo(plan, cineProyecto, modelo, duracion, resolucion), plan.coste_total, proveedorDeModelo(modelo))) {
+    if (!await confirmarGasto(textoPlanAnimarTodo(plan, cineProyecto, modelo, duracion, resolucion), plan.coste_total, proveedorDeModelo(modelo), { lote: plan.n })) {
       progresoEl.textContent = "";
       return;
     }
@@ -10777,8 +11061,10 @@ async function mostrarAjustes() {
     <div id="ajustes-importar"></div>
     <div id="ajustes-umbral"></div>
     <div id="ajustes-compartir"></div>
+    <div id="ajustes-marca"></div>
     <div id="ajustes-mcp"></div>
     <div id="ajustes-api"></div>
+    <div id="ajustes-redes"></div>
     <div id="ajustes-reportes"></div>
     <div id="ajustes-prioridad"></div>
     <div id="ajustes-fallos"></div>
@@ -10808,8 +11094,10 @@ async function mostrarAjustes() {
   await cargarAjustesImportar();
   await cargarAjustesUmbral();
   await cargarAjustesCompartir();
+  await window.MarcaKit?.cargar();
   await cargarAjustesMcp();
   await window.AjustesApi?.cargar();
+  await window.Publicar?.tarjetaAjustes();
   await cargarAjustesReportes();
   await cargarAjustesGuionVia();
   await cargarAjustesKeys();
@@ -11157,7 +11445,9 @@ async function cargarAjustesMcp() {
             <strong>${I18N.t("ajustes.mcp.permitir_gasto")}</strong></label>
           <p class="nota-campo">${I18N.t("ajustes.mcp.permitir_gasto_nota")}</p>
           ${e.permitir_gasto ? `<label class="mt-campo"><span>${I18N.t("ajustes.mcp.tope")}</span>
-            <input type="number" id="mcp-tope" min="0.01" max="1000" step="0.5" value="${Number(e.tope).toFixed(2)}"></label>` : ""}
+            <input type="number" id="mcp-tope" min="0.01" max="1000" step="0.5" value="${Number(e.tope).toFixed(2)}"></label>
+          <div class="fila-botones"><span class="nota-campo">${I18N.t("ajustes.mcp.gasto_contador", { gastado: fmtUsd(e.gastado), queda: fmtUsd(e.queda) })}</span>
+            <button type="button" class="mini-btn" id="mcp-reiniciar">${I18N.t("ajustes.mcp.reiniciar_contador")}</button></div>` : ""}
           <details><summary>${I18N.t("ajustes.mcp.como_conectar")}</summary>
             <p class="nota-campo">${I18N.t("ajustes.mcp.claude_code")}</p>
             <pre class="mcp-codigo">${escapeHtml(e.comando_claude_code)}</pre>
@@ -11189,6 +11479,15 @@ async function cargarAjustesMcp() {
       try {
         pintar(await pedir("/api/ajustes/mcp", "POST", { activo: true, tope: Number(ev.target.value) }));
         estado(I18N.t("ajustes.mcp.tope_guardado"));
+      } catch (err) {
+        estado(err.message);
+      }
+    });
+    document.getElementById("mcp-reiniciar")?.addEventListener("click", async () => {
+      try {
+        if (!(await confirmarAccion(I18N.t("ajustes.mcp.reiniciar_confirmar")))) return;
+        pintar(await pedir("/api/ajustes/mcp/reiniciar-gasto", "POST", {}));
+        estado(I18N.t("ajustes.mcp.reiniciado"));
       } catch (err) {
         estado(err.message);
       }
@@ -11314,8 +11613,8 @@ async function cargarAjustesLicencia() {
         <button type="button" class="btn-peligro" id="ajustes-licencia-desactivar">${I18N.t("ajustes.licencia.desactivar")}</button>
       </div>
       <details class="licencia-otra" id="ajustes-licencia-otra">
-        <summary>${I18N.t("ajustes.licencia.otra_clave")}</summary>
-        <p class="nota-campo">${I18N.t("ajustes.licencia.otra_clave_nota")}</p>
+        <summary>${I18N.t(d.tienda_store ? "ajustes.licencia.otra_clave_store" : "ajustes.licencia.otra_clave")}</summary>
+        <p class="nota-campo">${I18N.t(d.tienda_store ? "ajustes.licencia.otra_clave_nota_store" : "ajustes.licencia.otra_clave_nota")}</p>
         <div class="fila-botones">
           <input type="text" id="ajustes-licencia-otra-clave" autocomplete="off" spellcheck="false" maxlength="100"
             placeholder="${escapeHtml(I18N.t("ajustes.licencia.otra_clave_ph"))}">
@@ -11762,7 +12061,8 @@ let hgReferencias = new Map(); // campo -> [{public_url, etiqueta}, ...]
 const HG_FAMILIA_ETIQUETAS = {
   seedance: I18N.t("app.HG_FAMILIA_ETIQUETAS.seedance"), kling: I18N.t("app.HG_FAMILIA_ETIQUETAS.kling"), genjutsu: I18N.t("app.HG_FAMILIA_ETIQUETAS.genjutsu"),
   "marketing-studio": I18N.t("app.HG_FAMILIA_ETIQUETAS.marketing_studio"), qwen: I18N.t("app.HG_FAMILIA_ETIQUETAS.qwen"),
-  seedream: I18N.t("app.HG_FAMILIA_ETIQUETAS.seedream"), soul: I18N.t("app.HG_FAMILIA_ETIQUETAS.soul"), "ai-influencer": I18N.t("app.HG_FAMILIA_ETIQUETAS.ai-influencer"),
+  seedream: I18N.t("app.HG_FAMILIA_ETIQUETAS.seedream"), soul: I18N.t("app.HG_FAMILIA_ETIQUETAS.soul"), "ai-influencer": I18N.t("app.HG_FAMILIA_ETIQUETAS.ai-influencer"), magi: I18N.t("app.HG_FAMILIA_ETIQUETAS.magi"),
+  "happy-wan": I18N.t("app.HG_FAMILIA_ETIQUETAS.happy_wan"),
 };
 
 const HG_ACCEPT_POR_CAMPO = {

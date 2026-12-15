@@ -4,7 +4,7 @@
  * - Dialogos.alPintarGaleria(proyecto): en cada plano de Cine, campo «Diálogo / locución» (datos aparte, sin tocar
  *   las claves del JSON), «Generar voz» y «Animar con audio»; en cada escena, lo mismo para todos sus planos.
  *   «Generar todo lo pendiente» sigue el orden imágenes → voces → animación con audio (Dialogos.despuesDeImagenes).
- * - Dialogos.vozPersonaje(tarjeta, nombre, voz): voz propia del personaje (con muestra de voz).
+ * - Dialogos.vozPersonajeEditor(card, nombre): pestaña «Voz» del editor de personajes (con muestra de voz).
  *
  * Coste visible, confirmación según el umbral de Ajustes y botones desactivados mientras envían.
  */
@@ -44,13 +44,16 @@ const Dialogos = (() => {
   function filaVozHtml(x) {
     const tono = Array.isArray(x.tono) ? x.tono : [x.uso, x.descripcion].filter(Boolean);
     const acento = x.acento_original || x.acento || "";
-    const etiquetas = [x.etiqueta ? `★ ${x.etiqueta}` : "", I18N.t(SEXOS[x.sexo] || SEXOS.n), I18N.t(EDADES[x.edad] || EDADES.adulta), acento, ...tono].filter(Boolean);
+    // De las voces propias (personajes y clonadas) solo se sabe de quién son y su motor: nada de sexo o edad supuestos.
+    const propia = x.grupo === "personaje" || x.grupo === "clonada";
+    const etiquetas = (propia ? [x.etiqueta ? `★ ${x.etiqueta}` : "", ...(x.personajes || []), x.modelo_nombre, x.sexo ? I18N.t(SEXOS[x.sexo] || SEXOS.n) : "", acento]
+      : [x.etiqueta ? `★ ${x.etiqueta}` : "", I18N.t(SEXOS[x.sexo] || SEXOS.n), I18N.t(EDADES[x.edad] || EDADES.adulta), acento, ...tono]).filter(Boolean);
     return `
         <div class="propuesta-voz" data-voz="${esc(x.voz)}" data-modelo="${esc(x.motor)}" data-muestra="${esc(x.muestra_url || "")}" data-owner="${esc(x.public_owner_id || "")}" data-nombre="${esc(x.nombre || "")}">
           <div class="pv-info"><strong class="pv-nombre">${esc(x.nombre || x.voz)}</strong>
             <span class="pv-etiquetas">${etiquetas.map((t) => `<span class="pv-tag">${esc(t)}</span>`).join("")}</span></div>
           <button type="button" class="mini-btn pv-col ${x.nativa ? "" : "btn-gasto"}" data-rv="escuchar">${I18N.t("dialogos.escuchar")}</button>
-          <button type="button" class="mini-btn btn-primary pv-col" data-rv="elegir">${I18N.t(x.grupo === "cuenta" ? "dialogos.elegir_y_confirmar" : "dialogos.elegir_voz")}</button>
+          <button type="button" class="mini-btn btn-primary pv-col" data-rv="elegir">${I18N.t(x.grupo && x.grupo !== "biblioteca" ? "dialogos.elegir_y_confirmar" : "dialogos.elegir_voz")}</button>
         </div>`;
   }
 
@@ -116,7 +119,7 @@ const Dialogos = (() => {
       const conCabecera = (x) => {
         if (!x.grupo || x.grupo === grupoAnterior) return filaVozHtml(x);
         grupoAnterior = x.grupo;
-        return `<h4 class="pv-grupo">${esc(I18N.t(x.grupo === "cuenta" ? "dialogos.voces_de_tu_cuenta" : "dialogos.voice_library"))}</h4>${filaVozHtml(x)}`;
+        return `<h4 class="pv-grupo">${esc(I18N.t({ personaje: "dialogos.voces_de_personajes", clonada: "dialogos.voces_clonadas", cuenta: "dialogos.voces_de_tu_cuenta" }[x.grupo] || "dialogos.voice_library"))}</h4>${filaVozHtml(x)}`;
       };
       zona.querySelector(".rt-lista").innerHTML = r.voces.length ? r.voces.map(conCabecera).join("") : `<p class="aviso-box">${esc(r.motivo || I18N.t("dialogos.sin_voces_filtro"))}</p>`;
     };
@@ -319,7 +322,7 @@ const Dialogos = (() => {
           const claves = (est.hablantes.find((x) => x.nombre === nombre) || {}).claves || [];
           if (claves.length) {
             const e2 = await api(url(proyecto, "/voces/estimar"), json("POST", { seleccion: claves, rehacer: true }));
-            if (e2.n_desactualizadas && await confirmarGasto(I18N.t("dialogos.rehacer_hablante", { nombre, n: e2.n_desactualizadas, total: usd(e2.coste_desactualizadas) }), e2.coste_desactualizadas)) {
+            if (e2.n_desactualizadas && await confirmarGasto(I18N.t("dialogos.rehacer_hablante", { nombre, n: e2.n_desactualizadas, total: usd(e2.coste_desactualizadas) }), e2.coste_desactualizadas, null, { lote: e2.n_desactualizadas })) {
               await generarVoces(proyecto, claves, false, true);
             }
           }
@@ -334,7 +337,7 @@ const Dialogos = (() => {
     let e = await api(url(proyecto, "/voces/estimar"), json("POST", { seleccion, regenerar, rehacer }));
     // 1.33.4: audios hechos con una voz sin confirmar (antes del Reparto) o con otra voz: se ofrece rehacerlos con el Reparto (con su coste).
     if (!rehacer && e.n_desactualizadas) {
-      if (await confirmarGasto(I18N.t("dialogos.rehacer_pregunta", { n: e.n_desactualizadas, total: usd(e.coste_desactualizadas) }), e.coste_desactualizadas)) {
+      if (await confirmarGasto(I18N.t("dialogos.rehacer_pregunta", { n: e.n_desactualizadas, total: usd(e.coste_desactualizadas) }), e.coste_desactualizadas, null, { lote: e.n_desactualizadas })) {
         return generarVoces(proyecto, seleccion, regenerar, true);
       }
     }
@@ -345,7 +348,7 @@ const Dialogos = (() => {
     // 1.33.4: sin una voz elegida y confirmada por hablante no se genera ninguna (nunca una voz al azar ni la de por defecto).
     const reparto = await api(url(proyecto, "/reparto-voces"));
     if (reparto.hablantes.some((h) => !h.confirmada && !h.todas_con_voz_propia)) { await repartoVoces(proyecto); return null; }
-    const ok = await confirmarGasto(I18N.t("dialogos.confirmar_voces", { n: e.n, total: usd(e.coste_total) }), e.coste_total);
+    const ok = await confirmarGasto(I18N.t("dialogos.confirmar_voces", { n: e.n, total: usd(e.coste_total) }), e.coste_total, null, { lote: e.n });
     if (!ok) return null;
     const r = await api(url(proyecto, "/voces"), json("POST", { seleccion, regenerar, rehacer }));
     const job = await esperarJob(r.job_id, I18N.t("dialogos.etiqueta_voces"));
@@ -357,7 +360,7 @@ const Dialogos = (() => {
   async function animar(proyecto, seleccion) {
     const e = await api(url(proyecto, "/animar-audio/estimar"), json("POST", { seleccion }));
     if (!e.n) { await avisar(I18N.t("dialogos.nada_animar")); return null; }
-    const ok = await confirmarGasto(I18N.t("dialogos.confirmar_animar", { n: e.n, total: usd(e.coste_total) }), e.coste_total);
+    const ok = await confirmarGasto(I18N.t("dialogos.confirmar_animar", { n: e.n, total: usd(e.coste_total) }), e.coste_total, null, { lote: e.n });
     if (!ok) return null;
     const r = await api(url(proyecto, "/animar-audio"), json("POST", { seleccion }));
     const job = await esperarJob(r.job_id, I18N.t("dialogos.etiqueta_animar"));
@@ -391,10 +394,9 @@ const Dialogos = (() => {
   // del personaje o la de por defecto del proyecto. «Generar voz con estas opciones» las guarda y genera (con coste y confirmación).
   async function pintarOpcionesVoz(panel, c) {
     panel.dataset.listo = "1";
-    const [cat, info, reparto, cuenta] = await Promise.all([
+    const [cat, info, reparto] = await Promise.all([
       Voz.modelos(), api(c.rutaDialogo),
       api(url(c.proyecto, "/reparto-voces")).catch(() => ({ hablantes: [] })),
-      api("/api/voces/mi-cuenta?refrescar=true").catch(() => ({ voces: [] })),
     ]);
     const propia = info.voz || null;
     // 1.33.4: TODOS los personajes de la biblioteca: primero los del proyecto, luego los generales; el Narrador siempre arriba.
@@ -425,7 +427,7 @@ const Dialogos = (() => {
         <label class="mt-campo"><span>${I18N.t("dialogos.modelo")}</span><select class="ov-modelo">
           <option value="">${esc(I18N.t("dialogos.voz_auto"))}</option>
           ${cat.modelos.map((m) => `<option value="${m.id}" ${propia && m.id === m0.id ? "selected" : ""}>${esc(m.nombre)}</option>`).join("")}</select></label>
-        <label class="mt-campo ov-propia"><span>${I18N.t("dialogos.voz")}</span><select class="ov-voz">
+        <label class="mt-campo"><span>${I18N.t("dialogos.voz")}</span><select class="ov-voz">
           ${m0.voces.map((v) => `<option value="${esc(v)}" ${v === v0 ? "selected" : ""}>${esc(v)}</option>`).join("")}</select></label>
         <label class="mt-campo ov-propia"><span>${I18N.t("dialogos.velocidad")}</span>
           ${Velocidad.campo({ class: "ov-vel" }, (propia || {}).velocidad || m0.velocidad_defecto || 1)}</label>
@@ -451,6 +453,7 @@ const Dialogos = (() => {
     const $ = (q) => panel.querySelector(q);
     const selModelo = $(".ov-modelo");
     const selVoz = $(".ov-voz");
+    Voz.selector(selModelo, selVoz, { proyecto: c.proyecto, actual: { modelo: m0.id, voz: v0 } });
     const escuchar = Voz.muestraEn(selModelo, selVoz);
     const actualizar = () => {
       const propiaOn = !!selModelo.value;
@@ -460,15 +463,7 @@ const Dialogos = (() => {
     $(".ov-modo").addEventListener("change", () => $(".ov-como").classList.toggle("hidden", $(".ov-modo").value !== "lipsync"));
     selModelo.addEventListener("change", () => {
       const m = cat.modelos.find((x) => x.id === selModelo.value);
-      if (m) {
-        // ElevenLabs: primero la voz confirmada en el Reparto y las voces de TU cuenta; después las de siempre
-        const extra = m.id === "elevenlabs-directo"
-          ? [...(info.voz_reparto && info.voz_reparto.modelo === "elevenlabs-directo" ? [info.voz_reparto.voz] : []), ...(cuenta.voces || []).map((v) => v.voz)] : [];
-        const nombres = Object.fromEntries((cuenta.voces || []).map((v) => [v.voz, v.nombre]));
-        const lista = [...new Set([...extra, ...m.voces])];
-        selVoz.innerHTML = lista.map((v) => `<option value="${esc(v)}" ${v === (extra[0] || m.voz_defecto) ? "selected" : ""}>${esc(nombres[v] ? `${nombres[v]} (${I18N.t("dialogos.tu_cuenta")})` : v)}</option>`).join("");
-        Velocidad.poner($(".ov-vel"), m.velocidad_defecto || 1);
-      }
+      if (m) Velocidad.poner($(".ov-vel"), m.velocidad_defecto || 1);
       actualizar();
     });
     actualizar();
@@ -581,7 +576,7 @@ const Dialogos = (() => {
     if (reparto.hablantes.some((h) => h.claves.includes(clave) && !h.confirmada && !h.todas_con_voz_propia)) { await repartoVoces(proyecto); return null; }
     const e = await api(url(proyecto, "/voces/estimar"), json("POST", { seleccion: [clave] }));
     if (e.n) {   // falta la voz de este plano: se genera (con su coste y confirmación) y después se anima
-      const ok = await confirmarGasto(I18N.t("dialogos.confirmar_voces", { n: e.n, total: usd(e.coste_total) }), e.coste_total);
+      const ok = await confirmarGasto(I18N.t("dialogos.confirmar_voces", { n: e.n, total: usd(e.coste_total) }), e.coste_total, null, { lote: e.n });
       if (!ok) return null;
       const r = await api(url(proyecto, "/voces"), json("POST", { seleccion: [clave] }));
       await esperarJob(r.job_id, I18N.t("dialogos.etiqueta_voces"));
@@ -711,7 +706,7 @@ ${I18N.t("dialogos.montaje_ya_hay", { nombre: existente.nombre })}`,
     if (pron === null) return;
     const r = await api(url(proyecto, "/pronunciacion/palabra"), json("POST", { palabra, pronunciacion: pron }));
     if (!r.claves.length) { await avisar(I18N.t("dialogos.pron_sin_lineas", { palabra })); return; }
-    const ok = await confirmarGasto(I18N.t("dialogos.pron_rehacer", { palabra, n: r.n, total: usd(r.coste) }), r.coste);
+    const ok = await confirmarGasto(I18N.t("dialogos.pron_rehacer", { palabra, n: r.n, total: usd(r.coste) }), r.coste, null, { lote: r.n });
     if (!ok) return;
     await generarVoces(proyecto, r.claves, true);
   }
@@ -964,60 +959,5 @@ ${I18N.t("dialogos.montaje_ya_hay", { nombre: existente.nombre })}`,
     return r.importados;
   }
 
-  // ── Voz del personaje ────────────────────────────────────────
-  async function vozPersonaje(tarjeta, nombre, voz) {
-    const previo = tarjeta.querySelector(".voz-personaje");
-    if (previo) { previo.remove(); return; }
-    const cat = await Voz.modelos();
-    if (voz === undefined) {
-      try { voz = ((await api("/api/personajes")).find((p) => p.nombre === nombre) || {}).voz || null; } catch (err) { voz = null; }
-    }
-    const actual = voz || { modelo: cat.defecto, voz: "", velocidad: (cat.modelos.find((m) => m.id === cat.defecto) || {}).velocidad_defecto || 1 };
-    const m0 = cat.modelos.find((m) => m.id === actual.modelo) || cat.modelos[0];
-    const caja = document.createElement("div");
-    caja.className = "voz-personaje voz-panel";
-    caja.innerHTML = `
-      <strong>${esc(I18N.t("dialogos.titulo_voz", { nombre }))}</strong>
-      <div class="ls-fila">
-        <label class="mt-campo"><span>${I18N.t("dialogos.modelo")}</span><select class="vp-modelo">
-          ${cat.modelos.map((m) => `<option value="${m.id}" ${m.id === m0.id ? "selected" : ""}>${esc(m.nombre)}</option>`).join("")}</select></label>
-        <label class="mt-campo"><span>${I18N.t("dialogos.voz")}</span><select class="vp-voz">
-          ${m0.voces.map((v) => `<option ${v === (actual.voz || m0.voz_defecto) ? "selected" : ""}>${esc(v)}</option>`).join("")}</select></label>
-        <label class="mt-campo"><span>${I18N.t("dialogos.velocidad")}</span>
-          ${Velocidad.campo({ class: "vp-vel" }, actual.velocidad || m0.velocidad_defecto || 1)}</label>
-      </div>
-      <div class="ls-fila">
-        <button type="button" class="mini-btn" data-vp="guardar">${I18N.t("dialogos.guardar")}</button>
-        <button type="button" class="mini-btn" data-vp="quitar">${I18N.t("dialogos.quitar")}</button>
-      </div>
-      <p class="estado-linea"></p>`;
-    tarjeta.querySelector(".card-body")?.appendChild(caja);
-    const selModelo = caja.querySelector(".vp-modelo");
-    const selVoz = caja.querySelector(".vp-voz");
-    Voz.muestraEn(selModelo, selVoz);
-    selModelo.addEventListener("change", () => {
-      const m = cat.modelos.find((x) => x.id === selModelo.value);
-      selVoz.innerHTML = m.voces.map((v) => `<option ${v === m.voz_defecto ? "selected" : ""}>${esc(v)}</option>`).join("");
-      Velocidad.poner(caja.querySelector(".vp-vel"), m.velocidad_defecto || 1);
-    });
-    const estado = caja.querySelector(".estado-linea");
-    caja.addEventListener("click", async (e) => {
-      const b = e.target.closest("[data-vp]");
-      if (!b) return;
-      b.disabled = true;
-      try {
-        const quitar = b.dataset.vp === "quitar";
-        await api(`/api/personajes/${encodeURIComponent(nombre)}/voz`, json("PUT", quitar ? { modelo: "" } : {
-          modelo: selModelo.value, voz: selVoz.value, velocidad: Velocidad.leer(caja.querySelector(".vp-vel")) }));
-        estado.textContent = quitar ? I18N.t("dialogos.quitada") : I18N.t("dialogos.guardada", { nombre });
-      } catch (err) {
-        estado.textContent = err.message;
-        estado.classList.add("json-error");
-      } finally {
-        b.disabled = false;
-      }
-    });
-  }
-
-  return { enviarAMontaje, vozPersonajeEditor, alPintarGaleria, despuesDeImagenes, importar, vozPersonaje, generarVoces, animar, repartoVoces, animarConAudio };
+  return { enviarAMontaje, vozPersonajeEditor, alPintarGaleria, despuesDeImagenes, importar, generarVoces, animar, repartoVoces, animarConAudio };
 })();

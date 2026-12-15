@@ -1,0 +1,205 @@
+[
+ {
+  "id": "space-grotesk-light",
+  "familia": "Space Grotesk",
+  "estilo": "Light",
+  "peso": 300,
+  "archivo": "SpaceGrotesk-Light.ttf"
+ },
+ {
+  "id": "space-grotesk-regular",
+  "familia": "Space Grotesk",
+  "estilo": "Regular",
+  "peso": 400,
+  "archivo": "SpaceGrotesk-Regular.ttf"
+ },
+ {
+  "id": "space-grotesk-medium",
+  "familia": "Space Grotesk",
+  "estilo": "Medium",
+  "peso": 500,
+  "archivo": "SpaceGrotesk-Medium.ttf"
+ },
+ {
+  "id": "space-grotesk-semibold",
+  "familia": "Space Grotesk",
+  "estilo": "SemiBold",
+  "peso": 600,
+  "archivo": "SpaceGrotesk-SemiBold.ttf"
+ },
+ {
+  "id": "space-grotesk-bold",
+  "familia": "Space Grotesk",
+  "estilo": "Bold",
+  "peso": 700,
+  "archivo": "SpaceGrotesk-Bold.ttf"
+ },
+ {
+  "id": "inter-regular",
+  "familia": "Inter",
+  "estilo": "Regular",
+  "peso": 400,
+  "archivo": "Inter-Regular.ttf"
+ },
+ {
+  "id": "inter-medium",
+  "familia": "Inter",
+  "estilo": "Medium",
+  "peso": 500,
+  "archivo": "Inter-Medium.ttf"
+ },
+ {
+  "id": "inter-semibold",
+  "familia": "Inter",
+  "estilo": "SemiBold",
+  "peso": 600,
+  "archivo": "Inter-SemiBold.ttf"
+ },
+ {
+  "id": "inter-bold",
+  "familia": "Inter",
+  "estilo": "Bold",
+  "peso": 700,
+  "archivo": "Inter-Bold.ttf"
+ },
+ {
+  "id": "inter-extrabold",
+  "familia": "Inter",
+  "estilo": "ExtraBold",
+  "peso": 800,
+  "archivo": "Inter-ExtraBold.ttf"
+ },
+ {
+  "id": "anton-regular",
+  "familia": "Anton",
+  "estilo": "Regular",
+  "peso": 400,
+  "archivo": "Anton-Regular.ttf"
+ },
+ {
+  "id": "bebas-neue-regular",
+  "familia": "Bebas Neue",
+  "estilo": "Regular",
+  "peso": 400,
+  "archivo": "BebasNeue-Regular.ttf"
+ },
+ {
+  "id": "montserrat-regular",
+  "familia": "Montserrat",
+  "estilo": "Regular",
+  "peso": 400,
+  "archivo": "Montserrat-Regular.ttf"
+ },
+ {
+  "id": "montserrat-medium",
+  "familia": "Montserrat",
+  "estilo": "Medium",
+  "peso": 500,
+  "archivo": "Montserrat-Medium.ttf"
+ },
+ {
+  "id": "montserrat-semibold",
+  "familia": "Montserrat",
+  "estilo": "SemiBold",
+  "peso": 600,
+  "archivo": "Montserrat-SemiBold.ttf"
+ },
+ {
+  "id": "montserrat-bold",
+  "familia": "Montserrat",
+  "estilo": "Bold",
+  "peso": 700,
+  "archivo": "Montserrat-Bold.ttf"
+ },
+ {
+  "id": "montserrat-extrabold",
+  "familia": "Montserrat",
+  "estilo": "ExtraBold",
+  "peso": 800,
+  "archivo": "Montserrat-ExtraBold.ttf"
+ },
+ {
+  "id": "montserrat-black",
+  "familia": "Montserrat",
+  "estilo": "Black",
+  "peso": 900,
+  "archivo": "Montserrat-Black.ttf"
+ },
+ {
+  "id": "oswald-light",
+  "familia": "Oswald",
+  "estilo": "Light",
+  "peso": 300,
+  "archivo": "Oswald-Light.ttf"
+ },
+ {
+  "id": "oswald-regular",
+  "familia": "Oswald",
+  "estilo": "Regular",
+  "peso": 400,
+  "archivo": "Oswald-Regular.ttf"
+ },
+ {
+  "id": "oswald-medium",
+  "familia": "Oswald",
+  "estilo": "Medium",
+  "peso": 500,
+  "archivo": "Oswald-Medium.ttf"
+ },
+ {
+  "id": "oswald-semibold",
+  "familia": "Oswald",
+  "estilo": "SemiBold",
+  "peso": 600,
+  "archivo": "Oswald-SemiBold.ttf"
+ },
+ {
+  "id": "oswald-bold",
+  "familia": "Oswald",
+  "estilo": "Bold",
+  "peso": 700,
+  "archivo": "Oswald-Bold.ttf"
+ },
+ {
+  "id": "archivo-black-regular",
+  "familia": "Archivo Black",
+  "estilo": "Regular",
+  "peso": 400,
+  "archivo": "ArchivoBlack-Regular.ttf"
+ },
+ {
+  "id": "playfair-display-regular",
+  "familia": "Playfair Display",
+  "estilo": "Regular",
+  "peso": 400,
+  "archivo": "PlayfairDisplay-Regular.ttf"
+ },
+ {
+  "id": "playfair-display-semibold",
+  "familia": "Playfair Display",
+  "estilo": "SemiBold",
+  "peso": 600,
+  "archivo": "PlayfairDisplay-SemiBold.ttf"
+ },
+ {
+  "id": "playfair-display-bold",
+  "familia": "Playfair Display",
+  "estilo": "Bold",
+  "peso": 700,
+  "archivo": "PlayfairDisplay-Bold.ttf"
+ },
+ {
+  "id": "playfair-display-black",
+  "familia": "Playfair Display",
+  "estilo": "Black",
+  "peso": 900,
+  "archivo": "PlayfairDisplay-Black.ttf"
+ },
+ {
+  "id": "dm-serif-display-regular",
+  "familia": "DM Serif Display",
+  "estilo": "Regular",
+  "peso": 400,
+  "archivo": "DMSerifDisplay-Regular.ttf"
+ }
+]

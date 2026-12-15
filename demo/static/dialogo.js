@@ -20,6 +20,7 @@
   "use strict";
 
   let cola = Promise.resolve(); // un dialogo cada vez
+  const ARMAR_GASTO_MS = 700;
 
   function el(tag, clase, texto) {
     const e = document.createElement(tag);
@@ -81,7 +82,11 @@
       const nodos = botones.map((b) => {
         const btn = el("button", `dlg-btn ${b.clase || ""}`, b.texto);
         btn.type = "button";
-        btn.addEventListener("click", () => cerrar(b.valor));
+        btn.addEventListener("click", (ev) => {
+          // 1.35.1: gastar solo con un gesto real de la persona (nunca un .click() de un script).
+          if (b.armarMs && !ev.isTrusted) return;
+          cerrar(b.valor);
+        });
         fila.append(btn);
         return btn;
       });
@@ -112,6 +117,12 @@
         if (e.target === velo && cancelable) cerrar(false);
       });
       nodos[focoInicial].focus();
+      // 1.35.1: el botón que gasta nace desactivado un instante: un doble clic o un Intro que venía de la pantalla anterior no lo acepta.
+      botones.forEach((b, i) => {
+        if (!b.armarMs) return;
+        nodos[i].disabled = true;
+        setTimeout(() => { nodos[i].disabled = false; }, b.armarMs);
+      });
     });
   }
 
@@ -128,9 +139,10 @@
       cancelable: true,
       botones: [
         { texto: d.cancelar || I18N.t("dialogo.trabajo.cancelar"), valor: false, clase: "dlg-btn-cancelar" },
-        { texto: d.confirmar, valor: true, clase: claseOk[d.tipo] },
+        { texto: d.confirmar, valor: true, clase: claseOk[d.tipo], armarMs: d.tipo === "gasto" ? ARMAR_GASTO_MS : 0 },
       ],
-      focoInicial: d.tipo === "destructivo" ? 0 : 1,
+      // 1.35.1: al gastar o borrar, el foco empieza en «Cancelar».
+      focoInicial: d.tipo === "destructivo" || d.tipo === "gasto" ? 0 : 1,
     });
     const resultado = cola.then(trabajo);
     cola = resultado.catch(() => {});

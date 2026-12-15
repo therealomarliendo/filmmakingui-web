@@ -14,6 +14,8 @@
  *   data-precio-real="1"  el precio es un coste real -> pastilla en ambar
  *   data-etiquetas  etiquetas pequenas separadas por "|" ("acepta caras|sin audio")
  * y los <optgroup label="..."> se muestran como encabezados de grupo.
+ * Con data-buscador en el <select>, el panel lleva un cuadro de búsqueda (1.34.3, voces); data-buscador es su texto de ayuda,
+ * data-vacio el de «sin resultados» y las <option data-solo-busqueda> solo salen al buscar.
  * Sin data-*, se deduce del texto de la opcion ("Nombre — descripcion ($0.04/img)").
  * Para excluir un <select>: data-sin-selector.
  */
@@ -200,6 +202,23 @@ ${recomVia}` : "";
   }, true);
 
   // ── Panel abierto ────────────────────────────────────────────────────────
+  const llano = (t) => String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
+  // Filtra las filas por lo escrito (sin tildes ni mayúsculas; todas las palabras) y esconde los encabezados que se queden sin ninguna.
+  function filtrar(estado, consulta) {
+    const palabras = llano(consulta).split(/\s+/).filter(Boolean);
+    estado.filas.forEach((f) => {
+      f.oculta = palabras.length ? !palabras.every((p) => f.texto.includes(p)) : f.opt.dataset.soloBusqueda !== undefined;
+      f.el.classList.toggle("hidden", f.oculta);
+    });
+    estado.panel.querySelectorAll(".sel-grupo").forEach((g) => {
+      let n = g.nextElementSibling;
+      while (n && !n.classList.contains("sel-grupo") && (!n.classList.contains("sel-op") || n.classList.contains("hidden"))) n = n.nextElementSibling;
+      g.classList.toggle("hidden", !n || n.classList.contains("sel-grupo"));
+    });
+    estado.panel.querySelector(".sel-vacio")?.classList.toggle("hidden", estado.filas.some((f) => !f.oculta));
+  }
+
   function construirPanel(sel) {
     const panel = el("div", "sel-panel");
     panel.setAttribute("role", "listbox");
@@ -231,14 +250,15 @@ ${recomVia}` : "";
       }
       f.append(txt);
       if (info.precio) f.append(el("span", "sel-precio" + (info.real ? " sel-precio-real" : ""), info.precio));
-      filas.push({ el: f, opt, off: opt.disabled });
+      const grupo = opt.parentElement?.tagName === "OPTGROUP" ? opt.parentElement.label : "";
+      filas.push({ el: f, opt, off: opt.disabled, oculta: false, texto: llano(`${info.nombre} ${info.desc} ${info.etiquetas.join(" ")} ${grupo}`) });
       panel.append(f);
     };
     for (const hijo of sel.children) {
       if (hijo.tagName === "OPTGROUP") {
         panel.append(el("div", "sel-grupo", hijo.label));
-        for (const o of hijo.children) if (o.tagName === "OPTION") fila(o);
-      } else if (hijo.tagName === "OPTION") {
+        for (const o of hijo.children) if (o.tagName === "OPTION" && !o.hidden) fila(o);
+      } else if (hijo.tagName === "OPTION" && !hijo.hidden) {
         fila(hijo);
       }
     }
@@ -279,6 +299,17 @@ ${recomVia}` : "";
     if (!reg || sel.disabled) return;
     const { panel, filas } = construirPanel(sel);
     if (!filas.length) return;
+    let caja = null;
+    if (sel.dataset.buscador !== undefined) {
+      caja = el("input", "sel-buscar");
+      caja.type = "search";
+      caja.placeholder = sel.dataset.buscador;
+      caja.autocomplete = "off";
+      caja.setAttribute("aria-label", sel.dataset.buscador);
+      panel.prepend(caja);
+      panel.append(el("div", "sel-vacio hidden", sel.dataset.vacio || "—"));
+      filtrar({ panel, filas }, "");
+    }
     if (filas.some((f) => f.el.classList.contains("sel-op-rica"))) panel.classList.add("sel-panel-rico");
     let velo = null;
     if (movil.matches) {
@@ -287,6 +318,7 @@ ${recomVia}` : "";
       document.body.append(velo);
     }
     document.body.append(panel);
+    if (caja) panel.classList.add("sel-panel-rico");
     posicionar(reg.btn, panel);
     reg.btn.setAttribute("aria-expanded", "true");
     reg.wrap.classList.add("sel-abierto");
@@ -294,7 +326,17 @@ ${recomVia}` : "";
     const inicial = filas.findIndex((f) => f.opt.index === sel.selectedIndex);
     marcarActivo(inicial >= 0 ? inicial : filas.findIndex((f) => !f.off));
 
-    panel.addEventListener("mousedown", (e) => e.preventDefault()); // el foco no sale del boton
+    panel.addEventListener("mousedown", (e) => { if (e.target !== caja) e.preventDefault(); }); // el foco no sale del boton (ni del buscador)
+    if (caja) {
+      caja.addEventListener("input", (e) => {
+        e.stopPropagation();
+        filtrar(abierto, caja.value);
+        marcarActivo(abierto.filas.findIndex((f) => !f.off && !f.oculta));
+        panel.scrollTop = 0;
+      });
+      caja.addEventListener("change", (e) => e.stopPropagation());
+      if (!movil.matches) caja.focus({ preventScroll: true });
+    }
     panel.addEventListener("click", (e) => {
       const f = e.target.closest(".sel-op");
       if (f) elegir(Number(f.dataset.i));
@@ -337,7 +379,7 @@ ${recomVia}` : "";
     let i = abierto.activo;
     for (let k = 0; k < n; k++) {
       i = (i + delta + n) % n;
-      if (!abierto.filas[i].off) return marcarActivo(i);
+      if (!abierto.filas[i].off && !abierto.filas[i].oculta) return marcarActivo(i);
     }
   }
 
@@ -345,13 +387,15 @@ ${recomVia}` : "";
   document.addEventListener("keydown", (e) => {
     if (!abierto) return;
     const parar = () => { e.preventDefault(); e.stopPropagation(); };
+    // En el buscador se escribe con normalidad (espacios incluidos); flechas, Intro, Esc y Tab siguen mandando en la lista.
+    if (e.target.classList?.contains("sel-buscar") && !["ArrowDown", "ArrowUp", "Enter", "Escape", "Tab"].includes(e.key)) return;
     switch (e.key) {
       case "ArrowDown": parar(); mover(1); break;
       case "ArrowUp": parar(); mover(-1); break;
       case "Home": parar(); marcarActivo(abierto.filas.findIndex((f) => !f.off)); break;
       case "End": parar(); { let k = abierto.filas.length - 1; while (k > 0 && abierto.filas[k].off) k--; marcarActivo(k); } break;
       case "Enter":
-      case " ": parar(); elegir(abierto.activo); break;
+      case " ": parar(); if (!abierto.filas[abierto.activo]?.oculta) elegir(abierto.activo); break;
       case "Escape": parar(); cerrar(true); break;
       case "Tab": cerrar(); break;
       default:

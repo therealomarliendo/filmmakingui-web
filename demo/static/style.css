@@ -3464,6 +3464,28 @@ body.modo-asistente .aviso-importar { left: 248px; right: auto; bottom: var(--sp
 .mt-plt { display: flex; flex-direction: column; gap: var(--sp-4); padding: var(--sp-5); margin-bottom: var(--sp-4);
   background: var(--panel-hueco); border: 1px solid var(--borde-panel); border-radius: var(--r-campo); }
 .mt-plt h3, .mt-plt h4 { margin: 0; font-size: var(--fs-14); }
+/* Color y grano (1.34.4): vista previa a un lado, controles al otro; en el móvil, uno debajo de otro. */
+#mt-color.modal-app { width: min(960px, calc(100vw - 32px)) !important; }
+/* Con el montaje a pantalla completa (z 1500; en el móvil se abre así) las ventanas van por encima. */
+html.mt-con-pantalla-completa .modal-app-velo { z-index: 1600; }
+html.mt-con-pantalla-completa .modal-app { z-index: 1601 !important; }
+.mt-color { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: var(--sp-4); align-items: start; }
+.mt-color-previa { margin: 0; display: flex; justify-content: center; align-items: center; min-height: 240px; border-radius: 10px; background: #000; overflow: hidden; }
+.mt-color-previa img { max-width: 100%; max-height: 62vh; display: block; }
+.mt-color-controles { display: flex; flex-direction: column; gap: var(--sp-3); min-width: 0; }
+.mt-color-controles .hidden, .mt-color-controles [hidden] { display: none; }
+.mt-color-preajustes { display: flex; flex-wrap: wrap; gap: 6px; }
+.mt-color-preajustes .activo { border-color: var(--accent); color: var(--accent); }
+.mt-color input[type="range"] { accent-color: var(--acento); }
+.mt-color .mt-color-fila { display: grid; grid-template-columns: 130px minmax(0, 1fr) 36px; align-items: center; gap: 10px; }
+.mt-color-fila output { text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 760px) {
+  .mt-color { grid-template-columns: minmax(0, 1fr); }
+  .mt-color-previa { min-height: 180px; }
+  .mt-color-previa img { max-height: 38vh; }
+  .mt-color .mt-color-fila { grid-template-columns: 104px minmax(0, 1fr) 32px; }
+}
+@media (max-width: 640px) { #mt-color.modal-app { width: 100vw !important; } }
 .mt-plt-lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: var(--sp-3); }
 .mt-plt-tarjeta { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; text-align: left; padding: 10px 12px; cursor: pointer;
   background: var(--lienzo); color: var(--texto); border: 1px solid var(--borde-control); border-radius: var(--r-campo); font: 400 var(--fs-13)/1.35 var(--f-ui); }
@@ -3478,6 +3500,7 @@ body.modo-asistente .aviso-importar { left: 248px; right: auto; bottom: var(--sp
 /* Ajustes → API (1.31.0) */
 .ajustes-api h4 { margin: var(--sp-4) 0 var(--sp-2); font-size: var(--fs-14); }
 .api-tabla-caja { overflow-x: auto; }
+.api-acciones { display: flex; gap: 6px; flex-wrap: wrap; }
 .api-tabla { width: 100%; border-collapse: collapse; font: 400 var(--fs-13)/1.4 var(--f-ui); }
 .api-tabla th, .api-tabla td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--borde-suave); vertical-align: top; }
 .api-tabla th { color: var(--texto-dim); font-weight: 600; }
@@ -3692,11 +3715,12 @@ html.mt-con-pantalla-completa .aviso-importar { display: none; }
 .cine-min .view-header { display: none; }
 .cine-min:not(.cp-aj-global):not([data-sin-proyecto="si"]) .cine-toolbar { display: none; }
 .cine-min[data-sin-proyecto="si"] .cine-pasos { display: none; }
-.cine-min:not(.cp-aj-global) #cine-galeria > :not(#escenas-cont):not(.cargando):not(.vacio) { display: none !important; }
-.cine-min[data-paso="storyboard"] #cine-galeria { display: none; }
+.cine-min:not(.cp-aj-global):not([data-sin-proyecto="si"]) #cine-galeria > :not(#escenas-cont):not(.cargando):not(.vacio) { display: none !important; }
+.cine-min[data-paso="storyboard"]:not([data-sin-proyecto="si"]) #cine-galeria { display: none; }  /* 1.35.1: «_sueltos» (sin proyecto) conserva su galería con los planos hechos */
 .cine-min:not([data-paso="storyboard"]) #cine-panel { display: none; }
 /* Paso 1: solo el editor del guion o del JSON; botones y selectores del panel, detrás del ⚙ */
-.cine-min[data-paso="storyboard"]:not(.cp-aj-global) #cine-panel :is(button, select, details, .storyboard-acciones, .json-ayuda, .prompts-lote-panel, .hg-extras, .sel, label.campo-t, input[type="file"], input[type="checkbox"], .coste-boton, #storyboard-coherencia) { display: none !important; }
+/* 1.35.1: los recursos que faltan se resuelven AQUÍ, en la pantalla principal: sus botones, casillas y desplegables nunca se esconden. */
+.cine-min[data-paso="storyboard"]:not(.cp-aj-global):not([data-sin-proyecto="si"]) #cine-panel :is(button, select, details, .storyboard-acciones, .json-ayuda, .prompts-lote-panel, .hg-extras, .sel, label.campo-t, input[type="file"], input[type="checkbox"], .coste-boton, #storyboard-coherencia):not(.resolucion-recursos *) { display: none !important; }
 /* Escena: solo su nombre y su ⚙ */
 .cine-min .escena-seccion { position: relative; }
 .cine-min .escena-seccion:not(.cfg-abierto) :is(.look-chips, .escena-header-actions, .prompts-lote-panel, .anadir-plano-panel, .escena-edit-panel) { display: none !important; }
@@ -3851,3 +3875,87 @@ html.modal-abierto { overflow: hidden; }
 .motor-acciones { margin-top: 10px; }
 .motor-acciones .motor-intentos { flex: 1 1 160px; font-variant-numeric: tabular-nums; }
 .motor-como { margin: 8px 0 0; font-size: 13px; }
+.motor-aviso .motor-grande { flex: 1 1 100%; min-height: 56px; font-size: 18px; }
+.motor-aviso.motor-recarga { top: auto; bottom: 16px; border-color: var(--acento); }
+
+/* ── Publicar en redes (1.34.0) ── */
+.redes-cuenta .redes-datos { margin: 6px 0; padding-left: 18px; }
+.redes-cola { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }
+.redes-item { display: flex; gap: 14px; padding: 12px; border: 1px solid var(--borde, #3a3a3a); border-radius: 12px; }
+.redes-vista { flex: 0 0 150px; }
+.redes-vista video, .redes-vista img { width: 100%; max-height: 260px; object-fit: contain; border-radius: 8px; background: #000; }
+.redes-cuerpo { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.redes-estado { font-weight: 700; }
+.redes-pie-texto { white-space: pre-wrap; max-height: 7.5em; overflow: auto; }
+.redes-origen { display: flex; gap: 8px; margin-bottom: 10px; }
+.redes-origen .activo { outline: 2px solid currentColor; }
+.redes-rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; max-height: 260px; overflow: auto; padding: 3px; }
+.redes-pieza { position: relative; aspect-ratio: 1; padding: 0; border: 0; border-radius: 8px; overflow: hidden; background: #222; color: #fff; cursor: pointer; }
+.redes-pieza img { width: 100%; height: 100%; object-fit: cover; }
+.redes-pieza span { position: absolute; left: 4px; bottom: 4px; font-size: 11px; background: rgba(0, 0, 0, .65); padding: 1px 6px; border-radius: 6px; }
+.redes-pieza.elegida { outline: 3px solid #4f8cff; }
+#redes-aviso-global { position: fixed; right: 16px; bottom: 16px; z-index: 890; display: flex; gap: 10px; align-items: center; max-width: min(440px, calc(100vw - 32px));
+  padding: 12px 14px; border-radius: 10px; background: #5a3a00; color: #fff; }
+#redes-aviso-global a { color: #ffd479; }
+#redes-aviso-global button { background: none; border: 0; color: inherit; cursor: pointer; }
+@media (max-width: 700px) { .redes-item { flex-direction: column; } .redes-vista { flex-basis: auto; max-width: 220px; } }
+
+/* ── Kit de marca (1.33.12) ── */
+.marca-modal h4 { margin: 14px 0 6px; }
+.marca-logos { display: flex; gap: 12px; flex-wrap: wrap; }
+.marca-logos figure { margin: 0; padding: 10px; border-radius: 10px; border: 1px solid var(--borde, #3a3a3a); flex: 1 1 200px; }
+.marca-logos figure.oscuro { background: #201C17; }
+.marca-logos figure.oscuro .mini-btn { color: #F6F0E4; border-color: #6b6258; background: transparent; }
+.marca-logos figure.claro { background: #F6F0E4; }
+.marca-logos img { width: 100%; height: auto; }
+.marca-colores { display: flex; gap: 8px; flex-wrap: wrap; }
+.marca-colores i { display: inline-block; width: 18px; height: 18px; border-radius: 5px; margin-right: 6px; vertical-align: middle; border: 1px solid #8886; }
+.marca-fuentes { list-style: none; padding: 0; margin: 0 0 10px; }
+.marca-fuentes li { display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; padding: 4px 0; border-bottom: 1px solid #8883; }
+.marca-nombre { font-size: 24px; }
+.marca-subir { display: inline-block; cursor: pointer; }
+
+/* Buscador dentro del selector (1.34.3) */
+.sel-buscar {
+  position: sticky; top: -6px; z-index: 1; width: 100%; box-sizing: border-box; margin: 0 0 4px; padding: 9px 10px;
+  background: var(--panel); color: var(--texto); border: 1px solid var(--borde-hover); border-radius: var(--r-panel); font: 400 var(--fs-13)/1.35 var(--f-ui);
+}
+.sel-buscar:focus, .sel-buscar:focus-visible { border-color: var(--acento); outline: none; box-shadow: none; }
+.sel-panel .sel-op.hidden, .sel-panel .sel-grupo.hidden, .sel-panel .sel-vacio.hidden { display: none; }
+.sel-vacio { padding: 12px 10px; color: var(--texto-mute); font: 400 var(--fs-13)/1.35 var(--f-ui); }
+.voz-panel .ls-fila { align-items: flex-start; }   /* «Escuchar» bajo la voz no descuadra motor y velocidad */
+#mt-plt-form input[type=range], #mt-plt-form input[type=checkbox] { accent-color: var(--accent); }
+/* Efectos de sonido (Montaje) */
+#sfx-modal.modal-app { width: min(640px, 94vw) !important; }
+.sfx-filtros { display: flex; gap: 8px; flex-wrap: wrap; }
+.sfx-filtros input { flex: 1 1 200px; min-width: 0; padding: 10px 12px; font: inherit; color: inherit; background: transparent; border: 1px solid color-mix(in srgb, currentColor 26%, transparent); border-radius: 10px; }
+.sfx-lista { list-style: none; margin: 8px 0; padding: 0; max-height: 52vh; overflow: auto; }
+.sfx-fila { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid color-mix(in srgb, currentColor 14%, transparent); }
+.sfx-nombre { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.sfx-nombre small { opacity: .7; }
+.sfx-oir { min-width: 40px; }
+html.mt-con-pantalla-completa #sfx-modal.modal-app { max-height: 92vh; }
+
+/* 1.35.1: botón que está trabajando con IA (static/ocupado.js): bloqueado, con spinner, «Creando…» y tiempo transcurrido. */
+button.ia-ocupado, [role=button].ia-ocupado { font-size: 0 !important; cursor: progress !important; opacity: .85 !important; display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
+.ia-ocupado > * { display: none !important; }
+.ia-ocupado::before { content: ""; flex: none; width: 13px; height: 13px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: ia-giro .8s linear infinite; }
+.ia-ocupado::after { content: attr(data-ia-ocupado); font-size: 13px; font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
+button.hidden.ia-ocupado { display: none !important; }
+@keyframes ia-giro { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .ia-ocupado::before { animation-duration: 2.4s; } }
+
+/* 1.35.1: «Comparar modelos» (ventana modal del plano) */
+.comparar-modelos .cmp-modelos { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 8px 0; }
+.comparar-modelos .cmp-resultados { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 12px; }
+.comparar-modelos .cmp-toma { margin: 0; }
+.comparar-modelos .cmp-toma img { width: 100%; border-radius: 8px; display: block; }
+.comparar-modelos .cmp-toma figcaption { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 6px; font-size: .9em; }
+
+/* 1.36.4: movimiento de cámara */
+.camara-bloque, .cam-activa { display: flex; flex-direction: column; gap: 8px; }
+.cam-ajustes, .camara-segmento .cam-ajustes { display: flex; flex-wrap: wrap; gap: 8px; }
+.camara-segmento { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-end; border: 0; padding: 0; margin: 6px 0; }
+.cam-video { width: 100%; max-height: 260px; }
+.cam-video.hidden, .cam-activa.hidden, .cam-previz.hidden, .cam-otro-modelo.hidden { display: none; }
+.cine-min .plano-card.cfg-abierto .camara-bloque { order: 30; }

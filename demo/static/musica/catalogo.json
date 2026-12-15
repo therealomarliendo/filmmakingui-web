@@ -1,8 +1,8 @@
 {
  "fuente": "FreePD.com",
  "licencia": "CC0 1.0 (dominio público)",
- "verificacion": "Declaración de licencia de https://freepd.com/legal.php (copia de Internet Archive del 2019-03-31) y página de categoría de cada pista; el sitio cerró en 2025.",
- "recodificacion": "MP3 128 kbps estéreo 44,1 kHz, sin metadatos ni carátula (el original era 210-330 kbps).",
+ "verificacion": "FreePD: declaración de https://freepd.com/legal.php (copia de Internet Archive del 2019-03-31) y página de categoría de cada pista. Komiku y Loyalty Freak Music: CC0 1.0 declarado en Internet Archive / Free Music Archive (comprobado el 5-dic-2026).",
+ "recodificacion": "MP3 estéreo 44,1 kHz (96-128 kbps), sin metadatos ni carátula.",
  "pistas": [
   {
    "id": "heroic-adventure",
@@ -14,7 +14,12 @@
    "bytes": 2287952,
    "sha256_original": "41355a9625e8ee15d678c1c8c512636b6610a750f61b79820b53286a0dc3836a",
    "pagina_origen": "https://freepd.com/epic.php",
-   "archivo_origen": "https://freepd.com/music/Heroic%20Adventure.mp3"
+   "archivo_origen": "https://freepd.com/music/Heroic%20Adventure.mp3",
+   "genero": "Épica",
+   "bpm": 123,
+   "etiquetas": [
+    "epico"
+   ]
   },
   {
    "id": "lonely-mountain",
@@ -26,19 +31,12 @@
    "bytes": 3046966,
    "sha256_original": "244917570f96506dd103bb34ab3b26c01ac007f1ba5b04f38e7c2493b41d060b",
    "pagina_origen": "https://freepd.com/epic.php",
-   "archivo_origen": "https://freepd.com/music/Lonely%20Mountain.mp3"
-  },
-  {
-   "id": "evil-incoming",
-   "titulo": "Evil Incoming",
-   "autor": "Kevin MacLeod",
-   "ambiente": "epica",
-   "duracion": 174.6,
-   "archivo": "evil-incoming.mp3",
-   "bytes": 2794519,
-   "sha256_original": "c3e4a55339eb79ebb29f51f29e5a4641cfe46dd6db49b257c280ace51462060e",
-   "pagina_origen": "https://freepd.com/epic.php",
-   "archivo_origen": "https://freepd.com/music/Evil%20Incoming.mp3"
+   "archivo_origen": "https://freepd.com/music/Lonely%20Mountain.mp3",
+   "genero": "Épica",
+   "bpm": 152,
+   "etiquetas": [
+    "epico"
+   ]
   },
   {
    "id": "behind-enemy-lines",
@@ -50,7 +48,13 @@
    "bytes": 1839482,
    "sha256_original": "2dbfbfd7f66f5f3748bde860235eaf18e386eeb2323f7edb23f30bd978f266e5",
    "pagina_origen": "https://freepd.com/epic.php",
-   "archivo_origen": "https://freepd.com/music/Behind%20Enemy%20Lines.mp3"
+   "archivo_origen": "https://freepd.com/music/Behind%20Enemy%20Lines.mp3",
+   "genero": "Épica",
+   "bpm": 81,
+   "etiquetas": [
+    "epico",
+    "tenso"
+   ]
   },
   {
    "id": "cornfield-chase",
@@ -62,7 +66,13 @@
    "bytes": 2206032,
    "sha256_original": "0feeb056136489cfc4b66aedd544f6c86e8d8281a8a1a3523570c3f506d72bdb",
    "pagina_origen": "https://freepd.com/epic.php",
-   "archivo_origen": "https://freepd.com/music/Cornfield%20Chase.mp3"
+   "archivo_origen": "https://freepd.com/music/Cornfield%20Chase.mp3",
+   "genero": "Épica",
+   "bpm": 89,
+   "etiquetas": [
+    "epico",
+    "tenso"
+   ]
   },
   {
    "id": "guerilla-tactics",
@@ -74,7 +84,12 @@
    "bytes": 1747949,
    "sha256_original": "12b42daa4f1f8ca71947bd0d71e3382e3cea8ac29bd6ca291f5b313ada37e8a8",
    "pagina_origen": "https://freepd.com/scoring.php",
-   "archivo_origen": "https://freepd.com/music/Guerilla%20Tactics.mp3"
+   "archivo_origen": "https://freepd.com/music/Guerilla%20Tactics.mp3",
+   "genero": "Banda sonora",
+   "bpm": 81,
+   "etiquetas": [
+    "tenso"
+   ]
   },
   {
    "id": "ice-and-snow",
@@ -86,19 +101,12 @@
    "bytes": 2264964,
    "sha256_original": "61e8c88cff9d24eb03ffa8ab55adfefcaaf3f4e2dabf3dec6816d315f49aa99a",
    "pagina_origen": "https://freepd.com/scoring.php",
-   "archivo_origen": "https://freepd.com/music/Ice%20and%20Snow.mp3"
-  },
-  {
-   "id": "wisdom-in-the-sun",
-   "titulo": "Wisdom in the Sun",
-   "autor": "Kevin MacLeod",
-   "ambiente": "tranquila",
-   "duracion": 154.6,
-   "archivo": "wisdom-in-the-sun.mp3",
-   "bytes": 2473944,
-   "sha256_original": "07ac4ab1f6d54893615d48aeee8bb3f2e5c1f2d16c6385973c97b28ef83c7ee0",
-   "pagina_origen": "https://freepd.com/misc.php",
-   "archivo_origen": "https://freepd.com/music/Wisdom%20in%20the%20Sun.mp3"
+   "archivo_origen": "https://freepd.com/music/Ice%20and%20Snow.mp3",
+   "genero": "Banda sonora",
+   "bpm": 136,
+   "etiquetas": [
+    "corporativo"
+   ]
   },
   {
    "id": "champ-de-tournesol",
@@ -109,8 +117,14 @@
    "archivo": "champ-de-tournesol.mp3",
    "bytes": 1887965,
    "sha256_original": "999bd6b98ffd4a74d6ad1ea1c068886c7e37f76210c202ab79ed52ce2d768fc8",
-   "pagina_origen": "https://freepd.com/romantic.php",
-   "archivo_origen": "https://freepd.com/music/Champ%20de%20tournesol.mp3"
+   "pagina_origen": "https://freemusicarchive.org/music/Komiku/Its_time_for_adventure_/Komiku_-_Its_time_for_adventure_-_03_Champ_de_tournesol/",
+   "archivo_origen": "https://freepd.com/music/Champ%20de%20tournesol.mp3",
+   "genero": "Romántica",
+   "bpm": 152,
+   "comprobacion": "https://archive.org/details/Komikuitstimeforadventure",
+   "etiquetas": [
+    "romantico"
+   ]
   },
   {
    "id": "la-citadelle",
@@ -121,8 +135,14 @@
    "archivo": "la-citadelle.mp3",
    "bytes": 2591391,
    "sha256_original": "20e8c0245d5205af455d0b32c05e2a5402a35ab165c0d4ee3cd3b177d34446f6",
-   "pagina_origen": "https://freepd.com/romantic.php",
-   "archivo_origen": "https://freepd.com/music/La%20Citadelle.mp3"
+   "pagina_origen": "https://freemusicarchive.org/music/Komiku/Its_time_for_adventure_/Komiku_-_Its_time_for_adventure_-_05_La_Citadelle/",
+   "archivo_origen": "https://freepd.com/music/La%20Citadelle.mp3",
+   "genero": "Romántica",
+   "bpm": 129,
+   "comprobacion": "https://archive.org/details/Komikuitstimeforadventure",
+   "etiquetas": [
+    "romantico"
+   ]
   },
   {
    "id": "advertising",
@@ -134,31 +154,13 @@
    "bytes": 2147100,
    "sha256_original": "6f0d4433cf788304d60add551cc460dd877865e6d84a2ab3fa7d15ba3f55d6ce",
    "pagina_origen": "https://freepd.com/upbeat.php",
-   "archivo_origen": "https://freepd.com/music/Advertising.mp3"
-  },
-  {
-   "id": "city-sunshine",
-   "titulo": "City Sunshine",
-   "autor": "Kevin MacLeod",
-   "ambiente": "corporativa",
-   "duracion": 185.0,
-   "archivo": "city-sunshine.mp3",
-   "bytes": 2960866,
-   "sha256_original": "e05c1bd683174cff77d492b7ac77262ff4617f99f69d82564b66831cf48352d6",
-   "pagina_origen": "https://freepd.com/upbeat.php",
-   "archivo_origen": "https://freepd.com/music/City%20Sunshine.mp3"
-  },
-  {
-   "id": "goodnightmare",
-   "titulo": "Goodnightmare",
-   "autor": "Kevin MacLeod",
-   "ambiente": "corporativa",
-   "duracion": 240.1,
-   "archivo": "goodnightmare.mp3",
-   "bytes": 3841924,
-   "sha256_original": "b3793f15317a70bbbd857fa4a77872a42bcdc27445f25bce397bb7a442f91b9c",
-   "pagina_origen": "https://freepd.com/electronic.php",
-   "archivo_origen": "https://freepd.com/music/Goodnightmare.mp3"
+   "archivo_origen": "https://freepd.com/music/Advertising.mp3",
+   "genero": "Positiva",
+   "bpm": 117,
+   "etiquetas": [
+    "alegre",
+    "corporativo"
+   ]
   },
   {
    "id": "lovely-piano-song",
@@ -170,19 +172,12 @@
    "bytes": 1534790,
    "sha256_original": "4c8e8fbda8f2e6cbfa22db6689faa4eb0fd1bb7f3163ade72aff37fdd0fb9388",
    "pagina_origen": "https://freepd.com/romantic.php",
-   "archivo_origen": "https://freepd.com/music/Lovely%20Piano%20Song.mp3"
-  },
-  {
-   "id": "patience-party",
-   "titulo": "Patience Party",
-   "autor": "Kevin MacLeod",
-   "ambiente": "emotiva",
-   "duracion": 243.1,
-   "archivo": "patience-party.mp3",
-   "bytes": 3889990,
-   "sha256_original": "9fdd4b8b672e04c57c81263a005882ac73d4ae5e43efe0258ff51784fffd9ae9",
-   "pagina_origen": "https://freepd.com/romantic.php",
-   "archivo_origen": "https://freepd.com/music/Patience%20Party.mp3"
+   "archivo_origen": "https://freepd.com/music/Lovely%20Piano%20Song.mp3",
+   "genero": "Romántica",
+   "bpm": 99,
+   "etiquetas": [
+    "romantico"
+   ]
   },
   {
    "id": "hopeful",
@@ -194,7 +189,12 @@
    "bytes": 1821092,
    "sha256_original": "cbd585a3c26795a994495864d0e297222f9c679457a3baea7d322017973d99d9",
    "pagina_origen": "https://freepd.com/comedy.php",
-   "archivo_origen": "https://freepd.com/music/Hopeful.mp3"
+   "archivo_origen": "https://freepd.com/music/Hopeful.mp3",
+   "genero": "Comedia",
+   "bpm": 133,
+   "etiquetas": [
+    "alegre"
+   ]
   },
   {
    "id": "llama-in-pajama",
@@ -206,19 +206,1427 @@
    "bytes": 1559867,
    "sha256_original": "3016ae15b98ea952cd0ccc1bd42c9596d4e78968fed8dc96c6ee6d375c1ed988",
    "pagina_origen": "https://freepd.com/comedy.php",
-   "archivo_origen": "https://freepd.com/music/Llama%20in%20Pajama.mp3"
+   "archivo_origen": "https://freepd.com/music/Llama%20in%20Pajama.mp3",
+   "genero": "Comedia",
+   "bpm": 123,
+   "etiquetas": [
+    "alegre"
+   ]
   },
   {
-   "id": "pickled-pink",
-   "titulo": "Pickled Pink",
-   "autor": "Kevin MacLeod",
-   "ambiente": "divertida",
-   "duracion": 175.3,
-   "archivo": "pickled-pink.mp3",
-   "bytes": 2804968,
-   "sha256_original": "3eacbde6e5322792cec71bc4942c4f7bff86f6b33e1836a1520db198c475b904",
+   "id": "go-on-without-me",
+   "titulo": "Go On Without Me",
+   "autor": "Bryan Teoh",
+   "ambiente": "epica",
+   "genero": "Épica",
+   "bpm": 123,
+   "duracion": 195.0,
+   "archivo": "go-on-without-me.mp3",
+   "bytes": 2341347,
+   "sha256_original": "5101fa0a410cff668fc036f021b12c2175f3bc695c61dd04088a340b9f62373f",
+   "pagina_origen": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Go On Without Me.mp3",
+   "etiquetas": [
+    "epico"
+   ]
+  },
+  {
+   "id": "assassin",
+   "titulo": "Assassin",
+   "autor": "Rafael Krux",
+   "ambiente": "accion",
+   "genero": "Épica",
+   "bpm": 99,
+   "duracion": 186.1,
+   "archivo": "assassin.mp3",
+   "bytes": 2233514,
+   "sha256_original": "16239de4d19085d4e82bf4384599b429ed253006a4561ad90914c7f5a6c64aa9",
+   "pagina_origen": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Assassin.mp3",
+   "etiquetas": [
+    "epico",
+    "tenso"
+   ]
+  },
+  {
+   "id": "honor-bound",
+   "titulo": "Honor Bound",
+   "autor": "Bryan Teoh",
+   "ambiente": "accion",
+   "genero": "Épica",
+   "bpm": 123,
+   "duracion": 170.6,
+   "archivo": "honor-bound.mp3",
+   "bytes": 2047627,
+   "sha256_original": "d9d592d5bc2b1bb7e69aededa2364b7f5cf108daa58099bd320755bcc1861ebc",
+   "pagina_origen": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Honor Bound.mp3",
+   "etiquetas": [
+    "epico",
+    "tenso"
+   ]
+  },
+  {
+   "id": "epic-boss-battle",
+   "titulo": "Epic Boss Battle",
+   "autor": "Rafael Krux",
+   "ambiente": "accion",
+   "genero": "Épica",
+   "bpm": 117,
+   "duracion": 170.4,
+   "archivo": "epic-boss-battle.mp3",
+   "bytes": 2045746,
+   "sha256_original": "9ea1753ae8bdf665e2b7011c9dd115bf764146d75004301a08a5efc7e6d7eaa7",
+   "pagina_origen": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Epic Boss Battle.mp3",
+   "etiquetas": [
+    "epico",
+    "tenso"
+   ]
+  },
+  {
+   "id": "kings-trailer",
+   "titulo": "Kings Trailer",
+   "autor": "Rafael Krux",
+   "ambiente": "corporativa",
+   "genero": "Épica",
+   "bpm": 161,
+   "duracion": 163.1,
+   "archivo": "kings-trailer.mp3",
+   "bytes": 1957661,
+   "sha256_original": "872747c75bd9dcb12134e7d6b4870238eb72c5557753a77232ee22fa1d2fd21a",
+   "pagina_origen": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Kings Trailer.mp3",
+   "etiquetas": [
+    "corporativo"
+   ]
+  },
+  {
+   "id": "epic-blockbuster-2",
+   "titulo": "Epic Blockbuster 2",
+   "autor": "Rafael Krux",
+   "ambiente": "epica",
+   "genero": "Épica",
+   "bpm": 123,
+   "duracion": 159.6,
+   "archivo": "epic-blockbuster-2.mp3",
+   "bytes": 1915969,
+   "sha256_original": "092be72a6750f66979bea319a2d5b39731238da9e5e4118b70f2a00ae5e04fb7",
+   "pagina_origen": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Epic Blockbuster 2.mp3",
+   "etiquetas": [
+    "epico"
+   ]
+  },
+  {
+   "id": "night-attack",
+   "titulo": "Night Attack",
+   "autor": "Rafael Krux",
+   "ambiente": "accion",
+   "genero": "Épica",
+   "bpm": 117,
+   "duracion": 153.2,
+   "archivo": "night-attack.mp3",
+   "bytes": 1838543,
+   "sha256_original": "aa52288cee980cbc8da8ffc087de6f92499a5a4130db6feab3f83d774501784c",
+   "pagina_origen": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Night Attack.mp3",
+   "etiquetas": [
+    "epico",
+    "tenso"
+   ]
+  },
+  {
+   "id": "big-eyes",
+   "titulo": "Big Eyes",
+   "autor": "Rafael Krux",
+   "ambiente": "epica",
+   "genero": "Épica",
+   "bpm": 74,
+   "duracion": 149.1,
+   "archivo": "big-eyes.mp3",
+   "bytes": 1789641,
+   "sha256_original": "393113f66996904b617f9f2aa38010a63902fa7d7e11006118cc6b2058f554a7",
+   "pagina_origen": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Big Eyes.mp3",
+   "etiquetas": [
+    "epico"
+   ]
+  },
+  {
+   "id": "video-game-blockbuster",
+   "titulo": "Video Game Blockbuster",
+   "autor": "Rafael Krux",
+   "ambiente": "epica",
+   "genero": "Épica",
+   "bpm": 99,
+   "duracion": 142.6,
+   "archivo": "video-game-blockbuster.mp3",
+   "bytes": 1711274,
+   "sha256_original": "c2f2e5010c6b62547c3b7eb9de14b58cb68b40fe036b8e6712a45a6a574c7262",
+   "pagina_origen": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Video Game Blockbuster.mp3",
+   "etiquetas": [
+    "epico"
+   ]
+  },
+  {
+   "id": "black-knight",
+   "titulo": "Black Knight",
+   "autor": "Rafael Krux",
+   "ambiente": "epica",
+   "genero": "Épica",
+   "bpm": 89,
+   "duracion": 142.2,
+   "archivo": "black-knight.mp3",
+   "bytes": 1707512,
+   "sha256_original": "53aba6ce3c06462a9eb14906d9f5e6516b4ff9edb8ee2ac0f6e8495fa65f224d",
+   "pagina_origen": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Black Knight.mp3",
+   "etiquetas": [
+    "epico"
+   ]
+  },
+  {
+   "id": "rulers-of-our-lands",
+   "titulo": "Rulers of Our Lands",
+   "autor": "Rafael Krux",
+   "ambiente": "epica",
+   "genero": "Épica",
+   "bpm": 81,
+   "duracion": 139.1,
+   "archivo": "rulers-of-our-lands.mp3",
+   "bytes": 1669896,
+   "sha256_original": "f235254a60bf99b6b090de3e360de308edb38df2f441f0c112884f6f59ddf17f",
+   "pagina_origen": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Rulers of Our Lands.mp3",
+   "etiquetas": [
+    "epico"
+   ]
+  },
+  {
+   "id": "hit-n-smash",
+   "titulo": "Hit n Smash",
+   "autor": "Rafael Krux",
+   "ambiente": "epica",
+   "genero": "Épica",
+   "bpm": 86,
+   "duracion": 133.0,
+   "archivo": "hit-n-smash.mp3",
+   "bytes": 1596858,
+   "sha256_original": "222b2220958c1525d6c85ec12b7ce13380a4f432dd3cf48eaefa7a44d8006756",
+   "pagina_origen": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Hit n Smash.mp3",
+   "etiquetas": [
+    "epico"
+   ]
+  },
+  {
+   "id": "emotional-blockbuster-2",
+   "titulo": "Emotional Blockbuster 2",
+   "autor": "Rafael Krux",
+   "ambiente": "emotiva",
+   "genero": "Épica",
+   "bpm": 152,
+   "duracion": 131.9,
+   "archivo": "emotional-blockbuster-2.mp3",
+   "bytes": 1583065,
+   "sha256_original": "c852ba17efb6ea4967b60b533fac93770362c369ca9811c50f146cf855350f0d",
+   "pagina_origen": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Emotional Blockbuster 2.mp3",
+   "etiquetas": [
+    "corporativo"
+   ]
+  },
+  {
+   "id": "mothership",
+   "titulo": "Mothership",
+   "autor": "Rafael Krux",
+   "ambiente": "epica",
+   "genero": "Épica",
+   "bpm": 108,
+   "duracion": 125.6,
+   "archivo": "mothership.mp3",
+   "bytes": 1507832,
+   "sha256_original": "424aa27f60cc1bfc8e4fba1079402e2544233f16cde2a668a5879e5ee16947fd",
+   "pagina_origen": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Mothership.mp3",
+   "etiquetas": [
+    "epico"
+   ]
+  },
+  {
+   "id": "release-the-hybrids",
+   "titulo": "Release the Hybrids",
+   "autor": "Bryan Teoh",
+   "ambiente": "accion",
+   "genero": "Épica",
+   "bpm": 123,
+   "duracion": 124.2,
+   "archivo": "release-the-hybrids.mp3",
+   "bytes": 1490591,
+   "sha256_original": "5bb3ef1893dfffb9bc2085bde5fddf6acea93aa75a6530df57e011ce852bb0d1",
+   "pagina_origen": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Release the Hybrids.mp3",
+   "etiquetas": [
+    "epico",
+    "tenso"
+   ]
+  },
+  {
+   "id": "think-about-it",
+   "titulo": "Think About It",
+   "autor": "Bryan Teoh",
+   "ambiente": "emotiva",
+   "genero": "Épica",
+   "bpm": 123,
+   "duracion": 120.0,
+   "archivo": "think-about-it.mp3",
+   "bytes": 1441377,
+   "sha256_original": "aa39a8b1e51221155332f42a5a915fde237a72fc10229e8aafda64df1855604f",
+   "pagina_origen": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Think About It.mp3",
+   "etiquetas": [
+    "tenso"
+   ]
+  },
+  {
+   "id": "battle-ready",
+   "titulo": "Battle Ready",
+   "autor": "Bryan Teoh",
+   "ambiente": "accion",
+   "genero": "Épica",
+   "bpm": 89,
+   "duracion": 77.7,
+   "archivo": "battle-ready.mp3",
+   "bytes": 933243,
+   "sha256_original": "b836e4de121d86f04d9817907490888374648d21ee9ffb0bc2086a4c39306eb6",
+   "pagina_origen": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Battle Ready.mp3",
+   "etiquetas": [
+    "epico",
+    "tenso"
+   ]
+  },
+  {
+   "id": "inventing-flight",
+   "titulo": "Inventing Flight",
+   "autor": "Bryan Teoh",
+   "ambiente": "epica",
+   "genero": "Positiva",
+   "bpm": 144,
+   "duracion": 141.9,
+   "archivo": "inventing-flight.mp3",
+   "bytes": 1703437,
+   "sha256_original": "916e736efa3caed4ea8534e727670dbac41af0fb44f00fa667aebaab9b2b6407",
    "pagina_origen": "https://freepd.com/upbeat.php",
-   "archivo_origen": "https://freepd.com/music/Pickled%20Pink.mp3"
+   "archivo_origen": "https://freepd.com/music/Inventing Flight.mp3",
+   "etiquetas": [
+    "epico"
+   ]
+  },
+  {
+   "id": "ukulele-song",
+   "titulo": "Ukulele Song",
+   "autor": "Rafael Krux",
+   "ambiente": "corporativa",
+   "genero": "Positiva",
+   "bpm": 72,
+   "duracion": 138.7,
+   "archivo": "ukulele-song.mp3",
+   "bytes": 1665194,
+   "sha256_original": "ad54684b7dffd48dcc09c12a0093d375ea1edcaa418bad714d4f54b16a95c81d",
+   "pagina_origen": "https://freepd.com/upbeat.php",
+   "archivo_origen": "https://freepd.com/music/Ukulele Song.mp3",
+   "etiquetas": [
+    "alegre",
+    "corporativo"
+   ]
+  },
+  {
+   "id": "from-page-to-practice",
+   "titulo": "From Page to Practice",
+   "autor": "Bryan Teoh",
+   "ambiente": "corporativa",
+   "genero": "Positiva",
+   "bpm": 81,
+   "duracion": 136.6,
+   "archivo": "from-page-to-practice.mp3",
+   "bytes": 1639489,
+   "sha256_original": "dd20cb51c948a14e45d71b9a03b9d6afc48a4b7fd7b5020da623fbd86390b519",
+   "pagina_origen": "https://freepd.com/upbeat.php",
+   "archivo_origen": "https://freepd.com/music/From Page to Practice.mp3",
+   "etiquetas": [
+    "alegre",
+    "corporativo"
+   ]
+  },
+  {
+   "id": "advertime",
+   "titulo": "Advertime",
+   "autor": "Rafael Krux",
+   "ambiente": "corporativa",
+   "genero": "Positiva",
+   "bpm": 117,
+   "duracion": 134.1,
+   "archivo": "advertime.mp3",
+   "bytes": 1610337,
+   "sha256_original": "6f0d4433cf788304d60add551cc460dd877865e6d84a2ab3fa7d15ba3f55d6ce",
+   "pagina_origen": "https://freepd.com/upbeat.php",
+   "archivo_origen": "https://freepd.com/music/Advertime.mp3",
+   "etiquetas": [
+    "alegre",
+    "corporativo"
+   ]
+  },
+  {
+   "id": "bar-brawl",
+   "titulo": "Bar Brawl",
+   "autor": "Bryan Teoh",
+   "ambiente": "corporativa",
+   "genero": "Positiva",
+   "bpm": 92,
+   "duracion": 122.6,
+   "archivo": "bar-brawl.mp3",
+   "bytes": 1471783,
+   "sha256_original": "5da633e89e8dfd9d2b3ed58794050925dd56fd372354307e3de3ad5d0e5ed86c",
+   "pagina_origen": "https://freepd.com/upbeat.php",
+   "archivo_origen": "https://freepd.com/music/Bar Brawl.mp3",
+   "etiquetas": [
+    "alegre",
+    "corporativo"
+   ]
+  },
+  {
+   "id": "happy-whistling-ukulele",
+   "titulo": "Happy Whistling Ukulele",
+   "autor": "Rafael Krux",
+   "ambiente": "corporativa",
+   "genero": "Positiva",
+   "bpm": 129,
+   "duracion": 123.3,
+   "archivo": "happy-whistling-ukulele.mp3",
+   "bytes": 1480560,
+   "sha256_original": "ed4059c8fba8673d657e85175ff54eaa32cef9e43f688f164bef585e6e65cf15",
+   "pagina_origen": "https://freepd.com/upbeat.php",
+   "archivo_origen": "https://freepd.com/music/Happy Whistling Ukulele.mp3",
+   "etiquetas": [
+    "alegre",
+    "corporativo"
+   ]
+  },
+  {
+   "id": "motions",
+   "titulo": "Motions",
+   "autor": "Rafael Krux",
+   "ambiente": "accion",
+   "genero": "Positiva",
+   "bpm": 117,
+   "duracion": 117.0,
+   "archivo": "motions.mp3",
+   "bytes": 1405014,
+   "sha256_original": "af6380fde14f41dc4762a0a69c558bfd03a8a88c10cb5c8f578a6d0bcb4750be",
+   "pagina_origen": "https://freepd.com/upbeat.php",
+   "archivo_origen": "https://freepd.com/music/Motions.mp3",
+   "etiquetas": [
+    "tenso"
+   ]
+  },
+  {
+   "id": "and-just-like-that",
+   "titulo": "And Just Like That",
+   "autor": "Bryan Teoh",
+   "ambiente": "divertida",
+   "genero": "Positiva",
+   "bpm": 123,
+   "duracion": 114.3,
+   "archivo": "and-just-like-that.mp3",
+   "bytes": 1372100,
+   "sha256_original": "75e6438a8d6d1dcb54dd42cc02f4944b484e73dac48502eb78514c438cada914",
+   "pagina_origen": "https://freepd.com/upbeat.php",
+   "archivo_origen": "https://freepd.com/music/And Just Like That.mp3",
+   "etiquetas": [
+    "alegre"
+   ]
+  },
+  {
+   "id": "stereotype-news",
+   "titulo": "Stereotype News",
+   "autor": "Rafael Krux",
+   "ambiente": "divertida",
+   "genero": "Positiva",
+   "bpm": 129,
+   "duracion": 65.7,
+   "archivo": "stereotype-news.mp3",
+   "bytes": 788734,
+   "sha256_original": "be0c93c2c4d59ec054e8f214eae3ce9bca83005491943ce1f8bf0086f2764d9f",
+   "pagina_origen": "https://freepd.com/upbeat.php",
+   "archivo_origen": "https://freepd.com/music/Stereotype News.mp3",
+   "etiquetas": [
+    "alegre"
+   ]
+  },
+  {
+   "id": "isolation-waltz",
+   "titulo": "Isolation Waltz",
+   "autor": "Bryan Teoh",
+   "ambiente": "emotiva",
+   "genero": "Romántica",
+   "bpm": 123,
+   "duracion": 205.3,
+   "archivo": "isolation-waltz.mp3",
+   "bytes": 2464541,
+   "sha256_original": "4fb04327dfa8d98c142c4427a05516b525d38740a815f9230d07e9daf8211369",
+   "pagina_origen": "https://freepd.com/romantic.php",
+   "archivo_origen": "https://freepd.com/music/Isolation Waltz.mp3",
+   "etiquetas": [
+    "romantico"
+   ]
+  },
+  {
+   "id": "nostalgic-piano",
+   "titulo": "Nostalgic Piano",
+   "autor": "Rafael Krux",
+   "ambiente": "emotiva",
+   "genero": "Romántica",
+   "bpm": 123,
+   "duracion": 196.3,
+   "archivo": "nostalgic-piano.mp3",
+   "bytes": 2356707,
+   "sha256_original": "5d932737a07dc1f0fadc713d188a059964bc156371e1569f5a6267dc39547865",
+   "pagina_origen": "https://freepd.com/romantic.php",
+   "archivo_origen": "https://freepd.com/music/Nostalgic Piano.mp3",
+   "etiquetas": [
+    "romantico"
+   ]
+  },
+  {
+   "id": "pond",
+   "titulo": "Pond",
+   "autor": "Rafael Krux",
+   "ambiente": "corporativa",
+   "genero": "Romántica",
+   "bpm": 117,
+   "duracion": 152.4,
+   "archivo": "pond.mp3",
+   "bytes": 1829452,
+   "sha256_original": "68bf0d67ca7c3304bfecad346547dda5a5d95c7d2f5631d6e4e8bd3d3b87fb8c",
+   "pagina_origen": "https://freepd.com/romantic.php",
+   "archivo_origen": "https://freepd.com/music/Pond.mp3",
+   "etiquetas": [
+    "corporativo"
+   ]
+  },
+  {
+   "id": "romantic-inspiration",
+   "titulo": "Romantic Inspiration",
+   "autor": "Rafael Krux",
+   "ambiente": "corporativa",
+   "genero": "Romántica",
+   "bpm": 99,
+   "duracion": 149.7,
+   "archivo": "romantic-inspiration.mp3",
+   "bytes": 1797478,
+   "sha256_original": "5d96bd468d1edde0370c2a1d18e9fc5f6b8f208668a772537b7f145ddff8c445",
+   "pagina_origen": "https://freepd.com/romantic.php",
+   "archivo_origen": "https://freepd.com/music/Romantic Inspiration.mp3",
+   "etiquetas": [
+    "corporativo"
+   ]
+  },
+  {
+   "id": "shining-stars",
+   "titulo": "Shining Stars",
+   "autor": "Rafael Krux",
+   "ambiente": "accion",
+   "genero": "Romántica",
+   "bpm": 117,
+   "duracion": 140.2,
+   "archivo": "shining-stars.mp3",
+   "bytes": 1683062,
+   "sha256_original": "751697ea7b30ae698b9dfcf2540d777e2acd01cf4480a98fa3366f246da24d38",
+   "pagina_origen": "https://freepd.com/romantic.php",
+   "archivo_origen": "https://freepd.com/music/Shining Stars.mp3",
+   "etiquetas": [
+    "tenso"
+   ]
+  },
+  {
+   "id": "take-the-ride",
+   "titulo": "Take the Ride",
+   "autor": "Bryan Teoh",
+   "ambiente": "divertida",
+   "genero": "Comedia",
+   "bpm": 81,
+   "duracion": 262.0,
+   "archivo": "take-the-ride.mp3",
+   "bytes": 3145083,
+   "sha256_original": "f33874ce6030f2b92f462c0072b029dd2a9509bb0c836d05bb52068202322740",
+   "pagina_origen": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Take the Ride.mp3",
+   "etiquetas": [
+    "alegre"
+   ]
+  },
+  {
+   "id": "alls-fair-in-love",
+   "titulo": "Alls Fair In Love",
+   "autor": "Bryan Teoh",
+   "ambiente": "tranquila",
+   "genero": "Comedia",
+   "bpm": 144,
+   "duracion": 239.4,
+   "archivo": "alls-fair-in-love.mp3",
+   "bytes": 2874245,
+   "sha256_original": "8f8ff32f7b52535ae90336c410f0cd26c8190869cb6ef4382b5fddc9b29eff53",
+   "pagina_origen": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Alls Fair In Love.mp3",
+   "etiquetas": [
+    "romantico"
+   ]
+  },
+  {
+   "id": "jungle-mission",
+   "titulo": "Jungle Mission",
+   "autor": "Rafael Krux",
+   "ambiente": "divertida",
+   "genero": "Comedia",
+   "bpm": 117,
+   "duracion": 186.5,
+   "archivo": "jungle-mission.mp3",
+   "bytes": 2238843,
+   "sha256_original": "241703a79c0313c2fd8e5c197a7f3c1baf6c241fde6d39b34498bd874f724b06",
+   "pagina_origen": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Jungle Mission.mp3",
+   "etiquetas": [
+    "alegre"
+   ]
+  },
+  {
+   "id": "fright-night-twist",
+   "titulo": "Fright Night Twist",
+   "autor": "Bryan Teoh",
+   "ambiente": "divertida",
+   "genero": "Comedia",
+   "bpm": 86,
+   "duracion": 176.0,
+   "archivo": "fright-night-twist.mp3",
+   "bytes": 2113455,
+   "sha256_original": "4031356b83cb5043f2614d39892acd8a14023f7e6694ba2cff5395fd9a298806",
+   "pagina_origen": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Fright Night Twist.mp3",
+   "etiquetas": [
+    "tenso"
+   ]
+  },
+  {
+   "id": "spring-chicken",
+   "titulo": "Spring Chicken",
+   "autor": "Bryan Teoh",
+   "ambiente": "corporativa",
+   "genero": "Comedia",
+   "bpm": 86,
+   "duracion": 167.0,
+   "archivo": "spring-chicken.mp3",
+   "bytes": 2004368,
+   "sha256_original": "cb6e536674d7cade8631977cd7edc3c56940e3646f542502d3648756b65340e9",
+   "pagina_origen": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Spring Chicken.mp3",
+   "etiquetas": [
+    "corporativo"
+   ]
+  },
+  {
+   "id": "my-giant-bunny-friend",
+   "titulo": "My Giant Bunny Friend",
+   "autor": "Bryan Teoh",
+   "ambiente": "divertida",
+   "genero": "Comedia",
+   "bpm": 103,
+   "duracion": 165.1,
+   "archivo": "my-giant-bunny-friend.mp3",
+   "bytes": 1981798,
+   "sha256_original": "696d1e335debd934813e8f4e8703d98ec456d1b87ded7ed630787e60c06c2a5e",
+   "pagina_origen": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/My Giant Bunny Friend.mp3",
+   "etiquetas": [
+    "alegre"
+   ]
+  },
+  {
+   "id": "managing-mischief",
+   "titulo": "Managing Mischief",
+   "autor": "Bryan Teoh",
+   "ambiente": "divertida",
+   "genero": "Comedia",
+   "bpm": 123,
+   "duracion": 164.1,
+   "archivo": "managing-mischief.mp3",
+   "bytes": 1969573,
+   "sha256_original": "bd4edf542d4875e79de7aa70a2d64aaab84624b22c4bb60b311a2a8590a4fb0b",
+   "pagina_origen": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Managing Mischief.mp3",
+   "etiquetas": [
+    "alegre"
+   ]
+  },
+  {
+   "id": "creepy-comedy",
+   "titulo": "Creepy Comedy",
+   "autor": "Rafael Krux",
+   "ambiente": "divertida",
+   "genero": "Comedia",
+   "bpm": 112,
+   "duracion": 138.0,
+   "archivo": "creepy-comedy.mp3",
+   "bytes": 1656103,
+   "sha256_original": "714962bcb45e9f6abc052055262145ad6a2c33adb270e2d1778f3a8c40476585",
+   "pagina_origen": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Creepy Comedy.mp3",
+   "etiquetas": [
+    "tenso"
+   ]
+  },
+  {
+   "id": "rush",
+   "titulo": "Rush",
+   "autor": "Rafael Krux",
+   "ambiente": "accion",
+   "genero": "Comedia",
+   "bpm": 152,
+   "duracion": 133.6,
+   "archivo": "rush.mp3",
+   "bytes": 1604381,
+   "sha256_original": "060122428ce637a4ade01ba7b24178e7aff0bd97657ecb24aab2faf2c1ca4fc2",
+   "pagina_origen": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Rush.mp3",
+   "etiquetas": [
+    "tenso"
+   ]
+  },
+  {
+   "id": "monsters-in-hotel",
+   "titulo": "Monsters in Hotel",
+   "autor": "Rafael Krux",
+   "ambiente": "divertida",
+   "genero": "Comedia",
+   "bpm": 152,
+   "duracion": 125.7,
+   "archivo": "monsters-in-hotel.mp3",
+   "bytes": 1508773,
+   "sha256_original": "c9fdb877d6d3b89dbdf89dbfd9f946690b1991b76204058827ad934ca5c2a21a",
+   "pagina_origen": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Monsters in Hotel.mp3",
+   "etiquetas": [
+    "alegre"
+   ]
+  },
+  {
+   "id": "barnville",
+   "titulo": "Barnville",
+   "autor": "Rafael Krux",
+   "ambiente": "divertida",
+   "genero": "Comedia",
+   "bpm": 123,
+   "duracion": 101.7,
+   "archivo": "barnville.mp3",
+   "bytes": 1221635,
+   "sha256_original": "05fd91f109a158d87fb67ab9d66ae5d1a001fec84012197ca3b4be6ad2636f20",
+   "pagina_origen": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Barnville.mp3",
+   "etiquetas": [
+    "alegre"
+   ]
+  },
+  {
+   "id": "desert-conflict",
+   "titulo": "Desert Conflict",
+   "autor": "Rafael Krux",
+   "ambiente": "corporativa",
+   "genero": "Mundo",
+   "bpm": 81,
+   "duracion": 159.7,
+   "archivo": "desert-conflict.mp3",
+   "bytes": 1917223,
+   "sha256_original": "c8f0e9755b70d22518380ff0aebf7990bf112fb0f237b65dd041716f06fffb5a",
+   "pagina_origen": "https://freepd.com/world.php",
+   "archivo_origen": "https://freepd.com/music/Desert Conflict.mp3",
+   "etiquetas": [
+    "tenso"
+   ]
+  },
+  {
+   "id": "aquatic-city-vanished",
+   "titulo": "Aquatic City Vanished",
+   "autor": "Bryan Teoh",
+   "ambiente": "tranquila",
+   "genero": "Mundo",
+   "bpm": 117,
+   "duracion": 148.8,
+   "archivo": "aquatic-city-vanished.mp3",
+   "bytes": 1785880,
+   "sha256_original": "450ea7731fa05cbb1d992540ddf7248d88473dd327bee082a1f8fccbb416a6e4",
+   "pagina_origen": "https://freepd.com/world.php",
+   "archivo_origen": "https://freepd.com/music/Aquatic City Vanished.mp3",
+   "etiquetas": [
+    "corporativo"
+   ]
+  },
+  {
+   "id": "action-strike",
+   "titulo": "Action Strike",
+   "autor": "Rafael Krux",
+   "ambiente": "accion",
+   "genero": "Banda sonora",
+   "bpm": 117,
+   "duracion": 134.6,
+   "archivo": "action-strike.mp3",
+   "bytes": 1615352,
+   "sha256_original": "0a2305ad157fc35feceb4c61ff6686f9a8fca504d6f30d883f837449a53d758e",
+   "pagina_origen": "https://freepd.com/scoring.php",
+   "archivo_origen": "https://freepd.com/music/Action Strike.mp3",
+   "etiquetas": [
+    "tenso"
+   ]
+  },
+  {
+   "id": "desert-fox-underscore",
+   "titulo": "Desert Fox Underscore",
+   "autor": "Rafael Krux",
+   "ambiente": "emotiva",
+   "genero": "Banda sonora",
+   "bpm": 81,
+   "duracion": 133.2,
+   "archivo": "desert-fox-underscore.mp3",
+   "bytes": 1599365,
+   "sha256_original": "8fb3dfde65cc9686f736ac952a631ac8a88a70742fb9e86237465aae6bd50737",
+   "pagina_origen": "https://freepd.com/scoring.php",
+   "archivo_origen": "https://freepd.com/music/Desert Fox Underscore.mp3",
+   "etiquetas": [
+    "romantico"
+   ]
+  },
+  {
+   "id": "travelers-notebook",
+   "titulo": "Travelers Notebook",
+   "autor": "Rafael Krux",
+   "ambiente": "epica",
+   "genero": "Banda sonora",
+   "bpm": 92,
+   "duracion": 123.1,
+   "archivo": "travelers-notebook.mp3",
+   "bytes": 1477739,
+   "sha256_original": "1435dc65a285242e5012ae9e853a9db2a5e303bfdec243cfe67340e67284b7b1",
+   "pagina_origen": "https://freepd.com/scoring.php",
+   "archivo_origen": "https://freepd.com/music/Travelers Notebook.mp3",
+   "etiquetas": [
+    "epico"
+   ]
+  },
+  {
+   "id": "after-the-end",
+   "titulo": "After the End",
+   "autor": "Rafael Krux",
+   "ambiente": "emotiva",
+   "genero": "Banda sonora",
+   "bpm": 81,
+   "duracion": 97.8,
+   "archivo": "after-the-end.mp3",
+   "bytes": 1174301,
+   "sha256_original": "d95744ce437bc1ef24892c6af7b3132290ed6e356cdb1511ca80284ca45e2ccb",
+   "pagina_origen": "https://freepd.com/scoring.php",
+   "archivo_origen": "https://freepd.com/music/After the End.mp3",
+   "etiquetas": [
+    "romantico"
+   ]
+  },
+  {
+   "id": "dreams-of-vain",
+   "titulo": "Dreams of Vain",
+   "autor": "Rafael Krux",
+   "ambiente": "emotiva",
+   "genero": "Banda sonora",
+   "bpm": 136,
+   "duracion": 96.8,
+   "archivo": "dreams-of-vain.mp3",
+   "bytes": 1162389,
+   "sha256_original": "9891b7815c32d914858ae21a8328cc782d0dcc6a5e8f8cd30cb6c95e0b6cf6c8",
+   "pagina_origen": "https://freepd.com/scoring.php",
+   "archivo_origen": "https://freepd.com/music/Dreams of Vain.mp3",
+   "etiquetas": [
+    "romantico"
+   ]
+  },
+  {
+   "id": "the-drama",
+   "titulo": "The Drama",
+   "autor": "Rafael Krux",
+   "ambiente": "emotiva",
+   "genero": "Banda sonora",
+   "bpm": 81,
+   "duracion": 97.1,
+   "archivo": "the-drama.mp3",
+   "bytes": 1165524,
+   "sha256_original": "ea747a7c490ac82f4396eaf709ba5eba03c9cc2929f48ddabd974c56a851b26b",
+   "pagina_origen": "https://freepd.com/scoring.php",
+   "archivo_origen": "https://freepd.com/music/The Drama.mp3",
+   "etiquetas": [
+    "tenso",
+    "romantico"
+   ]
+  },
+  {
+   "id": "stunted-adventure",
+   "titulo": "Stunted Adventure",
+   "autor": "Bryan Teoh",
+   "ambiente": "emotiva",
+   "genero": "Banda sonora",
+   "bpm": 136,
+   "duracion": 70.1,
+   "archivo": "stunted-adventure.mp3",
+   "bytes": 842337,
+   "sha256_original": "d49752e0c86a2e7aa4a770fec41209f28f562180101647fe9fcd936036435593",
+   "pagina_origen": "https://freepd.com/scoring.php",
+   "archivo_origen": "https://freepd.com/music/Stunted Adventure.mp3",
+   "etiquetas": [
+    "romantico"
+   ]
+  },
+  {
+   "id": "planeteer-reaction",
+   "titulo": "Planeteer Reaction",
+   "autor": "Bryan Teoh",
+   "ambiente": "accion",
+   "genero": "Variada",
+   "bpm": 117,
+   "duracion": 248.3,
+   "archivo": "planeteer-reaction.mp3",
+   "bytes": 2980825,
+   "sha256_original": "48ea5f463fea19eaa478ba12b88c41bca8a6fe22b3e2eb814a06e3f3a912cdbc",
+   "pagina_origen": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Planeteer Reaction.mp3",
+   "etiquetas": [
+    "tenso"
+   ]
+  },
+  {
+   "id": "soundtrack-from-the-starcourt-mall",
+   "titulo": "Soundtrack From the Starcourt Mall",
+   "autor": "Bryan Teoh",
+   "ambiente": "tranquila",
+   "genero": "Variada",
+   "bpm": 103,
+   "duracion": 217.5,
+   "archivo": "soundtrack-from-the-starcourt-mall.mp3",
+   "bytes": 2610618,
+   "sha256_original": "9199da36aefbe7974a75ad22084768ec77c1a98e14ac14ce36f193ece668b867",
+   "pagina_origen": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Soundtrack From the Starcourt Mall.mp3",
+   "etiquetas": [
+    "corporativo"
+   ]
+  },
+  {
+   "id": "the-celebrated-minuet-for-piano",
+   "titulo": "The Celebrated Minuet for Piano",
+   "autor": "Rafael Krux",
+   "ambiente": "emotiva",
+   "genero": "Variada",
+   "bpm": 89,
+   "duracion": 216.7,
+   "archivo": "the-celebrated-minuet-for-piano.mp3",
+   "bytes": 2600587,
+   "sha256_original": "88244d4b968f571260eb0d9cc6025c16232cf59dc60547858e6e601dccfe5eae",
+   "pagina_origen": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/The Celebrated Minuet for Piano.mp3",
+   "etiquetas": [
+    "corporativo"
+   ]
+  },
+  {
+   "id": "finally-see-the-light",
+   "titulo": "Finally See The Light",
+   "autor": "Bryan Teoh",
+   "ambiente": "tranquila",
+   "genero": "Variada",
+   "bpm": 92,
+   "duracion": 200.6,
+   "archivo": "finally-see-the-light.mp3",
+   "bytes": 2408116,
+   "sha256_original": "3e9faa496e470d449869fc934e3b4332c197f09bcee28577241aade42a0f15a4",
+   "pagina_origen": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Finally See The Light.mp3",
+   "etiquetas": [
+    "corporativo"
+   ]
+  },
+  {
+   "id": "drop-point",
+   "titulo": "Drop Point",
+   "autor": "Bryan Teoh",
+   "ambiente": "divertida",
+   "genero": "Variada",
+   "bpm": 112,
+   "duracion": 184.2,
+   "archivo": "drop-point.mp3",
+   "bytes": 2210944,
+   "sha256_original": "00082677a2ca637d3b415a2afee1a2bad145adaf6b37c44fbf323605c8d84482",
+   "pagina_origen": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Drop Point.mp3",
+   "etiquetas": [
+    "alegre"
+   ]
+  },
+  {
+   "id": "trip-up-north",
+   "titulo": "Trip Up North",
+   "autor": "Bryan Teoh",
+   "ambiente": "tranquila",
+   "genero": "Variada",
+   "bpm": 96,
+   "duracion": 167.8,
+   "archivo": "trip-up-north.mp3",
+   "bytes": 2014712,
+   "sha256_original": "63236bb0ea47287aca97c98aeeeb8a0364fc83d341a50f375831a5fe31be89b1",
+   "pagina_origen": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Trip Up North.mp3",
+   "etiquetas": [
+    "urbano"
+   ]
+  },
+  {
+   "id": "i-guess-what-i-m-trying-to-say",
+   "titulo": "I Guess What I'm Trying to Say",
+   "autor": "Bryan Teoh",
+   "ambiente": "accion",
+   "genero": "Variada",
+   "bpm": 89,
+   "duracion": 152.8,
+   "archivo": "i-guess-what-i-m-trying-to-say.mp3",
+   "bytes": 1834467,
+   "sha256_original": "f836a65f9d0c4a207faf9fb936e1fe5b85b2e58eecb9f55544bcdb473e7efec1",
+   "pagina_origen": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/I Guess What I'm Trying to Say.mp3",
+   "etiquetas": [
+    "tenso"
+   ]
+  },
+  {
+   "id": "downtown-boogie",
+   "titulo": "Downtown Boogie",
+   "autor": "Bryan Teoh",
+   "ambiente": "tranquila",
+   "genero": "Variada",
+   "bpm": 103,
+   "duracion": 147.4,
+   "archivo": "downtown-boogie.mp3",
+   "bytes": 1769266,
+   "sha256_original": "fac095f68050e9f9325269b06f261f85441209e2f5742e3fc2234115bb9fdc00",
+   "pagina_origen": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Downtown Boogie.mp3",
+   "etiquetas": [
+    "urbano"
+   ]
+  },
+  {
+   "id": "gotta-keep-on-movin",
+   "titulo": "Gotta Keep On Movin",
+   "autor": "Bryan Teoh",
+   "ambiente": "divertida",
+   "genero": "Variada",
+   "bpm": 74,
+   "duracion": 144.0,
+   "archivo": "gotta-keep-on-movin.mp3",
+   "bytes": 1729455,
+   "sha256_original": "0844e8cb7f10adcff4258eca87dd1aa7a1069617ff8397f0b3980a9d40e71e25",
+   "pagina_origen": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Gotta Keep On Movin.mp3",
+   "etiquetas": [
+    "alegre",
+    "urbano"
+   ]
+  },
+  {
+   "id": "spec-ops",
+   "titulo": "Spec Ops",
+   "autor": "Rafael Krux",
+   "ambiente": "accion",
+   "genero": "Variada",
+   "bpm": 81,
+   "duracion": 136.5,
+   "archivo": "spec-ops.mp3",
+   "bytes": 1638863,
+   "sha256_original": "02e9ffe34f58edb2533315d58ee7242324279dd7aebd8bb736202d73e7691dd2",
+   "pagina_origen": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Spec Ops.mp3",
+   "etiquetas": [
+    "tenso"
+   ]
+  },
+  {
+   "id": "murder-on-the-bayou",
+   "titulo": "Murder On The Bayou",
+   "autor": "Bryan Teoh",
+   "ambiente": "tranquila",
+   "genero": "Variada",
+   "bpm": 74,
+   "duracion": 128.2,
+   "archivo": "murder-on-the-bayou.mp3",
+   "bytes": 1539493,
+   "sha256_original": "dd29c3fb3160cbab3b4da661a9ecb84194bb8b231bed453bc319b95178eaa6fd",
+   "pagina_origen": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Murder On The Bayou.mp3",
+   "etiquetas": [
+    "tenso"
+   ]
+  },
+  {
+   "id": "hold-on-a-sec",
+   "titulo": "Hold on a Sec",
+   "autor": "Bryan Teoh",
+   "ambiente": "divertida",
+   "genero": "Variada",
+   "bpm": 76,
+   "duracion": 125.5,
+   "archivo": "hold-on-a-sec.mp3",
+   "bytes": 1507205,
+   "sha256_original": "c87d50579aa12c8c2f44f0129bf8ec9cb4b5cc856a8afdf2620ef57bf96fc53c",
+   "pagina_origen": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Hold on a Sec.mp3",
+   "etiquetas": [
+    "alegre",
+    "urbano"
+   ]
+  },
+  {
+   "id": "neptunian-princess",
+   "titulo": "Neptunian Princess",
+   "autor": "Bryan Teoh",
+   "ambiente": "tranquila",
+   "genero": "Variada",
+   "bpm": 133,
+   "duracion": 125.4,
+   "archivo": "neptunian-princess.mp3",
+   "bytes": 1506265,
+   "sha256_original": "f81ff8af1417ce13b5d06db0b1440c50b65a88b9f14d61fdf9012ec96ff423ce",
+   "pagina_origen": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Neptunian Princess.mp3",
+   "etiquetas": [
+    "corporativo"
+   ]
+  },
+  {
+   "id": "brewing-potions",
+   "titulo": "Brewing Potions",
+   "autor": "Rafael Krux",
+   "ambiente": "tranquila",
+   "genero": "Variada",
+   "bpm": 133,
+   "duracion": 93.7,
+   "archivo": "brewing-potions.mp3",
+   "bytes": 1125086,
+   "sha256_original": "1b380a8c0fc4dfda25f410142004d84e5c9ff7095cc414854652b3be9aff0233",
+   "pagina_origen": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Brewing Potions.mp3",
+   "etiquetas": [
+    "corporativo"
+   ]
+  },
+  {
+   "id": "one-step-closer",
+   "titulo": "One Step Closer",
+   "autor": "Rafael Krux",
+   "ambiente": "tranquila",
+   "genero": "Variada",
+   "bpm": 99,
+   "duracion": 93.1,
+   "archivo": "one-step-closer.mp3",
+   "bytes": 1118190,
+   "sha256_original": "c8af8ad8c314a0e31364b6e9436f27ee6e7301d7171aa5cc64a7f90d384b9fe2",
+   "pagina_origen": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/One Step Closer.mp3",
+   "etiquetas": [
+    "corporativo"
+   ]
+  },
+  {
+   "id": "winter-s-chillwave",
+   "titulo": "Winter's Chillwave",
+   "autor": "Loyalty Freak Music",
+   "ambiente": "divertida",
+   "genero": "Navidad",
+   "bpm": 140,
+   "duracion": 123.4,
+   "archivo": "winter-s-chillwave.mp3",
+   "bytes": 1481814,
+   "sha256_original": "c90e1c78442941a7d76f18fa6418a2f1e6b71a7931039571aa80b0e8f17a013c",
+   "pagina_origen": "https://archive.org/details/loyalty-freak-music-holiday-season-songs",
+   "archivo_origen": "https://archive.org/download/loyalty-freak-music-holiday-season-songs/Loyalty%20Freak%20Music%20-%20HOLIDAY%20SEASON%20SONGS%20%21%21%20-%2001%20Winter%27s%20Chillwave.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/single/destroy-capitalism-for-christmas",
+   "etiquetas": [
+    "navideno"
+   ]
+  },
+  {
+   "id": "hyper-jingle-bells",
+   "titulo": "Hyper Jingle Bells",
+   "autor": "Loyalty Freak Music",
+   "ambiente": "divertida",
+   "genero": "Navidad",
+   "bpm": 76,
+   "duracion": 104.2,
+   "archivo": "hyper-jingle-bells.mp3",
+   "bytes": 1251414,
+   "sha256_original": "3888cf0602aaa5ad8cca56a2a0fcd31b7fe65cdb1fc693d0b45fc7f35fbf77fd",
+   "pagina_origen": "https://archive.org/details/loyalty-freak-music-holiday-season-songs",
+   "archivo_origen": "https://archive.org/download/loyalty-freak-music-holiday-season-songs/Loyalty%20Freak%20Music%20-%20HOLIDAY%20SEASON%20SONGS%20%21%21%20-%2002%20Hyper%20Jingle%20Bells.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/single/destroy-capitalism-for-christmas",
+   "etiquetas": [
+    "navideno"
+   ]
+  },
+  {
+   "id": "snow-cakes-with-friends",
+   "titulo": "Snow Cakes with friends",
+   "autor": "Loyalty Freak Music",
+   "ambiente": "divertida",
+   "genero": "Navidad",
+   "bpm": 89,
+   "duracion": 101.3,
+   "archivo": "snow-cakes-with-friends.mp3",
+   "bytes": 1216933,
+   "sha256_original": "28498e6301aefbe539515a4770dafd7fc3f155e4df9be8a8c5e5114d052c264d",
+   "pagina_origen": "https://archive.org/details/loyalty-freak-music-holiday-season-songs",
+   "archivo_origen": "https://archive.org/download/loyalty-freak-music-holiday-season-songs/Loyalty%20Freak%20Music%20-%20HOLIDAY%20SEASON%20SONGS%20%21%21%20-%2003%20Snow%20Cakes%20with%20friends.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/single/destroy-capitalism-for-christmas",
+   "etiquetas": [
+    "navideno"
+   ]
+  },
+  {
+   "id": "carol-of-the-internet",
+   "titulo": "Carol of the Internet",
+   "autor": "Loyalty Freak Music",
+   "ambiente": "divertida",
+   "genero": "Navidad",
+   "bpm": 140,
+   "duracion": 137.1,
+   "archivo": "carol-of-the-internet.mp3",
+   "bytes": 1646386,
+   "sha256_original": "6d187fca0ebaa26da2d9d272b91cc2e2fcebe365bad85b30de24682bb478a5b8",
+   "pagina_origen": "https://archive.org/details/loyalty-freak-music-holiday-season-songs",
+   "archivo_origen": "https://archive.org/download/loyalty-freak-music-holiday-season-songs/Loyalty%20Freak%20Music%20-%20HOLIDAY%20SEASON%20SONGS%20%21%21%20-%2004%20Carol%20of%20the%20Internet.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/single/destroy-capitalism-for-christmas",
+   "etiquetas": [
+    "navideno"
+   ]
+  },
+  {
+   "id": "chill-of-cold",
+   "titulo": "Chill of Cold",
+   "autor": "Loyalty Freak Music",
+   "ambiente": "divertida",
+   "genero": "Navidad",
+   "bpm": 103,
+   "duracion": 160.0,
+   "archivo": "chill-of-cold.mp3",
+   "bytes": 1920671,
+   "sha256_original": "d8692b7ad5fc52787fc0431b38f946062a83958067a1e314adf48ce962b8ad63",
+   "pagina_origen": "https://archive.org/details/loyalty-freak-music-holiday-season-songs",
+   "archivo_origen": "https://archive.org/download/loyalty-freak-music-holiday-season-songs/Loyalty%20Freak%20Music%20-%20HOLIDAY%20SEASON%20SONGS%20%21%21%20-%2005%20Chill%20of%20Cold.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/single/destroy-capitalism-for-christmas",
+   "etiquetas": [
+    "navideno"
+   ]
+  },
+  {
+   "id": "destroy-capitalism-for-christmas",
+   "titulo": "Destroy capitalism for christmas",
+   "autor": "Loyalty Freak Music",
+   "ambiente": "divertida",
+   "genero": "Navidad",
+   "bpm": 99,
+   "duracion": 153.6,
+   "archivo": "destroy-capitalism-for-christmas.mp3",
+   "bytes": 1843871,
+   "sha256_original": "906d4fa99826b09687bf5fc895c46846082473188f4dd9a037b10a086b95061c",
+   "pagina_origen": "https://archive.org/details/loyalty-freak-music-holiday-season-songs",
+   "archivo_origen": "https://archive.org/download/loyalty-freak-music-holiday-season-songs/Loyalty%20Freak%20Music%20-%20HOLIDAY%20SEASON%20SONGS%20%21%21%20-%2006%20Destroy%20capitalism%20for%20christmas.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/single/destroy-capitalism-for-christmas",
+   "etiquetas": [
+    "navideno"
+   ]
+  },
+  {
+   "id": "snowboard-rock",
+   "titulo": "Snowboard Rock",
+   "autor": "Loyalty Freak Music",
+   "ambiente": "divertida",
+   "genero": "Navidad",
+   "bpm": 136,
+   "duracion": 101.6,
+   "archivo": "snowboard-rock.mp3",
+   "bytes": 1220694,
+   "sha256_original": "2d127f924eeb526081e0981e53c72169de5d3b4a1cc654cf578c67fbf5116632",
+   "pagina_origen": "https://archive.org/details/loyalty-freak-music-holiday-season-songs",
+   "archivo_origen": "https://archive.org/download/loyalty-freak-music-holiday-season-songs/Loyalty%20Freak%20Music%20-%20HOLIDAY%20SEASON%20SONGS%20%21%21%20-%2007%20Snowboard%20Rock.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/single/destroy-capitalism-for-christmas",
+   "etiquetas": [
+    "navideno"
+   ]
+  },
+  {
+   "id": "sunglasses",
+   "titulo": "Sunglasses",
+   "autor": "Loyalty Freak Music",
+   "ambiente": "tranquila",
+   "genero": "R&B instrumental",
+   "bpm": 117,
+   "duracion": 169.6,
+   "archivo": "sunglasses.mp3",
+   "bytes": 2036028,
+   "sha256_original": "c31c4c0888b8aba0cb5d4e4b521eeeb85ccb62e7fa7c496b1879d69a9211545c",
+   "pagina_origen": "https://archive.org/details/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON",
+   "archivo_origen": "https://archive.org/download/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON/Loyalty_Freak_Music_-_01_-_Sunglasses.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON",
+   "etiquetas": [
+    "urbano"
+   ]
+  },
+  {
+   "id": "friend-to-friend",
+   "titulo": "Friend to friend",
+   "autor": "Loyalty Freak Music",
+   "ambiente": "tranquila",
+   "genero": "R&B instrumental",
+   "bpm": 86,
+   "duracion": 163.5,
+   "archivo": "friend-to-friend.mp3",
+   "bytes": 1962363,
+   "sha256_original": "61f7d10b12f8c8688eab3bcd8b826e0d4155df4303195183b62c9c741cfc231b",
+   "pagina_origen": "https://archive.org/details/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON",
+   "archivo_origen": "https://archive.org/download/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON/Loyalty_Freak_Music_-_02_-_Friend_to_friend.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON",
+   "etiquetas": [
+    "urbano"
+   ]
+  },
+  {
+   "id": "dirty-shoes-blues",
+   "titulo": "Dirty shoes blues",
+   "autor": "Loyalty Freak Music",
+   "ambiente": "tranquila",
+   "genero": "R&B instrumental",
+   "bpm": 129,
+   "duracion": 183.8,
+   "archivo": "dirty-shoes-blues.mp3",
+   "bytes": 2205929,
+   "sha256_original": "fd3238081ceb5bdf194b03a4db2450ca62d2b83008190b7411c57f21d519ce41",
+   "pagina_origen": "https://archive.org/details/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON",
+   "archivo_origen": "https://archive.org/download/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON/Loyalty_Freak_Music_-_04_-_Dirty_shoes_blues.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON",
+   "etiquetas": [
+    "urbano"
+   ]
+  },
+  {
+   "id": "talk-to-me",
+   "titulo": "Talk to me",
+   "autor": "Loyalty Freak Music",
+   "ambiente": "tranquila",
+   "genero": "R&B instrumental",
+   "bpm": 81,
+   "duracion": 204.2,
+   "archivo": "talk-to-me.mp3",
+   "bytes": 2451689,
+   "sha256_original": "f2e292355467ec181878561175cd1c48c03daff931c3d4f82674392f8674cbfc",
+   "pagina_origen": "https://archive.org/details/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON",
+   "archivo_origen": "https://archive.org/download/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON/Loyalty_Freak_Music_-_06_-_Talk_to_me.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON",
+   "etiquetas": [
+    "urbano"
+   ]
+  },
+  {
+   "id": "i-care",
+   "titulo": "I care",
+   "autor": "Loyalty Freak Music",
+   "ambiente": "tranquila",
+   "genero": "R&B instrumental",
+   "bpm": 129,
+   "duracion": 211.8,
+   "archivo": "i-care.mp3",
+   "bytes": 2541968,
+   "sha256_original": "b73e1102888ab5dd4e994258d49792aad4703f4dd4e50bc2c7d1555d80c4f321",
+   "pagina_origen": "https://archive.org/details/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON",
+   "archivo_origen": "https://archive.org/download/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON/Loyalty_Freak_Music_-_08_-_I_care.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON",
+   "etiquetas": [
+    "urbano"
+   ]
+  },
+  {
+   "id": "slow-pogo",
+   "titulo": "Slow Pogo",
+   "autor": "Loyalty Freak Music",
+   "ambiente": "tranquila",
+   "genero": "R&B instrumental",
+   "bpm": 129,
+   "duracion": 199.5,
+   "archivo": "slow-pogo.mp3",
+   "bytes": 2394324,
+   "sha256_original": "63c91b3b1e1aa611dc7661683d232f7831b313620b44fdf34df4ba2baffd2810",
+   "pagina_origen": "https://archive.org/details/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON",
+   "archivo_origen": "https://archive.org/download/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON/Loyalty_Freak_Music_-_10_-_Slow_Pogo.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON",
+   "etiquetas": [
+    "urbano"
+   ]
+  },
+  {
+   "id": "walking-shoes",
+   "titulo": "Walking Shoes",
+   "autor": "Loyalty Freak Music",
+   "ambiente": "tranquila",
+   "genero": "R&B instrumental",
+   "bpm": 86,
+   "duracion": 167.2,
+   "archivo": "walking-shoes.mp3",
+   "bytes": 2006562,
+   "sha256_original": "e365e7403c7053214683eb562521022651e3aa8b4e9bff9dc221572d16f71a85",
+   "pagina_origen": "https://archive.org/details/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON",
+   "archivo_origen": "https://archive.org/download/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON/Loyalty_Freak_Music_-_15_-_Walking_Shoes.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON",
+   "etiquetas": [
+    "urbano"
+   ]
+  },
+  {
+   "id": "summer-pride",
+   "titulo": "Summer Pride",
+   "autor": "Loyalty Freak Music",
+   "ambiente": "tranquila",
+   "genero": "R&B instrumental",
+   "bpm": 112,
+   "duracion": 173.2,
+   "archivo": "summer-pride.mp3",
+   "bytes": 2079600,
+   "sha256_original": "eae6f5a4a8776d08558ad88d1ae503c49c7e4a33d93679d66bf28fc6b50940b4",
+   "pagina_origen": "https://archive.org/details/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON",
+   "archivo_origen": "https://archive.org/download/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON/Loyalty_Freak_Music_-_17_-_Summer_Pride.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON",
+   "etiquetas": [
+    "urbano"
+   ]
   }
+ ],
+ "bpm_nota": "BPM estimado automáticamente por autocorrelación de la envolvente (±5 %); sirve para filtrar, no para sincronizar al compás.",
+ "retiradas": [
+  "city-sunshine",
+  "evil-incoming",
+  "goodnightmare",
+  "patience-party",
+  "pickled-pink",
+  "wisdom-in-the-sun"
  ]
 }

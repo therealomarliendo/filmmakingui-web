@@ -33,6 +33,7 @@ async function renderPanelEditarVideoIA(panel) {
       <label for="ev-ia-modelo">${I18N.t("app.EDITAR_VIDEO_MODOS.ia_modelo")}</label>
       <select id="ev-ia-modelo">
         <optgroup label="${I18N.t("app.EDITAR_VIDEO_MODOS.ia_grupo_kling")}">${datos.modelos.filter((m) => m.grupo === "kling").map(opcion).join("")}</optgroup>
+        <optgroup label="MAGI-2">${datos.modelos.filter((m) => m.grupo === "magi").map(opcion).join("")}</optgroup>
         <optgroup label="${I18N.t("app.EDITAR_VIDEO_MODOS.ia_grupo_genjutsu")}">${datos.modelos.filter((m) => m.grupo === "genjutsu").map(opcion).join("")}</optgroup>
       </select>
       <p class="ayuda-campo" id="ev-ia-desc"></p>
@@ -54,6 +55,8 @@ async function renderPanelEditarVideoIA(panel) {
         <label for="ev-ia-resolucion">${I18N.t("app.EDITAR_VIDEO_MODOS.ia_resolucion")}</label>
         <select id="ev-ia-resolucion"></select>
       </div>
+
+      <label class="casilla-sonido hidden" id="ev-ia-campo-sonido"><input type="checkbox" id="ev-ia-sonido" checked> ${I18N.t("app.EDITAR_VIDEO_MODOS.ia_con_sonido")}</label>
 
       <p class="ayuda-campo" id="ev-ia-sin-confirmar"></p>
       <p class="estado-linea" id="ev-ia-validacion"></p>
@@ -83,6 +86,7 @@ function evActualizarModelo() {
   document.querySelector('label[for="ev-ia-resolucion"]').textContent = I18N.t(m.calidad_es_modo ? "app.EDITAR_VIDEO_MODOS.ia_calidad" : "app.EDITAR_VIDEO_MODOS.ia_resolucion");
   res.innerHTML = `<option value="">${I18N.t("app.EDITAR_VIDEO_MODOS.ia_resolucion_auto")}</option>` + (m.resoluciones || []).map((r) => `<option value="${escapeHtml(r)}">${escapeHtml(m.calidad_es_modo ? (nombresCalidad[r] || r) : r)}</option>`).join("");
   document.getElementById("ev-ia-campo-resolucion").classList.toggle("hidden", !(m.resoluciones || []).length);
+  document.getElementById("ev-ia-campo-sonido").classList.toggle("hidden", !m.sonido);
   document.getElementById("ev-ia-sin-confirmar").textContent = (m.campos_sin_confirmar || []).length
     ? I18N.t("app.EDITAR_VIDEO_MODOS.ia_sin_confirmar", { campos: m.campos_sin_confirmar.join(", ") }) : "";
   evValidar();
@@ -149,6 +153,7 @@ async function evEnviar(e) {
   fd.append("resolucion", document.getElementById("ev-ia-resolucion").value);
   fd.append("confirmar_coste_desconocido", coste == null ? "true" : "false");
   fd.append("video", v.archivo);
+  if (m.sonido) fd.append("con_sonido", document.getElementById("ev-ia-sonido").checked ? "true" : "false");
   if (m.referencias !== "ninguna") [...document.getElementById("ev-ia-refs").files].forEach((f) => fd.append("referencias", f));
 
   const boton = document.getElementById("ev-ia-generar");

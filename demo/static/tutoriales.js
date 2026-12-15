@@ -163,6 +163,12 @@ TUTORIALES.explainer = [
   { el: "#ex-montar", titulo: I18N.t("explainer.tutorial_montar_titulo"), texto: I18N.t("explainer.tutorial_montar") },
 ];
 
+TUTORIALES.publicar = [
+  { el: "#redes-cuenta", titulo: I18N.t("publicar.tutorial_cuenta_titulo"), texto: I18N.t("publicar.tutorial_cuenta") },
+  { el: "#redes-nueva", titulo: I18N.t("publicar.tutorial_nueva_titulo"), texto: I18N.t("publicar.tutorial_nueva") },
+  { el: "#redes-cola", titulo: I18N.t("publicar.tutorial_cola_titulo"), texto: I18N.t("publicar.tutorial_cola") },
+];
+
 TUTORIALES.galeria = [
   { el: "#gal-q", titulo: I18N.t("galeria.tutorial_buscar_titulo"), texto: I18N.t("galeria.tutorial_buscar") },
   { el: "#gal-proyecto", titulo: I18N.t("galeria.tutorial_filtros_titulo"), texto: I18N.t("galeria.tutorial_filtros") },

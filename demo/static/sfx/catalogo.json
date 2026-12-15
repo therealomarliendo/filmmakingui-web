@@ -1,0 +1,4698 @@
+{
+ "sonidos": [
+  {
+   "id": "armas-canonazo-01",
+   "titulo": "Cañonazo 1",
+   "title": "Cannon shot 1",
+   "categoria": "armas",
+   "etiquetas": [
+    "cannon",
+    "cañonazo",
+    "shot"
+   ],
+   "duracion": 0.88,
+   "archivo": "armas-canonazo-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+   "archivo_origen": "cannon_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "e87ca0ee6b53da1f21cd9086cb75f456495871618fdfed63388bd2208a872596"
+  },
+  {
+   "id": "armas-canonazo-02",
+   "titulo": "Cañonazo 2",
+   "title": "Cannon shot 2",
+   "categoria": "armas",
+   "etiquetas": [
+    "cannon",
+    "cañonazo",
+    "shot"
+   ],
+   "duracion": 1.21,
+   "archivo": "armas-canonazo-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+   "archivo_origen": "cannon_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "716392af61b29dabe637c2616091207f390d25357aae3d4c625df5dfea7e961d"
+  },
+  {
+   "id": "armas-canonazo-03",
+   "titulo": "Cañonazo 3",
+   "title": "Cannon shot 3",
+   "categoria": "armas",
+   "etiquetas": [
+    "cannon",
+    "cañonazo",
+    "shot"
+   ],
+   "duracion": 0.69,
+   "archivo": "armas-canonazo-03.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+   "archivo_origen": "cannon_03.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "c3690a013befc16be1432e6fe62422db71c7b606980ddfe62429e864c5caf1d2"
+  },
+  {
+   "id": "armas-canonazo-04",
+   "titulo": "Cañonazo 4",
+   "title": "Cannon shot 4",
+   "categoria": "armas",
+   "etiquetas": [
+    "cannon",
+    "cañonazo",
+    "shot"
+   ],
+   "duracion": 0.77,
+   "archivo": "armas-canonazo-04.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+   "archivo_origen": "cannon_04.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "58714ef1d8c73a52cd9358c783de4b961ee96259de112c6493a1028bc60410e8"
+  },
+  {
+   "id": "armas-canonazo-05",
+   "titulo": "Cañonazo 5",
+   "title": "Cannon shot 5",
+   "categoria": "armas",
+   "etiquetas": [
+    "cannon",
+    "cañonazo",
+    "shot"
+   ],
+   "duracion": 0.62,
+   "archivo": "armas-canonazo-05.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+   "archivo_origen": "cannon_05.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "d0ab7de664533fa115a65dcc877c443fe02e8e6cc96e8051c34fe9ec66474c7b"
+  },
+  {
+   "id": "armas-disparo-01",
+   "titulo": "Disparo 1",
+   "title": "Gunshot 1",
+   "categoria": "armas",
+   "etiquetas": [
+    "disparo",
+    "gunshot"
+   ],
+   "duracion": 0.35,
+   "archivo": "armas-disparo-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+   "archivo_origen": "shot_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "a846eefebbb08b6f6d31a7728318b8de349ea2971cea148d7afdb41d797fdcfc"
+  },
+  {
+   "id": "armas-disparo-02",
+   "titulo": "Disparo 2",
+   "title": "Gunshot 2",
+   "categoria": "armas",
+   "etiquetas": [
+    "disparo",
+    "gunshot"
+   ],
+   "duracion": 0.22,
+   "archivo": "armas-disparo-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+   "archivo_origen": "shot_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "4b9b62ff7f430d9d257a07efc54be8192c2e01668fe5e2461f217b2f8fe33a77"
+  },
+  {
+   "id": "armas-disparo-03",
+   "titulo": "Disparo 3",
+   "title": "Gunshot 3",
+   "categoria": "armas",
+   "etiquetas": [
+    "disparo",
+    "gunshot"
+   ],
+   "duracion": 0.22,
+   "archivo": "armas-disparo-03.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+   "archivo_origen": "shot_03.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "f3cfbf0af36a717ff9c8f58640f181db7b73266e8263591014d453c4e77c6418"
+  },
+  {
+   "id": "armas-disparo-seco-01",
+   "titulo": "Disparo seco 1",
+   "title": "Dry shot 1",
+   "categoria": "armas",
+   "etiquetas": [
+    "disparo",
+    "dry",
+    "seco",
+    "shot"
+   ],
+   "duracion": 0.23,
+   "archivo": "armas-disparo-seco-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "shot_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "f293bc079a1859ba3d7e7f200c6d4a555543010eb7f5a33f561b064621819014"
+  },
+  {
+   "id": "armas-disparo-seco-02",
+   "titulo": "Disparo seco 2",
+   "title": "Dry shot 2",
+   "categoria": "armas",
+   "etiquetas": [
+    "disparo",
+    "dry",
+    "seco",
+    "shot"
+   ],
+   "duracion": 0.18,
+   "archivo": "armas-disparo-seco-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "shot_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "4ff784ce514c3067542316c0071acd7d7cbce305f32525ea9a4e43cb72df3eaf"
+  },
+  {
+   "id": "armas-cuchillo-que-se-desenvaina-01",
+   "titulo": "Cuchillo que se desenvaina 1",
+   "title": "Knife drawn 1",
+   "categoria": "armas",
+   "etiquetas": [
+    "cuchillo",
+    "desenvaina",
+    "drawn",
+    "knife",
+    "que",
+    "se"
+   ],
+   "duracion": 0.2,
+   "archivo": "armas-cuchillo-que-se-desenvaina-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "drawKnife1.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "276403e72c3b71c47bc24db3083970c23f8e5551ffa78f436f83483c56f3f0bb"
+  },
+  {
+   "id": "armas-cuchillo-que-se-desenvaina-02",
+   "titulo": "Cuchillo que se desenvaina 2",
+   "title": "Knife drawn 2",
+   "categoria": "armas",
+   "etiquetas": [
+    "cuchillo",
+    "desenvaina",
+    "drawn",
+    "knife",
+    "que",
+    "se"
+   ],
+   "duracion": 0.3,
+   "archivo": "armas-cuchillo-que-se-desenvaina-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "drawKnife2.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "d5df6a4130cbb016f97b4883769a418917b9629cb4c21717030b186e0c73281a"
+  },
+  {
+   "id": "armas-cuchillo-que-se-desenvaina-03",
+   "titulo": "Cuchillo que se desenvaina 3",
+   "title": "Knife drawn 3",
+   "categoria": "armas",
+   "etiquetas": [
+    "cuchillo",
+    "desenvaina",
+    "drawn",
+    "knife",
+    "que",
+    "se"
+   ],
+   "duracion": 0.23,
+   "archivo": "armas-cuchillo-que-se-desenvaina-03.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "drawKnife3.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "a11ae62fb1a628425769d11a9de394980ad8909c31f4c9a4316f226963e21caf"
+  },
+  {
+   "id": "armas-cuchillada-01",
+   "titulo": "Cuchillada 1",
+   "title": "Knife slice 1",
+   "categoria": "armas",
+   "etiquetas": [
+    "cuchillada",
+    "knife",
+    "slice"
+   ],
+   "duracion": 0.35,
+   "archivo": "armas-cuchillada-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "knifeSlice.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "4cd96dc630bed9840c15f1dd2306da2cc56a4da26a5d3f1a03c5a7265ac5e54f"
+  },
+  {
+   "id": "armas-cuchillada-02",
+   "titulo": "Cuchillada 2",
+   "title": "Knife slice 2",
+   "categoria": "armas",
+   "etiquetas": [
+    "cuchillada",
+    "knife",
+    "slice"
+   ],
+   "duracion": 0.44,
+   "archivo": "armas-cuchillada-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "knifeSlice2.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "6c2064d0ef988d1ec3d56868e823ea8823a5cac00f2742560052633529407def"
+  },
+  {
+   "id": "armas-disparo-laser-01",
+   "titulo": "Disparo láser 1",
+   "title": "Laser shot 1",
+   "categoria": "armas",
+   "etiquetas": [
+    "disparo",
+    "laser",
+    "láser",
+    "shot"
+   ],
+   "duracion": 0.87,
+   "archivo": "armas-disparo-laser-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc",
+   "archivo_origen": "laser1.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "64b302be565315557d4b4c6c568329200064e666563cda8340513e07ac2c5c6b"
+  },
+  {
+   "id": "armas-disparo-laser-02",
+   "titulo": "Disparo láser 2",
+   "title": "Laser shot 2",
+   "categoria": "armas",
+   "etiquetas": [
+    "disparo",
+    "laser",
+    "láser",
+    "shot"
+   ],
+   "duracion": 0.83,
+   "archivo": "armas-disparo-laser-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc",
+   "archivo_origen": "laser2.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "ff6aed65038b7db7b74842cd84f7d72415c248a7e9a363a1c09438269be3a6c2"
+  },
+  {
+   "id": "armas-disparo-laser-03",
+   "titulo": "Disparo láser 3",
+   "title": "Laser shot 3",
+   "categoria": "armas",
+   "etiquetas": [
+    "disparo",
+    "laser",
+    "láser",
+    "shot"
+   ],
+   "duracion": 0.8,
+   "archivo": "armas-disparo-laser-03.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc",
+   "archivo_origen": "laser3.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "4ca4e74108f4f47f1eaa5939a72b536c0fb53c6cef5bda8e97822b28d379a420"
+  },
+  {
+   "id": "armas-disparo-laser-04",
+   "titulo": "Disparo láser 4",
+   "title": "Laser shot 4",
+   "categoria": "armas",
+   "etiquetas": [
+    "disparo",
+    "laser",
+    "láser",
+    "shot"
+   ],
+   "duracion": 0.8,
+   "archivo": "armas-disparo-laser-04.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc",
+   "archivo_origen": "laser4.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "263febfa45d4efe839d36998f2543f315434ab1849d8c23a4c80ba3bae578be3"
+  },
+  {
+   "id": "golpes-golpe-01",
+   "titulo": "Golpe 1",
+   "title": "Hit 1",
+   "categoria": "golpes",
+   "etiquetas": [
+    "golpe",
+    "hit"
+   ],
+   "duracion": 0.4,
+   "archivo": "golpes-golpe-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_hit_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "56c627582671ee7f7910d87dee7a0a77814143e06b430cd10cd9e674ec1990d5"
+  },
+  {
+   "id": "golpes-golpe-02",
+   "titulo": "Golpe 2",
+   "title": "Hit 2",
+   "categoria": "golpes",
+   "etiquetas": [
+    "golpe",
+    "hit"
+   ],
+   "duracion": 0.49,
+   "archivo": "golpes-golpe-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_hit_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "a3bd154c391e65947dcd700dfa64b927676253a2e1d229e63443f0ef5f955474"
+  },
+  {
+   "id": "golpes-golpe-03",
+   "titulo": "Golpe 3",
+   "title": "Hit 3",
+   "categoria": "golpes",
+   "etiquetas": [
+    "golpe",
+    "hit"
+   ],
+   "duracion": 0.18,
+   "archivo": "golpes-golpe-03.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_hit_03.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "91ef5562417a631bdb306d3c70ec7d33a2d418f5266c1488695a993877af21f9"
+  },
+  {
+   "id": "golpes-golpe-04",
+   "titulo": "Golpe 4",
+   "title": "Hit 4",
+   "categoria": "golpes",
+   "etiquetas": [
+    "golpe",
+    "hit"
+   ],
+   "duracion": 0.11,
+   "archivo": "golpes-golpe-04.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_hit_04.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "7f91945ce8e8337c9be832d2e2b8c0c411723731e2f160b89801554ea6b7fdb9"
+  },
+  {
+   "id": "golpes-golpe-05",
+   "titulo": "Golpe 5",
+   "title": "Hit 5",
+   "categoria": "golpes",
+   "etiquetas": [
+    "golpe",
+    "hit"
+   ],
+   "duracion": 0.07,
+   "archivo": "golpes-golpe-05.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_hit_05.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "c3e1a46dcf5dc0c15706f3333bfccd0b8d491aa197bc39274a6b5588b3da1ffd"
+  },
+  {
+   "id": "golpes-golpe-06",
+   "titulo": "Golpe 6",
+   "title": "Hit 6",
+   "categoria": "golpes",
+   "etiquetas": [
+    "golpe",
+    "hit"
+   ],
+   "duracion": 0.28,
+   "archivo": "golpes-golpe-06.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_hit_06.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "25d4a1eb98a413a15618f5d4ea0dcc3358b7ceae90c609c34c6e56c5ab962c58"
+  },
+  {
+   "id": "golpes-golpe-07",
+   "titulo": "Golpe 7",
+   "title": "Hit 7",
+   "categoria": "golpes",
+   "etiquetas": [
+    "golpe",
+    "hit"
+   ],
+   "duracion": 0.4,
+   "archivo": "golpes-golpe-07.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_hit_07.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "ef0d78e6079b8e66eeded21564f076ee537b8cfa789b140cb0d9d9e10980e04c"
+  },
+  {
+   "id": "golpes-caida-01",
+   "titulo": "Caída 1",
+   "title": "Fall 1",
+   "categoria": "golpes",
+   "etiquetas": [
+    "caída",
+    "fall"
+   ],
+   "duracion": 0.83,
+   "archivo": "golpes-caida-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_falling_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "98dd38f5684f635755645aeb8e2cd2fd04e65913b35588a5e9444c351b56e2c2"
+  },
+  {
+   "id": "golpes-caida-02",
+   "titulo": "Caída 2",
+   "title": "Fall 2",
+   "categoria": "golpes",
+   "etiquetas": [
+    "caída",
+    "fall"
+   ],
+   "duracion": 0.86,
+   "archivo": "golpes-caida-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_falling_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "1d4d3def96f410f5af2681357e0dd198502549dbc82637bfdeafbe59ada7d006"
+  },
+  {
+   "id": "golpes-caida-03",
+   "titulo": "Caída 3",
+   "title": "Fall 3",
+   "categoria": "golpes",
+   "etiquetas": [
+    "caída",
+    "fall"
+   ],
+   "duracion": 0.54,
+   "archivo": "golpes-caida-03.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_falling_03.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "6eacbca2aa8fb1f67d953ba40a314abea1ab446d61d4232e8d6d54dc97257c8f"
+  },
+  {
+   "id": "golpes-caida-04",
+   "titulo": "Caída 4",
+   "title": "Fall 4",
+   "categoria": "golpes",
+   "etiquetas": [
+    "caída",
+    "fall"
+   ],
+   "duracion": 1.15,
+   "archivo": "golpes-caida-04.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_falling_04.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "e6b64465a5f48147dfa9b0ce1d25b8401799acfced320c167c9438790d436048"
+  },
+  {
+   "id": "golpes-caida-05",
+   "titulo": "Caída 5",
+   "title": "Fall 5",
+   "categoria": "golpes",
+   "etiquetas": [
+    "caída",
+    "fall"
+   ],
+   "duracion": 0.66,
+   "archivo": "golpes-caida-05.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_falling_05.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "b27b77d60c971c7064496a124b0aa91087fd602186f63ba31fca2e98949871f6"
+  },
+  {
+   "id": "golpes-caida-de-madera-01",
+   "titulo": "Caída de madera 1",
+   "title": "Wood falling 1",
+   "categoria": "golpes",
+   "etiquetas": [
+    "caída",
+    "de",
+    "falling",
+    "madera",
+    "wood"
+   ],
+   "duracion": 0.58,
+   "archivo": "golpes-caida-de-madera-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_wood_falling_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "36e5d8905268c641c3d391c10f0297b9c46ba30d3b551e24d59eafcf33643a10"
+  },
+  {
+   "id": "golpes-caida-de-madera-02",
+   "titulo": "Caída de madera 2",
+   "title": "Wood falling 2",
+   "categoria": "golpes",
+   "etiquetas": [
+    "caída",
+    "de",
+    "falling",
+    "madera",
+    "wood"
+   ],
+   "duracion": 0.32,
+   "archivo": "golpes-caida-de-madera-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_wood_falling_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "8f72d144e2cd9058ee8e81ff6f27f936e5d33008b3580d6b6c02d58fa4268a59"
+  },
+  {
+   "id": "golpes-caida-de-metal-01",
+   "titulo": "Caída de metal 1",
+   "title": "Metal falling 1",
+   "categoria": "golpes",
+   "etiquetas": [
+    "caída",
+    "de",
+    "falling",
+    "metal"
+   ],
+   "duracion": 0.76,
+   "archivo": "golpes-caida-de-metal-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_metal_falling_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "7071a56807c7ccf3aa4becba09abd08df0f3e1c844b1ce47d6975dcdfe49562d"
+  },
+  {
+   "id": "golpes-caida-de-metal-02",
+   "titulo": "Caída de metal 2",
+   "title": "Metal falling 2",
+   "categoria": "golpes",
+   "etiquetas": [
+    "caída",
+    "de",
+    "falling",
+    "metal"
+   ],
+   "duracion": 0.59,
+   "archivo": "golpes-caida-de-metal-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_metal_falling_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "e40e73a05a9b1ae7d45e24aa898bf610b32334dae80a5c00abe3e2ce0f7d207a"
+  },
+  {
+   "id": "golpes-caida-de-metal-03",
+   "titulo": "Caída de metal 3",
+   "title": "Metal falling 3",
+   "categoria": "golpes",
+   "etiquetas": [
+    "caída",
+    "de",
+    "falling",
+    "metal"
+   ],
+   "duracion": 0.22,
+   "archivo": "golpes-caida-de-metal-03.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_metal_falling_03.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "968284eeb6838bd6f41ec721a763d12eab5130b541f120aa1887008b0b1c73ae"
+  },
+  {
+   "id": "impactos-estallido-01",
+   "titulo": "Estallido 1",
+   "title": "Bang 1",
+   "categoria": "impactos",
+   "etiquetas": [
+    "bang",
+    "estallido"
+   ],
+   "duracion": 0.81,
+   "archivo": "impactos-estallido-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+   "archivo_origen": "bang_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "5f4c32527a74b73c1ba9f5914bb7881f96068f29435be241c4de7c9020e3e638"
+  },
+  {
+   "id": "impactos-estallido-02",
+   "titulo": "Estallido 2",
+   "title": "Bang 2",
+   "categoria": "impactos",
+   "etiquetas": [
+    "bang",
+    "estallido"
+   ],
+   "duracion": 0.67,
+   "archivo": "impactos-estallido-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+   "archivo_origen": "bang_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "0f0c960888e6ebcb1bc68fa77fa0e52a26b8693b7a420a95ed0d669c486bc4f5"
+  },
+  {
+   "id": "impactos-estallido-03",
+   "titulo": "Estallido 3",
+   "title": "Bang 3",
+   "categoria": "impactos",
+   "etiquetas": [
+    "bang",
+    "estallido"
+   ],
+   "duracion": 0.88,
+   "archivo": "impactos-estallido-03.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+   "archivo_origen": "bang_03.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "b823f53557ca9702f57b3f9e997fc92d5b87da99d464309d14199aabf2d620c4"
+  },
+  {
+   "id": "impactos-estallido-04",
+   "titulo": "Estallido 4",
+   "title": "Bang 4",
+   "categoria": "impactos",
+   "etiquetas": [
+    "bang",
+    "estallido"
+   ],
+   "duracion": 0.89,
+   "archivo": "impactos-estallido-04.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+   "archivo_origen": "bang_04.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "fb3b76187c36e185a331d2250268132dbf2eb490a6c0414d69e3570c72b4f2e6"
+  },
+  {
+   "id": "impactos-estallido-05",
+   "titulo": "Estallido 5",
+   "title": "Bang 5",
+   "categoria": "impactos",
+   "etiquetas": [
+    "bang",
+    "estallido"
+   ],
+   "duracion": 0.67,
+   "archivo": "impactos-estallido-05.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+   "archivo_origen": "bang_05.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "6881ae4a9ca936916322162cbc13dfcf180a35b99e9b84048988161234bfa83c"
+  },
+  {
+   "id": "impactos-estallido-06",
+   "titulo": "Estallido 6",
+   "title": "Bang 6",
+   "categoria": "impactos",
+   "etiquetas": [
+    "bang",
+    "estallido"
+   ],
+   "duracion": 0.94,
+   "archivo": "impactos-estallido-06.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+   "archivo_origen": "bang_06.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "1209d7d44cd333abe089bb0ed8ac684381abfde8e4baad20bd5a0005168fd9ea"
+  },
+  {
+   "id": "impactos-explosion-01",
+   "titulo": "Explosión 1",
+   "title": "Explosion 1",
+   "categoria": "impactos",
+   "etiquetas": [
+    "explosion",
+    "explosión"
+   ],
+   "duracion": 0.27,
+   "archivo": "impactos-explosion-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "explosion.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "f31e12359b96b5e4d43edbcd533630b32421e55bc0b08aec4520d2ed45cd1a93"
+  },
+  {
+   "id": "impactos-impacto-fuerte-01",
+   "titulo": "Impacto fuerte 1",
+   "title": "Slam 1",
+   "categoria": "impactos",
+   "etiquetas": [
+    "fuerte",
+    "impacto",
+    "slam"
+   ],
+   "duracion": 0.45,
+   "archivo": "impactos-impacto-fuerte-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "slam_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "30aad7b563efd45dbd652247c1c45a809a4f0cac3f7ea13e68893104431c5dca"
+  },
+  {
+   "id": "impactos-impacto-fuerte-02",
+   "titulo": "Impacto fuerte 2",
+   "title": "Slam 2",
+   "categoria": "impactos",
+   "etiquetas": [
+    "fuerte",
+    "impacto",
+    "slam"
+   ],
+   "duracion": 0.5,
+   "archivo": "impactos-impacto-fuerte-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "slam_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "a81f7be947b01821b9170df068f0dd4af63fb8ee695b4043cfaf1a31fcf5c929"
+  },
+  {
+   "id": "impactos-impacto-fuerte-03",
+   "titulo": "Impacto fuerte 3",
+   "title": "Slam 3",
+   "categoria": "impactos",
+   "etiquetas": [
+    "fuerte",
+    "impacto",
+    "slam"
+   ],
+   "duracion": 0.47,
+   "archivo": "impactos-impacto-fuerte-03.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "slam_03.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "55ffcee85bae3555425a51b828891b6621fe1cbe792bf41e61f66a39b97345f0"
+  },
+  {
+   "id": "impactos-impacto-fuerte-04",
+   "titulo": "Impacto fuerte 4",
+   "title": "Slam 4",
+   "categoria": "impactos",
+   "etiquetas": [
+    "fuerte",
+    "impacto",
+    "slam"
+   ],
+   "duracion": 0.27,
+   "archivo": "impactos-impacto-fuerte-04.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "slam_04.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "2bb8a5ddbe612ca930f449c05c60c0f80af023f497e9aef4af1ba5303fca30fd"
+  },
+  {
+   "id": "impactos-impacto-fuerte-05",
+   "titulo": "Impacto fuerte 5",
+   "title": "Slam 5",
+   "categoria": "impactos",
+   "etiquetas": [
+    "fuerte",
+    "impacto",
+    "slam"
+   ],
+   "duracion": 0.28,
+   "archivo": "impactos-impacto-fuerte-05.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "slam_05.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "3b796f84c86ee1c2607841831345804f27f1af2537cd1fbefa37d568208e1a1d"
+  },
+  {
+   "id": "impactos-algo-que-se-rompe-01",
+   "titulo": "Algo que se rompe 1",
+   "title": "Breaking 1",
+   "categoria": "impactos",
+   "etiquetas": [
+    "algo",
+    "breaking",
+    "que",
+    "rompe",
+    "se"
+   ],
+   "duracion": 0.84,
+   "archivo": "impactos-algo-que-se-rompe-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_breaking_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "a714412c46a3409b0de3f10c681f780f534eb81b4b95522ab1f666ec3cbcf900"
+  },
+  {
+   "id": "impactos-algo-que-se-rompe-02",
+   "titulo": "Algo que se rompe 2",
+   "title": "Breaking 2",
+   "categoria": "impactos",
+   "etiquetas": [
+    "algo",
+    "breaking",
+    "que",
+    "rompe",
+    "se"
+   ],
+   "duracion": 0.23,
+   "archivo": "impactos-algo-que-se-rompe-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_breaking_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "ca1807a8008c74472042b8e1cc06ad723e00ff80a603879ebd7c2e5ba08573c4"
+  },
+  {
+   "id": "impactos-algo-que-se-rompe-03",
+   "titulo": "Algo que se rompe 3",
+   "title": "Breaking 3",
+   "categoria": "impactos",
+   "etiquetas": [
+    "algo",
+    "breaking",
+    "que",
+    "rompe",
+    "se"
+   ],
+   "duracion": 0.37,
+   "archivo": "impactos-algo-que-se-rompe-03.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_breaking_03.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "3ad487a133b2d9641c92f8d7041c23f4e342eb6e5f89cdf35348c2486c25f1f1"
+  },
+  {
+   "id": "impactos-roca-que-se-rompe-01",
+   "titulo": "Roca que se rompe 1",
+   "title": "Rock breaking 1",
+   "categoria": "impactos",
+   "etiquetas": [
+    "breaking",
+    "que",
+    "roca",
+    "rock",
+    "rompe",
+    "se"
+   ],
+   "duracion": 0.42,
+   "archivo": "impactos-roca-que-se-rompe-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_rock_breaking_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "970cac3139e1530009ca87f8ee0dd800dc4da61917a5e62bdc83d475a9bf4da7"
+  },
+  {
+   "id": "impactos-roca-que-se-rompe-02",
+   "titulo": "Roca que se rompe 2",
+   "title": "Rock breaking 2",
+   "categoria": "impactos",
+   "etiquetas": [
+    "breaking",
+    "que",
+    "roca",
+    "rock",
+    "rompe",
+    "se"
+   ],
+   "duracion": 0.8,
+   "archivo": "impactos-roca-que-se-rompe-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_rock_breaking_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "3e06b794511f693b6aaca5eee1d47491bab74d814746a68de6c8bf4eec744ccc"
+  },
+  {
+   "id": "impactos-roca-que-se-rompe-03",
+   "titulo": "Roca que se rompe 3",
+   "title": "Rock breaking 3",
+   "categoria": "impactos",
+   "etiquetas": [
+    "breaking",
+    "que",
+    "roca",
+    "rock",
+    "rompe",
+    "se"
+   ],
+   "duracion": 0.4,
+   "archivo": "impactos-roca-que-se-rompe-03.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+   "archivo_origen": "bfh1_rock_breaking_03.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "a4f7a3ccebff4e8211b6aa146b8ff708bdea1c4e41115ab3b8a0d0c33094d6ee"
+  },
+  {
+   "id": "puertas-puerta-que-se-abre-01",
+   "titulo": "Puerta que se abre 1",
+   "title": "Door opening 1",
+   "categoria": "puertas",
+   "etiquetas": [
+    "abre",
+    "door",
+    "opening",
+    "puerta",
+    "que",
+    "se"
+   ],
+   "duracion": 0.92,
+   "archivo": "puertas-puerta-que-se-abre-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "doorOpen_1.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "4ab93bab96522d8eb109ff96dc57cb6765deb02448fe14c10472084be5bb2a0b"
+  },
+  {
+   "id": "puertas-puerta-que-se-abre-02",
+   "titulo": "Puerta que se abre 2",
+   "title": "Door opening 2",
+   "categoria": "puertas",
+   "etiquetas": [
+    "abre",
+    "door",
+    "opening",
+    "puerta",
+    "que",
+    "se"
+   ],
+   "duracion": 1.41,
+   "archivo": "puertas-puerta-que-se-abre-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "doorOpen_2.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "68962fb0458c9bac59dec3adefa9849703c7c89d34712de03dd0075d095e79e9"
+  },
+  {
+   "id": "puertas-puerta-que-se-cierra-01",
+   "titulo": "Puerta que se cierra 1",
+   "title": "Door closing 1",
+   "categoria": "puertas",
+   "etiquetas": [
+    "cierra",
+    "closing",
+    "door",
+    "puerta",
+    "que",
+    "se"
+   ],
+   "duracion": 0.63,
+   "archivo": "puertas-puerta-que-se-cierra-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "doorClose_1.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "834d29c60a8a8bfb50b158cdb6b7dfa8f02812a408a1ee9703d038dfab0b1aeb"
+  },
+  {
+   "id": "puertas-puerta-que-se-cierra-02",
+   "titulo": "Puerta que se cierra 2",
+   "title": "Door closing 2",
+   "categoria": "puertas",
+   "etiquetas": [
+    "cierra",
+    "closing",
+    "door",
+    "puerta",
+    "que",
+    "se"
+   ],
+   "duracion": 0.54,
+   "archivo": "puertas-puerta-que-se-cierra-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "doorClose_2.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "4aa4fe79836c53cd6d0cb0b22ddc33b9901429463ae1bb75131f072683f63f21"
+  },
+  {
+   "id": "puertas-puerta-que-se-cierra-03",
+   "titulo": "Puerta que se cierra 3",
+   "title": "Door closing 3",
+   "categoria": "puertas",
+   "etiquetas": [
+    "cierra",
+    "closing",
+    "door",
+    "puerta",
+    "que",
+    "se"
+   ],
+   "duracion": 0.71,
+   "archivo": "puertas-puerta-que-se-cierra-03.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "doorClose_3.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "d0a2540e5e1639bc2fbeef34e76f28e9f9cb8a151736a0ac4c13859994328d0e"
+  },
+  {
+   "id": "puertas-puerta-que-se-cierra-04",
+   "titulo": "Puerta que se cierra 4",
+   "title": "Door closing 4",
+   "categoria": "puertas",
+   "etiquetas": [
+    "cierra",
+    "closing",
+    "door",
+    "puerta",
+    "que",
+    "se"
+   ],
+   "duracion": 0.59,
+   "archivo": "puertas-puerta-que-se-cierra-04.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "doorClose_4.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "fd21c0e7a9d0317375d2561590f0770dd3380ee35507d064862cb44d6f71595b"
+  },
+  {
+   "id": "puertas-chirrido-de-puerta-01",
+   "titulo": "Chirrido de puerta 1",
+   "title": "Creak 1",
+   "categoria": "puertas",
+   "etiquetas": [
+    "chirrido",
+    "creak",
+    "de",
+    "puerta"
+   ],
+   "duracion": 0.56,
+   "archivo": "puertas-chirrido-de-puerta-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "creak1.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "8a346186fd297254248cab8e8117060a52a5cf2a84f603153a762108550ea95e"
+  },
+  {
+   "id": "puertas-chirrido-de-puerta-02",
+   "titulo": "Chirrido de puerta 2",
+   "title": "Creak 2",
+   "categoria": "puertas",
+   "etiquetas": [
+    "chirrido",
+    "creak",
+    "de",
+    "puerta"
+   ],
+   "duracion": 0.72,
+   "archivo": "puertas-chirrido-de-puerta-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "creak2.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "8a990afdc03aebb91d528f5385e2f95582dbfa8e2c12c71098ab01be9142294a"
+  },
+  {
+   "id": "puertas-chirrido-de-puerta-03",
+   "titulo": "Chirrido de puerta 3",
+   "title": "Creak 3",
+   "categoria": "puertas",
+   "etiquetas": [
+    "chirrido",
+    "creak",
+    "de",
+    "puerta"
+   ],
+   "duracion": 0.26,
+   "archivo": "puertas-chirrido-de-puerta-03.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "creak3.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "f9638787f95004b9d2d06f8eff8e99d4e594c21b51947daf562856fbcec905d1"
+  },
+  {
+   "id": "puertas-puerta-01",
+   "titulo": "Puerta 1",
+   "title": "Door 1",
+   "categoria": "puertas",
+   "etiquetas": [
+    "door",
+    "puerta"
+   ],
+   "duracion": 2.44,
+   "archivo": "puertas-puerta-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "door_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "a1a7fd61ccd03dd58151f5429d6447ad80c2f31c3e357c4756609a0c6c945391"
+  },
+  {
+   "id": "puertas-puerta-02",
+   "titulo": "Puerta 2",
+   "title": "Door 2",
+   "categoria": "puertas",
+   "etiquetas": [
+    "door",
+    "puerta"
+   ],
+   "duracion": 2.31,
+   "archivo": "puertas-puerta-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "door_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "89c12f714e596cd14498896f3afc02f14dea5707ded94472d98b4e71a041b9d3"
+  },
+  {
+   "id": "puertas-puerta-03",
+   "titulo": "Puerta 3",
+   "title": "Door 3",
+   "categoria": "puertas",
+   "etiquetas": [
+    "door",
+    "puerta"
+   ],
+   "duracion": 0.46,
+   "archivo": "puertas-puerta-03.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "door_close_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "9c779ae637542e5b9cdfdd62a93e611e116e60205ef68b5b244aaf69fbfaeba8"
+  },
+  {
+   "id": "puertas-puerta-04",
+   "titulo": "Puerta 4",
+   "title": "Door 4",
+   "categoria": "puertas",
+   "etiquetas": [
+    "door",
+    "puerta"
+   ],
+   "duracion": 0.66,
+   "archivo": "puertas-puerta-04.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "door_close_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "3f4ce43f7a676d8907258908c90e88caecffd4526fce43e40df6726bf67ed91b"
+  },
+  {
+   "id": "puertas-cerradura-que-se-abre-01",
+   "titulo": "Cerradura que se abre 1",
+   "title": "Lock opening 1",
+   "categoria": "puertas",
+   "etiquetas": [
+    "abre",
+    "cerradura",
+    "lock",
+    "opening",
+    "que",
+    "se"
+   ],
+   "duracion": 0.46,
+   "archivo": "puertas-cerradura-que-se-abre-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx-2",
+   "archivo_origen": "sfx100v2_lock_open_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "5147f96254216792e0bf5f32a3589efbc4e4632fbba4737740f336b7bfbf3f55"
+  },
+  {
+   "id": "pasos-paso-01",
+   "titulo": "Paso 1",
+   "title": "Footstep 1",
+   "categoria": "pasos",
+   "etiquetas": [
+    "footstep",
+    "paso"
+   ],
+   "duracion": 0.22,
+   "archivo": "pasos-paso-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "footstep00.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "6fe61ef1fc3bcf0e253bf2eb64759db6cb69e2fe452f4d88cc597ecf78a3d601"
+  },
+  {
+   "id": "pasos-paso-02",
+   "titulo": "Paso 2",
+   "title": "Footstep 2",
+   "categoria": "pasos",
+   "etiquetas": [
+    "footstep",
+    "paso"
+   ],
+   "duracion": 0.25,
+   "archivo": "pasos-paso-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "footstep01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "313472dba31fd0c855376069fa368bb5a198c27251cc8398ef464578b7047a4c"
+  },
+  {
+   "id": "pasos-paso-03",
+   "titulo": "Paso 3",
+   "title": "Footstep 3",
+   "categoria": "pasos",
+   "etiquetas": [
+    "footstep",
+    "paso"
+   ],
+   "duracion": 0.21,
+   "archivo": "pasos-paso-03.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "footstep02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "2d9575b7dead6e1217ca113991fc5229e9b6d998ea0726ebbb277e7398ab888f"
+  },
+  {
+   "id": "pasos-paso-04",
+   "titulo": "Paso 4",
+   "title": "Footstep 4",
+   "categoria": "pasos",
+   "etiquetas": [
+    "footstep",
+    "paso"
+   ],
+   "duracion": 0.26,
+   "archivo": "pasos-paso-04.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "footstep03.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "a86756b9af9f370455ab47844239bb07fd1bee7a113068c91f0fcd9b72703fae"
+  },
+  {
+   "id": "pasos-paso-05",
+   "titulo": "Paso 5",
+   "title": "Footstep 5",
+   "categoria": "pasos",
+   "etiquetas": [
+    "footstep",
+    "paso"
+   ],
+   "duracion": 0.24,
+   "archivo": "pasos-paso-05.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "footstep04.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "fd264d72a7cd622b82abde202f4ed09fa7de95d34c36473ee938ce66cdf39830"
+  },
+  {
+   "id": "pasos-paso-06",
+   "titulo": "Paso 6",
+   "title": "Footstep 6",
+   "categoria": "pasos",
+   "etiquetas": [
+    "footstep",
+    "paso"
+   ],
+   "duracion": 0.27,
+   "archivo": "pasos-paso-06.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "footstep05.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "817957e1f95d97fd36870064c41673895575cde17bccb245f50364c86ed10198"
+  },
+  {
+   "id": "pasos-paso-07",
+   "titulo": "Paso 7",
+   "title": "Footstep 7",
+   "categoria": "pasos",
+   "etiquetas": [
+    "footstep",
+    "paso"
+   ],
+   "duracion": 0.24,
+   "archivo": "pasos-paso-07.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "footstep06.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "6cabfe7ae95d227a84066c6e17014ac31cc7c89b14ef51d7877e98352d4a64fb"
+  },
+  {
+   "id": "pasos-paso-08",
+   "titulo": "Paso 8",
+   "title": "Footstep 8",
+   "categoria": "pasos",
+   "etiquetas": [
+    "footstep",
+    "paso"
+   ],
+   "duracion": 0.21,
+   "archivo": "pasos-paso-08.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "footstep07.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "42924cdbf998d5b3db180a339fd74afc94c570d594a536687e337ef1bdfdb346"
+  },
+  {
+   "id": "pasos-paso-en-madera-01",
+   "titulo": "Paso en madera 1",
+   "title": "Footstep on wood 1",
+   "categoria": "pasos",
+   "etiquetas": [
+    "en",
+    "footstep",
+    "madera",
+    "on",
+    "paso",
+    "wood"
+   ],
+   "duracion": 0.19,
+   "archivo": "pasos-paso-en-madera-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx-2",
+   "archivo_origen": "sfx100v2_footstep_wood_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "52465eeb853a8fa3cd9f4e218dc0b28bdcb3bb52da72f5bece5d47cae2523a20"
+  },
+  {
+   "id": "pasos-paso-en-madera-02",
+   "titulo": "Paso en madera 2",
+   "title": "Footstep on wood 2",
+   "categoria": "pasos",
+   "etiquetas": [
+    "en",
+    "footstep",
+    "madera",
+    "on",
+    "paso",
+    "wood"
+   ],
+   "duracion": 0.17,
+   "archivo": "pasos-paso-en-madera-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx-2",
+   "archivo_origen": "sfx100v2_footstep_wood_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "e6c35ceaabd50775ba222d8c9566e807b876debf066443626a0a4906849982d4"
+  },
+  {
+   "id": "pasos-paso-en-madera-03",
+   "titulo": "Paso en madera 3",
+   "title": "Footstep on wood 3",
+   "categoria": "pasos",
+   "etiquetas": [
+    "en",
+    "footstep",
+    "madera",
+    "on",
+    "paso",
+    "wood"
+   ],
+   "duracion": 0.09,
+   "archivo": "pasos-paso-en-madera-03.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx-2",
+   "archivo_origen": "sfx100v2_footstep_wood_03.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "c02fd155ca74ece4e5c9992f1d48c615bc768b0a8c712423d7091bc0f1207d4c"
+  },
+  {
+   "id": "pasos-paso-en-madera-04",
+   "titulo": "Paso en madera 4",
+   "title": "Footstep on wood 4",
+   "categoria": "pasos",
+   "etiquetas": [
+    "en",
+    "footstep",
+    "madera",
+    "on",
+    "paso",
+    "wood"
+   ],
+   "duracion": 0.2,
+   "archivo": "pasos-paso-en-madera-04.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx-2",
+   "archivo_origen": "sfx100v2_footstep_wood_04.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "d229d313dc89c5c1d337f2f348d75822695530832fd10469595a3d37c53118ab"
+  },
+  {
+   "id": "pasos-paso-en-mojado-01",
+   "titulo": "Paso en mojado 1",
+   "title": "Wet footstep 1",
+   "categoria": "pasos",
+   "etiquetas": [
+    "en",
+    "footstep",
+    "mojado",
+    "paso",
+    "wet"
+   ],
+   "duracion": 0.22,
+   "archivo": "pasos-paso-en-mojado-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx-2",
+   "archivo_origen": "sfx100v2_footstep_wet_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "c2663b62fc7239972c044719b95daec4004976fc9bd0a1678c06170d99a3d408"
+  },
+  {
+   "id": "pasos-paso-en-mojado-02",
+   "titulo": "Paso en mojado 2",
+   "title": "Wet footstep 2",
+   "categoria": "pasos",
+   "etiquetas": [
+    "en",
+    "footstep",
+    "mojado",
+    "paso",
+    "wet"
+   ],
+   "duracion": 0.3,
+   "archivo": "pasos-paso-en-mojado-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx-2",
+   "archivo_origen": "sfx100v2_footstep_wet_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "b2cfbdd75ee970dcb68cc157fec818eda2f5802989b0da684aa67817cb914b52"
+  },
+  {
+   "id": "pasos-paso-en-mojado-03",
+   "titulo": "Paso en mojado 3",
+   "title": "Wet footstep 3",
+   "categoria": "pasos",
+   "etiquetas": [
+    "en",
+    "footstep",
+    "mojado",
+    "paso",
+    "wet"
+   ],
+   "duracion": 0.3,
+   "archivo": "pasos-paso-en-mojado-03.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx-2",
+   "archivo_origen": "sfx100v2_footstep_wet_03.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "4d475dd54d72a862cb72fcff4d1970161e619352f500f8b75755a2f5e987513e"
+  },
+  {
+   "id": "coches-arranque-de-motor-01",
+   "titulo": "Arranque de motor 1",
+   "title": "Engine start 1",
+   "categoria": "coches",
+   "etiquetas": [
+    "arranque",
+    "de",
+    "engine",
+    "motor",
+    "start"
+   ],
+   "duracion": 0.91,
+   "archivo": "coches-arranque-de-motor-01.ogg",
+   "autor": "looneybits",
+   "pagina_origen": "https://opengameart.org/content/car-engine-start-01",
+   "archivo_origen": "engine_start_01.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "7ca1073837cbc7707030d5e6e7e90d4f73d3b0bc4af9f96884cb7bb1a4b26d30"
+  },
+  {
+   "id": "coches-arranque-de-motor-02",
+   "titulo": "Arranque de motor 2",
+   "title": "Engine start 2",
+   "categoria": "coches",
+   "etiquetas": [
+    "arranque",
+    "de",
+    "engine",
+    "motor",
+    "start"
+   ],
+   "duracion": 1.55,
+   "archivo": "coches-arranque-de-motor-02.ogg",
+   "autor": "looneybits",
+   "pagina_origen": "https://opengameart.org/content/car-engine-start-01",
+   "archivo_origen": "engine_start_02.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "4c7ef94e62428b4404e06b330eac0dc6efd581d2a96aa4c7c26a4fa78f1f62c3"
+  },
+  {
+   "id": "coches-arranque-de-motor-03",
+   "titulo": "Arranque de motor 3",
+   "title": "Engine start 3",
+   "categoria": "coches",
+   "etiquetas": [
+    "arranque",
+    "de",
+    "engine",
+    "motor",
+    "start"
+   ],
+   "duracion": 1.64,
+   "archivo": "coches-arranque-de-motor-03.ogg",
+   "autor": "looneybits",
+   "pagina_origen": "https://opengameart.org/content/car-engine-start-01",
+   "archivo_origen": "generic_car_startengine.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "fa9c199daf6b06a53267f32d764fb19522fc364304ad009bf8b6e392adbe5654"
+  },
+  {
+   "id": "coches-arranque-de-motor-04",
+   "titulo": "Arranque de motor 4",
+   "title": "Engine start 4",
+   "categoria": "coches",
+   "etiquetas": [
+    "arranque",
+    "de",
+    "engine",
+    "motor",
+    "start"
+   ],
+   "duracion": 1.0,
+   "archivo": "coches-arranque-de-motor-04.ogg",
+   "autor": "looneybits",
+   "pagina_origen": "https://opengameart.org/content/car-engine-start-01",
+   "archivo_origen": "generic_car_startengine_1.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "1f50e855d5924221017093117407274ec1c929e83ec0f1940b1d6cdd941fc8ff"
+  },
+  {
+   "id": "coches-puerta-de-coche-que-se-abre-01",
+   "titulo": "Puerta de coche que se abre 1",
+   "title": "Car door opening 1",
+   "categoria": "coches",
+   "etiquetas": [
+    "abre",
+    "car",
+    "coche",
+    "de",
+    "door",
+    "opening",
+    "puerta",
+    "que",
+    "se"
+   ],
+   "duracion": 0.89,
+   "archivo": "coches-puerta-de-coche-que-se-abre-01.ogg",
+   "autor": "looneybits",
+   "pagina_origen": "https://opengameart.org/content/cardoorsfx",
+   "archivo_origen": "door_opening.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "9ce4e3585e1fdd37ce5f544acdeae22a16608dbc0ef927f420ae23f1f54f7daa"
+  },
+  {
+   "id": "coches-puerta-de-coche-que-se-cierra-01",
+   "titulo": "Puerta de coche que se cierra 1",
+   "title": "Car door closing 1",
+   "categoria": "coches",
+   "etiquetas": [
+    "car",
+    "cierra",
+    "closing",
+    "coche",
+    "de",
+    "door",
+    "puerta",
+    "que",
+    "se"
+   ],
+   "duracion": 0.47,
+   "archivo": "coches-puerta-de-coche-que-se-cierra-01.ogg",
+   "autor": "looneybits",
+   "pagina_origen": "https://opengameart.org/content/cardoorsfx",
+   "archivo_origen": "door_closing.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "0d1211ad7778baf1695b9481e7750400e719b99f5e82da53453d20da1ee3ba30"
+  },
+  {
+   "id": "coches-motor-acelerado-bucle-01",
+   "titulo": "Motor acelerado (bucle) 1",
+   "title": "Revving engine (loop) 1",
+   "categoria": "coches",
+   "etiquetas": [
+    "acelerado",
+    "bucle",
+    "engine",
+    "loop",
+    "motor",
+    "revving"
+   ],
+   "duracion": 0.86,
+   "archivo": "coches-motor-acelerado-bucle-01.ogg",
+   "autor": "domasx2",
+   "pagina_origen": "https://opengameart.org/content/racing-car-engine-sound-loops",
+   "archivo_origen": "loop_0.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "69d74b106509037ce547429e4c3f9ae906b0fffe88d0bb8b3b5a8b0cfc239048"
+  },
+  {
+   "id": "coches-motor-acelerado-bucle-02",
+   "titulo": "Motor acelerado (bucle) 2",
+   "title": "Revving engine (loop) 2",
+   "categoria": "coches",
+   "etiquetas": [
+    "acelerado",
+    "bucle",
+    "engine",
+    "loop",
+    "motor",
+    "revving"
+   ],
+   "duracion": 0.67,
+   "archivo": "coches-motor-acelerado-bucle-02.ogg",
+   "autor": "domasx2",
+   "pagina_origen": "https://opengameart.org/content/racing-car-engine-sound-loops",
+   "archivo_origen": "loop_1_0.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "0bc6bf7e1ad33d347ed805b4f2b55d1f79e38f892006f98acbe85a3177ff77a2"
+  },
+  {
+   "id": "coches-motor-acelerado-bucle-03",
+   "titulo": "Motor acelerado (bucle) 3",
+   "title": "Revving engine (loop) 3",
+   "categoria": "coches",
+   "etiquetas": [
+    "acelerado",
+    "bucle",
+    "engine",
+    "loop",
+    "motor",
+    "revving"
+   ],
+   "duracion": 0.68,
+   "archivo": "coches-motor-acelerado-bucle-03.ogg",
+   "autor": "domasx2",
+   "pagina_origen": "https://opengameart.org/content/racing-car-engine-sound-loops",
+   "archivo_origen": "loop_2_0.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "e26bef6f1804670aba02b6b9a8c5485cf05a6a1e902a5a50c098230ace49967f"
+  },
+  {
+   "id": "coches-motor-acelerado-bucle-04",
+   "titulo": "Motor acelerado (bucle) 4",
+   "title": "Revving engine (loop) 4",
+   "categoria": "coches",
+   "etiquetas": [
+    "acelerado",
+    "bucle",
+    "engine",
+    "loop",
+    "motor",
+    "revving"
+   ],
+   "duracion": 0.62,
+   "archivo": "coches-motor-acelerado-bucle-04.ogg",
+   "autor": "domasx2",
+   "pagina_origen": "https://opengameart.org/content/racing-car-engine-sound-loops",
+   "archivo_origen": "loop_3_0.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "015aee5cd2dec394b28ff0994360c780cfbe29c3cddfb16dba8df81b4a68eea2"
+  },
+  {
+   "id": "coches-motor-acelerado-bucle-05",
+   "titulo": "Motor acelerado (bucle) 5",
+   "title": "Revving engine (loop) 5",
+   "categoria": "coches",
+   "etiquetas": [
+    "acelerado",
+    "bucle",
+    "engine",
+    "loop",
+    "motor",
+    "revving"
+   ],
+   "duracion": 0.63,
+   "archivo": "coches-motor-acelerado-bucle-05.ogg",
+   "autor": "domasx2",
+   "pagina_origen": "https://opengameart.org/content/racing-car-engine-sound-loops",
+   "archivo_origen": "loop_4_0.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "fadf4420104d9273e6cc0a1c4583d863937af382382866251fc2b8dc005f9369"
+  },
+  {
+   "id": "ciudad-trafico-de-calle-01",
+   "titulo": "Tráfico de calle 1",
+   "title": "Street traffic 1",
+   "categoria": "ciudad",
+   "etiquetas": [
+    "calle",
+    "de",
+    "street",
+    "traffic",
+    "tráfico"
+   ],
+   "duracion": 30.0,
+   "archivo": "ciudad-trafico-de-calle-01.ogg",
+   "autor": "IgnasD",
+   "pagina_origen": "https://opengameart.org/content/high-traffic-road-sounds",
+   "archivo_origen": "gatve Varniu_2.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "1c7ce49677ade7ebc4c7f3bd58657a730b892713382d197ea96a2c0f4ead0c51"
+  },
+  {
+   "id": "ciudad-autovia-bucle-01",
+   "titulo": "Autovía (bucle) 1",
+   "title": "Highway (loop) 1",
+   "categoria": "ciudad",
+   "etiquetas": [
+    "autovía",
+    "bucle",
+    "highway",
+    "loop"
+   ],
+   "duracion": 16.7,
+   "archivo": "ciudad-autovia-bucle-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx-2",
+   "archivo_origen": "sfx100v2_loop_highway.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "e20f1110657b69dccc15a23dc16863a9186123818bc1de38209f85cc771c4678"
+  },
+  {
+   "id": "ciudad-obras-bucle-01",
+   "titulo": "Obras (bucle) 1",
+   "title": "Construction site (loop) 1",
+   "categoria": "ciudad",
+   "etiquetas": [
+    "bucle",
+    "construction",
+    "loop",
+    "obras",
+    "site"
+   ],
+   "duracion": 14.6,
+   "archivo": "ciudad-obras-bucle-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx-2",
+   "archivo_origen": "sfx100v2_loop_construction_site.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "2037a4b9825c9e9e9434841c35b7241b6e8718b16925f05fdd9d8ed01269bf80"
+  },
+  {
+   "id": "ciudad-sirena-01",
+   "titulo": "Sirena 1",
+   "title": "Siren 1",
+   "categoria": "ciudad",
+   "etiquetas": [
+    "siren",
+    "sirena"
+   ],
+   "duracion": 30.0,
+   "archivo": "ciudad-sirena-01.ogg",
+   "autor": "TinyWorlds",
+   "pagina_origen": "https://opengameart.org/content/storm-siren",
+   "archivo_origen": "storm_3_siren.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "78993f6dc26f73cb516a034f4d4f139c1634bc21563f43f1b85f30c608d8fcb9"
+  },
+  {
+   "id": "ciudad-ciudad-futurista-bucle-01",
+   "titulo": "Ciudad futurista (bucle) 1",
+   "title": "Sci-fi city (loop) 1",
+   "categoria": "ciudad",
+   "etiquetas": [
+    "bucle",
+    "city",
+    "ciudad",
+    "futurista",
+    "loop",
+    "sci-fi"
+   ],
+   "duracion": 29.4,
+   "archivo": "ciudad-ciudad-futurista-bucle-01.ogg",
+   "autor": "TinyWorlds",
+   "pagina_origen": "https://opengameart.org/content/scifi-city-ambient-loop",
+   "archivo_origen": "busy_cyberworld.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "2eb7fb14001c00616e531a4309cc2326a46592a77d217be909f34713fd480294"
+  },
+  {
+   "id": "ciudad-alarma-bucle-01",
+   "titulo": "Alarma (bucle) 1",
+   "title": "Alarm (loop) 1",
+   "categoria": "ciudad",
+   "etiquetas": [
+    "alarm",
+    "alarma",
+    "bucle",
+    "loop"
+   ],
+   "duracion": 1.98,
+   "archivo": "ciudad-alarma-bucle-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/30-cc0-sfx-loops",
+   "archivo_origen": "alarm_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "c610a2e85119e9637680a2a48cc0d74e330c52cf7dee9a88362fbb53df11598f"
+  },
+  {
+   "id": "ciudad-alarma-bucle-02",
+   "titulo": "Alarma (bucle) 2",
+   "title": "Alarm (loop) 2",
+   "categoria": "ciudad",
+   "etiquetas": [
+    "alarm",
+    "alarma",
+    "bucle",
+    "loop"
+   ],
+   "duracion": 0.62,
+   "archivo": "ciudad-alarma-bucle-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/30-cc0-sfx-loops",
+   "archivo_origen": "alarm_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "26f1a445657e35c2639a0fecb2535c19a890cf3d70f65606d5729429efa95c1f"
+  },
+  {
+   "id": "ciudad-alarma-bucle-03",
+   "titulo": "Alarma (bucle) 3",
+   "title": "Alarm (loop) 3",
+   "categoria": "ciudad",
+   "etiquetas": [
+    "alarm",
+    "alarma",
+    "bucle",
+    "loop"
+   ],
+   "duracion": 1.05,
+   "archivo": "ciudad-alarma-bucle-03.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/30-cc0-sfx-loops",
+   "archivo_origen": "alarm_03.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "eb34cc19e782d6cefa033878e06819743a16d8d8b8e05b1cd19555d820c8017b"
+  },
+  {
+   "id": "lluvia-lluvia-bucle-01",
+   "titulo": "Lluvia (bucle) 1",
+   "title": "Rain (loop) 1",
+   "categoria": "lluvia",
+   "etiquetas": [
+    "bucle",
+    "lluvia",
+    "loop",
+    "rain"
+   ],
+   "duracion": 27.0,
+   "archivo": "lluvia-lluvia-bucle-01.ogg",
+   "autor": "Ylmir",
+   "pagina_origen": "https://opengameart.org/content/rain-loopable",
+   "archivo_origen": "1.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "da5f63758a4d74e10ab9dd1b0bed62aa4c06fd960af6a7cdb83266354d75204f"
+  },
+  {
+   "id": "lluvia-lluvia-bucle-02",
+   "titulo": "Lluvia (bucle) 2",
+   "title": "Rain (loop) 2",
+   "categoria": "lluvia",
+   "etiquetas": [
+    "bucle",
+    "lluvia",
+    "loop",
+    "rain"
+   ],
+   "duracion": 26.0,
+   "archivo": "lluvia-lluvia-bucle-02.ogg",
+   "autor": "Ylmir",
+   "pagina_origen": "https://opengameart.org/content/rain-loopable",
+   "archivo_origen": "2.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "5c67d3f347a990446e0027a1ceb990f0fbb4cf82f4cedca2b528c64a96ddab50"
+  },
+  {
+   "id": "lluvia-lluvia-bucle-03",
+   "titulo": "Lluvia (bucle) 3",
+   "title": "Rain (loop) 3",
+   "categoria": "lluvia",
+   "etiquetas": [
+    "bucle",
+    "lluvia",
+    "loop",
+    "rain"
+   ],
+   "duracion": 30.0,
+   "archivo": "lluvia-lluvia-bucle-03.ogg",
+   "autor": "Ylmir",
+   "pagina_origen": "https://opengameart.org/content/rain-loopable",
+   "archivo_origen": "3.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "6ff0c10eefb6b6de94c5bf83fe934ca2382889734719741ecbf82fd05ed4f51d"
+  },
+  {
+   "id": "lluvia-lluvia-bucle-04",
+   "titulo": "Lluvia (bucle) 4",
+   "title": "Rain (loop) 4",
+   "categoria": "lluvia",
+   "etiquetas": [
+    "bucle",
+    "lluvia",
+    "loop",
+    "rain"
+   ],
+   "duracion": 30.0,
+   "archivo": "lluvia-lluvia-bucle-04.ogg",
+   "autor": "Ylmir",
+   "pagina_origen": "https://opengameart.org/content/rain-loopable",
+   "archivo_origen": "4.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "f78456c719c01350e85d588c3709f50fc20d176cc2ea356fa41e24c7f7fae38d"
+  },
+  {
+   "id": "lluvia-lluvia-en-un-canalon-01",
+   "titulo": "Lluvia en un canalón 1",
+   "title": "Rain in the gutter 1",
+   "categoria": "lluvia",
+   "etiquetas": [
+    "canalón",
+    "en",
+    "gutter",
+    "in",
+    "lluvia",
+    "rain",
+    "the",
+    "un"
+   ],
+   "duracion": 30.0,
+   "archivo": "lluvia-lluvia-en-un-canalon-01.ogg",
+   "autor": "Ogrebane",
+   "pagina_origen": "https://opengameart.org/content/rain-gutter-loop",
+   "archivo_origen": "rain-gutter-loop_0.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "216f57eebace492b1d56226c13a728582735de7282c5cca43059cd3c960f083e"
+  },
+  {
+   "id": "lluvia-lluvia-suave-bucle-01",
+   "titulo": "Lluvia suave (bucle) 1",
+   "title": "Light rain (loop) 1",
+   "categoria": "lluvia",
+   "etiquetas": [
+    "bucle",
+    "light",
+    "lluvia",
+    "loop",
+    "rain",
+    "suave"
+   ],
+   "duracion": 3.99,
+   "archivo": "lluvia-lluvia-suave-bucle-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/30-cc0-sfx-loops",
+   "archivo_origen": "rain.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "8d153f3f6ee266484f679d7149c80a1afcf4dcfeb9f2c1b6206ed780a12273fb"
+  },
+  {
+   "id": "lluvia-agua-que-corre-bucle-01",
+   "titulo": "Agua que corre (bucle) 1",
+   "title": "Running water (loop) 1",
+   "categoria": "lluvia",
+   "etiquetas": [
+    "agua",
+    "bucle",
+    "corre",
+    "loop",
+    "que",
+    "running",
+    "water"
+   ],
+   "duracion": 6.4,
+   "archivo": "lluvia-agua-que-corre-bucle-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx-2",
+   "archivo_origen": "sfx100v2_loop_water_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "955a367cf87f150f7868e2ecf5745ef13cec2c78a29304eda27e74f1fea06c57"
+  },
+  {
+   "id": "lluvia-agua-que-corre-bucle-02",
+   "titulo": "Agua que corre (bucle) 2",
+   "title": "Running water (loop) 2",
+   "categoria": "lluvia",
+   "etiquetas": [
+    "agua",
+    "bucle",
+    "corre",
+    "loop",
+    "que",
+    "running",
+    "water"
+   ],
+   "duracion": 8.8,
+   "archivo": "lluvia-agua-que-corre-bucle-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx-2",
+   "archivo_origen": "sfx100v2_loop_water_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "32bc3462ebd2376d9b84e8f602969f8c2a475f589adee9804207e19116cda768"
+  },
+  {
+   "id": "tormenta-trueno-01",
+   "titulo": "Trueno 1",
+   "title": "Thunder 1",
+   "categoria": "tormenta",
+   "etiquetas": [
+    "thunder",
+    "trueno"
+   ],
+   "duracion": 4.37,
+   "archivo": "tormenta-trueno-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx-2",
+   "archivo_origen": "sfx100v2_thunder_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "8a4f1dee999546b363f989eff92174375eeae7c241dc9beaa0892fb131ef12a9"
+  },
+  {
+   "id": "tormenta-tormenta-con-truenos-01",
+   "titulo": "Tormenta con truenos 1",
+   "title": "Thunderstorm 1",
+   "categoria": "tormenta",
+   "etiquetas": [
+    "con",
+    "thunderstorm",
+    "tormenta",
+    "truenos"
+   ],
+   "duracion": 30.0,
+   "archivo": "tormenta-tormenta-con-truenos-01.ogg",
+   "autor": "WuxiaScrub",
+   "pagina_origen": "https://opengameart.org/content/rain-long-thunder",
+   "archivo_origen": "rain-thunder.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "9499fd1aefa3b5d8ba3764ea46d15c00ab449be7e19c029290a1f52228f1434c"
+  },
+  {
+   "id": "tormenta-viento-01",
+   "titulo": "Viento 1",
+   "title": "Wind 1",
+   "categoria": "tormenta",
+   "etiquetas": [
+    "viento",
+    "wind"
+   ],
+   "duracion": 5.8,
+   "archivo": "tormenta-viento-01.ogg",
+   "autor": "IgnasD",
+   "pagina_origen": "https://opengameart.org/content/wind",
+   "archivo_origen": "Wind.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "ff4f8a48b824e88ef3a53c5bc726e1da2b9593d84ac1bd6048b4ed6ddd4bad69"
+  },
+  {
+   "id": "tormenta-viento-02",
+   "titulo": "Viento 2",
+   "title": "Wind 2",
+   "categoria": "tormenta",
+   "etiquetas": [
+    "viento",
+    "wind"
+   ],
+   "duracion": 5.7,
+   "archivo": "tormenta-viento-02.ogg",
+   "autor": "IgnasD",
+   "pagina_origen": "https://opengameart.org/content/wind",
+   "archivo_origen": "Wind2.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "28a3eeea0a0d76f88ec686b8ff658ce1524e13ee835746cc9bca98ed9972d89b"
+  },
+  {
+   "id": "tormenta-viento-03",
+   "titulo": "Viento 3",
+   "title": "Wind 3",
+   "categoria": "tormenta",
+   "etiquetas": [
+    "viento",
+    "wind"
+   ],
+   "duracion": 1.4,
+   "archivo": "tormenta-viento-03.ogg",
+   "autor": "IgnasD",
+   "pagina_origen": "https://opengameart.org/content/wind",
+   "archivo_origen": "Wind3.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "be886f6ff11bb6ed2cf4f3d99b921b35d4f3a4efa86f74ad085e4758c177e155"
+  },
+  {
+   "id": "tormenta-rafaga-de-aire-01",
+   "titulo": "Ráfaga de aire 1",
+   "title": "Air gust 1",
+   "categoria": "tormenta",
+   "etiquetas": [
+    "air",
+    "aire",
+    "de",
+    "gust",
+    "ráfaga"
+   ],
+   "duracion": 2.57,
+   "archivo": "tormenta-rafaga-de-aire-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx-2",
+   "archivo_origen": "sfx100v2_air_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "bb292a9fc082557e65199d01abe124459d910519b39c913ecb6c6f2207576d6f"
+  },
+  {
+   "id": "tormenta-rafaga-de-aire-02",
+   "titulo": "Ráfaga de aire 2",
+   "title": "Air gust 2",
+   "categoria": "tormenta",
+   "etiquetas": [
+    "air",
+    "aire",
+    "de",
+    "gust",
+    "ráfaga"
+   ],
+   "duracion": 0.98,
+   "archivo": "tormenta-rafaga-de-aire-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx-2",
+   "archivo_origen": "sfx100v2_air_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "c2d5d5f73b70c155797c1655bdd1850145a47606803e1d9b6dd9c59d35a6909a"
+  },
+  {
+   "id": "tormenta-rafaga-de-aire-03",
+   "titulo": "Ráfaga de aire 3",
+   "title": "Air gust 3",
+   "categoria": "tormenta",
+   "etiquetas": [
+    "air",
+    "aire",
+    "de",
+    "gust",
+    "ráfaga"
+   ],
+   "duracion": 0.23,
+   "archivo": "tormenta-rafaga-de-aire-03.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx-2",
+   "archivo_origen": "sfx100v2_air_03.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "df32019155c3a8b5fc77244126261695f762ba7018a4fc4c6d9ad201cedeb985"
+  },
+  {
+   "id": "bar-fichas-de-casino-01",
+   "titulo": "Fichas de casino 1",
+   "title": "Casino chips 1",
+   "categoria": "bar",
+   "etiquetas": [
+    "casino",
+    "chips",
+    "de",
+    "fichas"
+   ],
+   "duracion": 0.09,
+   "archivo": "bar-fichas-de-casino-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips",
+   "archivo_origen": "chips-collide-1.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "f41b3d106360fc68ebc061a211d4265b4cb5fa1fbe86e4d57d3673510e2c3784"
+  },
+  {
+   "id": "bar-fichas-de-casino-02",
+   "titulo": "Fichas de casino 2",
+   "title": "Casino chips 2",
+   "categoria": "bar",
+   "etiquetas": [
+    "casino",
+    "chips",
+    "de",
+    "fichas"
+   ],
+   "duracion": 0.1,
+   "archivo": "bar-fichas-de-casino-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips",
+   "archivo_origen": "chips-collide-2.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "2a10c5ff4b2fbaa55a317fc258ddce3fec85bd26db2d3c2ad298b3b33ce23bc6"
+  },
+  {
+   "id": "bar-fichas-de-casino-03",
+   "titulo": "Fichas de casino 3",
+   "title": "Casino chips 3",
+   "categoria": "bar",
+   "etiquetas": [
+    "casino",
+    "chips",
+    "de",
+    "fichas"
+   ],
+   "duracion": 0.09,
+   "archivo": "bar-fichas-de-casino-03.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips",
+   "archivo_origen": "chips-collide-3.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "1c5e885f72b64c38fff7ef05579e49310e7acf026cf123ffb65fffb57fb06e1c"
+  },
+  {
+   "id": "bar-fichas-de-casino-04",
+   "titulo": "Fichas de casino 4",
+   "title": "Casino chips 4",
+   "categoria": "bar",
+   "etiquetas": [
+    "casino",
+    "chips",
+    "de",
+    "fichas"
+   ],
+   "duracion": 0.17,
+   "archivo": "bar-fichas-de-casino-04.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips",
+   "archivo_origen": "chips-collide-4.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "1ffa34af64adc62fce583c5aa9a3c98287b1673ef191576a5571f1ffd39529dd"
+  },
+  {
+   "id": "bar-fichas-de-casino-05",
+   "titulo": "Fichas de casino 5",
+   "title": "Casino chips 5",
+   "categoria": "bar",
+   "etiquetas": [
+    "casino",
+    "chips",
+    "de",
+    "fichas"
+   ],
+   "duracion": 0.57,
+   "archivo": "bar-fichas-de-casino-05.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips",
+   "archivo_origen": "chips-handle-1.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "a2c495237fb0dc0dc96ccc2c9840572edd226e6459398ecb631c6c9f9e5408f0"
+  },
+  {
+   "id": "bar-cartas-01",
+   "titulo": "Cartas 1",
+   "title": "Playing cards 1",
+   "categoria": "bar",
+   "etiquetas": [
+    "cards",
+    "cartas",
+    "playing"
+   ],
+   "duracion": 0.72,
+   "archivo": "bar-cartas-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips",
+   "archivo_origen": "card-fan-1.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "7a9758ccad8899baef1b9f60b4064e4baa724a548293832fdaea07e6e07e638d"
+  },
+  {
+   "id": "bar-cartas-02",
+   "titulo": "Cartas 2",
+   "title": "Playing cards 2",
+   "categoria": "bar",
+   "etiquetas": [
+    "cards",
+    "cartas",
+    "playing"
+   ],
+   "duracion": 1.31,
+   "archivo": "bar-cartas-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips",
+   "archivo_origen": "card-fan-2.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "5743373c9dde00c6eee949a2c8e65d75946522768999167e1f5632451630e848"
+  },
+  {
+   "id": "bar-cartas-03",
+   "titulo": "Cartas 3",
+   "title": "Playing cards 3",
+   "categoria": "bar",
+   "etiquetas": [
+    "cards",
+    "cartas",
+    "playing"
+   ],
+   "duracion": 0.62,
+   "archivo": "bar-cartas-03.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips",
+   "archivo_origen": "card-place-1.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "d8f26c33a665dcbdcc6f632f6050bc9dd548feb0d4942d4547615926d3926810"
+  },
+  {
+   "id": "bar-cartas-04",
+   "titulo": "Cartas 4",
+   "title": "Playing cards 4",
+   "categoria": "bar",
+   "etiquetas": [
+    "cards",
+    "cartas",
+    "playing"
+   ],
+   "duracion": 0.3,
+   "archivo": "bar-cartas-04.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips",
+   "archivo_origen": "card-place-2.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "903d5050718595e87864dd755643b476ab1a5533080dcc2dddc72570d33ba9f8"
+  },
+  {
+   "id": "bar-cartas-05",
+   "titulo": "Cartas 5",
+   "title": "Playing cards 5",
+   "categoria": "bar",
+   "etiquetas": [
+    "cards",
+    "cartas",
+    "playing"
+   ],
+   "duracion": 0.86,
+   "archivo": "bar-cartas-05.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips",
+   "archivo_origen": "card-place-3.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "1d988631a6e5201ed1bb0d728f2e43a3ec79401258426858793598044ac95841"
+  },
+  {
+   "id": "bar-dados-01",
+   "titulo": "Dados 1",
+   "title": "Dice 1",
+   "categoria": "bar",
+   "etiquetas": [
+    "dados",
+    "dice"
+   ],
+   "duracion": 0.68,
+   "archivo": "bar-dados-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips",
+   "archivo_origen": "dice-grab-1.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "1952cf1987b2c1ebb035b30b5f0caf23604b6ce4c88b6a226fe6e6257ce730f3"
+  },
+  {
+   "id": "bar-dados-02",
+   "titulo": "Dados 2",
+   "title": "Dice 2",
+   "categoria": "bar",
+   "etiquetas": [
+    "dados",
+    "dice"
+   ],
+   "duracion": 0.73,
+   "archivo": "bar-dados-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips",
+   "archivo_origen": "dice-grab-2.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "4eb4940d1e71aa3f6ac5f865b6b47748a492adf6a83d622c8efe6284dbebbd2c"
+  },
+  {
+   "id": "bar-dados-03",
+   "titulo": "Dados 3",
+   "title": "Dice 3",
+   "categoria": "bar",
+   "etiquetas": [
+    "dados",
+    "dice"
+   ],
+   "duracion": 1.3,
+   "archivo": "bar-dados-03.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips",
+   "archivo_origen": "dice-shake-1.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "ba603441c857204dbe3ff3345902c7e1c3f523bf1bd314acf088609bc6c1e4e5"
+  },
+  {
+   "id": "bar-vasos-y-cristal-01",
+   "titulo": "Vasos y cristal 1",
+   "title": "Glasses 1",
+   "categoria": "bar",
+   "etiquetas": [
+    "cristal",
+    "glasses",
+    "vasos",
+    "y"
+   ],
+   "duracion": 0.3,
+   "archivo": "bar-vasos-y-cristal-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "glass_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "1a767c588055d9db08b548fbe32e0fb5ef9d998318fda269973e31f2d459c431"
+  },
+  {
+   "id": "bar-vasos-y-cristal-02",
+   "titulo": "Vasos y cristal 2",
+   "title": "Glasses 2",
+   "categoria": "bar",
+   "etiquetas": [
+    "cristal",
+    "glasses",
+    "vasos",
+    "y"
+   ],
+   "duracion": 0.31,
+   "archivo": "bar-vasos-y-cristal-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "glass_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "f93e91479793e618fabd6a1607e3ce6a382a0ccdba09d82cd5e209980feed4d5"
+  },
+  {
+   "id": "bar-vasos-y-cristal-03",
+   "titulo": "Vasos y cristal 3",
+   "title": "Glasses 3",
+   "categoria": "bar",
+   "etiquetas": [
+    "cristal",
+    "glasses",
+    "vasos",
+    "y"
+   ],
+   "duracion": 0.31,
+   "archivo": "bar-vasos-y-cristal-03.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "glass_03.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "b35c3ac4cc7d665bed2a37f54fce4528c7a048daf46c1e4db0a371092bf333e8"
+  },
+  {
+   "id": "bar-vasos-y-cristal-04",
+   "titulo": "Vasos y cristal 4",
+   "title": "Glasses 4",
+   "categoria": "bar",
+   "etiquetas": [
+    "cristal",
+    "glasses",
+    "vasos",
+    "y"
+   ],
+   "duracion": 0.55,
+   "archivo": "bar-vasos-y-cristal-04.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "glass_04.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "4bd640a2bd50919f78076b4f204a63dabf76915e74e9e6e8457444a40fee737f"
+  },
+  {
+   "id": "bar-vaso-que-se-rompe-01",
+   "titulo": "Vaso que se rompe 1",
+   "title": "Glass breaking 1",
+   "categoria": "bar",
+   "etiquetas": [
+    "breaking",
+    "glass",
+    "que",
+    "rompe",
+    "se",
+    "vaso"
+   ],
+   "duracion": 1.09,
+   "archivo": "bar-vaso-que-se-rompe-01.ogg",
+   "autor": "TinyWorlds",
+   "pagina_origen": "https://opengameart.org/content/glass-break",
+   "archivo_origen": "glass_breaking.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "37d29069c885afe3f7ca639293fa679fb6511a6a1e54316f0e403e4493f502b3"
+  },
+  {
+   "id": "bar-multitud-hablando-01",
+   "titulo": "Multitud hablando 1",
+   "title": "Crowd chatter 1",
+   "categoria": "bar",
+   "etiquetas": [
+    "chatter",
+    "crowd",
+    "hablando",
+    "multitud"
+   ],
+   "duracion": 27.4,
+   "archivo": "bar-multitud-hablando-01.ogg",
+   "autor": "StarNinjas",
+   "pagina_origen": "https://opengameart.org/content/crowd-shoutingspeaking-ambience",
+   "archivo_origen": "crowd_shouting.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "a2c23a64c127c77717cbe4abb21f138bac9d9aa6cb3cc89d62bab5d0d96dd7ca"
+  },
+  {
+   "id": "naturaleza-pajaros-01",
+   "titulo": "Pájaros 1",
+   "title": "Birds 1",
+   "categoria": "naturaleza",
+   "etiquetas": [
+    "birds",
+    "pájaros"
+   ],
+   "duracion": 29.9,
+   "archivo": "naturaleza-pajaros-01.ogg",
+   "autor": "isaiah658",
+   "pagina_origen": "https://opengameart.org/content/ambient-bird-sounds",
+   "archivo_origen": "birds-isaiah658.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "359e4e3f9da9d75aac64cede511c7e3ef8b461f9d9f8c230f8f80e44c4b3e35f"
+  },
+  {
+   "id": "naturaleza-pajaros-en-el-bosque-01",
+   "titulo": "Pájaros en el bosque 1",
+   "title": "Forest birds 1",
+   "categoria": "naturaleza",
+   "etiquetas": [
+    "birds",
+    "bosque",
+    "el",
+    "en",
+    "forest",
+    "pájaros"
+   ],
+   "duracion": 28.7,
+   "archivo": "naturaleza-pajaros-en-el-bosque-01.ogg",
+   "autor": "pauliuw",
+   "pagina_origen": "https://opengameart.org/content/forest-bird-sounds",
+   "archivo_origen": "fb.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "d2471f4cb366c86f4a952a5fb7e21f8d305beabc009cee4210b022c81198d26f"
+  },
+  {
+   "id": "naturaleza-gaviotas-01",
+   "titulo": "Gaviotas 1",
+   "title": "Seagulls 1",
+   "categoria": "naturaleza",
+   "etiquetas": [
+    "gaviotas",
+    "seagulls"
+   ],
+   "duracion": 3.87,
+   "archivo": "naturaleza-gaviotas-01.ogg",
+   "autor": "Rango Mango",
+   "pagina_origen": "https://opengameart.org/content/solo-seagull-sound-effects",
+   "archivo_origen": "Seagull Ambient 1.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "3e891a8cf944797b2f16e0c19b1167e7eea7a20c8c7693487dcfdcfa0eb5621c"
+  },
+  {
+   "id": "naturaleza-gaviotas-02",
+   "titulo": "Gaviotas 2",
+   "title": "Seagulls 2",
+   "categoria": "naturaleza",
+   "etiquetas": [
+    "gaviotas",
+    "seagulls"
+   ],
+   "duracion": 1.44,
+   "archivo": "naturaleza-gaviotas-02.ogg",
+   "autor": "Rango Mango",
+   "pagina_origen": "https://opengameart.org/content/solo-seagull-sound-effects",
+   "archivo_origen": "Seagull Ambient 2.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "477246beafe31569b5937483b34b97043f4331a0639358fdcb3a55347d3d7a3a"
+  },
+  {
+   "id": "naturaleza-gaviotas-03",
+   "titulo": "Gaviotas 3",
+   "title": "Seagulls 3",
+   "categoria": "naturaleza",
+   "etiquetas": [
+    "gaviotas",
+    "seagulls"
+   ],
+   "duracion": 0.98,
+   "archivo": "naturaleza-gaviotas-03.ogg",
+   "autor": "Rango Mango",
+   "pagina_origen": "https://opengameart.org/content/solo-seagull-sound-effects",
+   "archivo_origen": "Seagull Ambient 3.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "f9e5e283197945d3df148082a9c2110154bc5a1c7ff2b58c951134c182c61788"
+  },
+  {
+   "id": "naturaleza-gaviotas-04",
+   "titulo": "Gaviotas 4",
+   "title": "Seagulls 4",
+   "categoria": "naturaleza",
+   "etiquetas": [
+    "gaviotas",
+    "seagulls"
+   ],
+   "duracion": 0.9,
+   "archivo": "naturaleza-gaviotas-04.ogg",
+   "autor": "Rango Mango",
+   "pagina_origen": "https://opengameart.org/content/solo-seagull-sound-effects",
+   "archivo_origen": "Seagull Ambient 4.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "14b6fcd3f05376a75bb4a01f1cf60ba10499e43e4d62eec59290409a92b93613"
+  },
+  {
+   "id": "naturaleza-gaviotas-05",
+   "titulo": "Gaviotas 5",
+   "title": "Seagulls 5",
+   "categoria": "naturaleza",
+   "etiquetas": [
+    "gaviotas",
+    "seagulls"
+   ],
+   "duracion": 1.45,
+   "archivo": "naturaleza-gaviotas-05.ogg",
+   "autor": "Rango Mango",
+   "pagina_origen": "https://opengameart.org/content/solo-seagull-sound-effects",
+   "archivo_origen": "Seagull Ambient 5.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "3c8fed4e1f9c43f8a91a4db776fa34e3f7d7c51ea190a18243aeade4b0908cac"
+  },
+  {
+   "id": "naturaleza-graznido-de-cuervo-01",
+   "titulo": "Graznido de cuervo 1",
+   "title": "Crow caw 1",
+   "categoria": "naturaleza",
+   "etiquetas": [
+    "caw",
+    "crow",
+    "cuervo",
+    "de",
+    "graznido"
+   ],
+   "duracion": 0.55,
+   "archivo": "naturaleza-graznido-de-cuervo-01.ogg",
+   "autor": "zeroisnotnull",
+   "pagina_origen": "https://opengameart.org/content/crow-caw",
+   "archivo_origen": "crow_caw.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "bba22883209b435905471d057160f1badae59b89a62e9a8b3199d7e327b17339"
+  },
+  {
+   "id": "naturaleza-chapoteo-01",
+   "titulo": "Chapoteo 1",
+   "title": "Splash 1",
+   "categoria": "naturaleza",
+   "etiquetas": [
+    "chapoteo",
+    "splash"
+   ],
+   "duracion": 0.52,
+   "archivo": "naturaleza-chapoteo-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "splash_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "8d48e8da680fbdfd3c885aa2f69d8e83ad16717bae43d178861d7af08d142849"
+  },
+  {
+   "id": "naturaleza-chapoteo-02",
+   "titulo": "Chapoteo 2",
+   "title": "Splash 2",
+   "categoria": "naturaleza",
+   "etiquetas": [
+    "chapoteo",
+    "splash"
+   ],
+   "duracion": 0.55,
+   "archivo": "naturaleza-chapoteo-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "splash_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "e515b7da00b2a268263824dbea9b7bc0c2e972fbd189fe3c02576d2e29af3aa5"
+  },
+  {
+   "id": "naturaleza-arroyo-bucle-01",
+   "titulo": "Arroyo (bucle) 1",
+   "title": "Stream (loop) 1",
+   "categoria": "naturaleza",
+   "etiquetas": [
+    "arroyo",
+    "bucle",
+    "loop",
+    "stream"
+   ],
+   "duracion": 1.88,
+   "archivo": "naturaleza-arroyo-bucle-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/30-cc0-sfx-loops",
+   "archivo_origen": "water_flowing.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "1a431f77d61661becdc87a5b1832d47f83a12a5c0b001077e41a202e739797a7"
+  },
+  {
+   "id": "oficina-tecla-01",
+   "titulo": "Tecla 1",
+   "title": "Key press 1",
+   "categoria": "oficina",
+   "etiquetas": [
+    "key",
+    "press",
+    "tecla"
+   ],
+   "duracion": 0.22,
+   "archivo": "oficina-tecla-01.ogg",
+   "autor": "unicaegames",
+   "pagina_origen": "https://opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes",
+   "archivo_origen": "keypress-001.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "7b873548c399b9aa0efbe63052fe1344c5317a9b23455b8be3523f47d434daf1"
+  },
+  {
+   "id": "oficina-tecla-02",
+   "titulo": "Tecla 2",
+   "title": "Key press 2",
+   "categoria": "oficina",
+   "etiquetas": [
+    "key",
+    "press",
+    "tecla"
+   ],
+   "duracion": 0.19,
+   "archivo": "oficina-tecla-02.ogg",
+   "autor": "unicaegames",
+   "pagina_origen": "https://opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes",
+   "archivo_origen": "keypress-002.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "f58f93430c1ad434feb341a89b89740ccad75e7a775d778d91b7f206e0acbe8e"
+  },
+  {
+   "id": "oficina-tecla-03",
+   "titulo": "Tecla 3",
+   "title": "Key press 3",
+   "categoria": "oficina",
+   "etiquetas": [
+    "key",
+    "press",
+    "tecla"
+   ],
+   "duracion": 0.16,
+   "archivo": "oficina-tecla-03.ogg",
+   "autor": "unicaegames",
+   "pagina_origen": "https://opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes",
+   "archivo_origen": "keypress-003.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "d67cf9547d99fc65c815c4c68fa9181e0af71419761cbb1d1f0a10eb8491a8d2"
+  },
+  {
+   "id": "oficina-tecla-04",
+   "titulo": "Tecla 4",
+   "title": "Key press 4",
+   "categoria": "oficina",
+   "etiquetas": [
+    "key",
+    "press",
+    "tecla"
+   ],
+   "duracion": 0.18,
+   "archivo": "oficina-tecla-04.ogg",
+   "autor": "unicaegames",
+   "pagina_origen": "https://opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes",
+   "archivo_origen": "keypress-004.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "29e1aea1fb841a0663ce75e9d83e675ddc7ae5cef00c623bdda65a72604fde7e"
+  },
+  {
+   "id": "oficina-tecla-05",
+   "titulo": "Tecla 5",
+   "title": "Key press 5",
+   "categoria": "oficina",
+   "etiquetas": [
+    "key",
+    "press",
+    "tecla"
+   ],
+   "duracion": 0.15,
+   "archivo": "oficina-tecla-05.ogg",
+   "autor": "unicaegames",
+   "pagina_origen": "https://opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes",
+   "archivo_origen": "keypress-005.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "619eb7e26571657b76fc9e1e3d99e85c3fc2259fa91c4c45f57384a85774ac24"
+  },
+  {
+   "id": "oficina-tecleo-01",
+   "titulo": "Tecleo 1",
+   "title": "Typing 1",
+   "categoria": "oficina",
+   "etiquetas": [
+    "tecleo",
+    "typing"
+   ],
+   "duracion": 6.6,
+   "archivo": "oficina-tecleo-01.ogg",
+   "autor": "unicaegames",
+   "pagina_origen": "https://opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes",
+   "archivo_origen": "generated-001_slowest.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "e4645204cbf6cc9beb6530d6545e176d706689fdf45e3a603c2906e203324312"
+  },
+  {
+   "id": "oficina-tecleo-02",
+   "titulo": "Tecleo 2",
+   "title": "Typing 2",
+   "categoria": "oficina",
+   "etiquetas": [
+    "tecleo",
+    "typing"
+   ],
+   "duracion": 8.3,
+   "archivo": "oficina-tecleo-02.ogg",
+   "autor": "unicaegames",
+   "pagina_origen": "https://opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes",
+   "archivo_origen": "generated-002_slower.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "b5b4b860712869d0a48860237fdf7890ccc9401a83fe6bff65436258c0db85f3"
+  },
+  {
+   "id": "oficina-tecleo-03",
+   "titulo": "Tecleo 3",
+   "title": "Typing 3",
+   "categoria": "oficina",
+   "etiquetas": [
+    "tecleo",
+    "typing"
+   ],
+   "duracion": 9.0,
+   "archivo": "oficina-tecleo-03.ogg",
+   "autor": "unicaegames",
+   "pagina_origen": "https://opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes",
+   "archivo_origen": "generated-003_slow.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "655316348776f360a93c2aca35f704ec9c79d9c85ec2f54cbd010ced135e1668"
+  },
+  {
+   "id": "oficina-tecleo-04",
+   "titulo": "Tecleo 4",
+   "title": "Typing 4",
+   "categoria": "oficina",
+   "etiquetas": [
+    "tecleo",
+    "typing"
+   ],
+   "duracion": 5.84,
+   "archivo": "oficina-tecleo-04.ogg",
+   "autor": "unicaegames",
+   "pagina_origen": "https://opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes",
+   "archivo_origen": "generated-004_medium.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "cd7828efe64b1e2622aa8f37cad750832e580cd2622cb4c09edff3dc7a013225"
+  },
+  {
+   "id": "oficina-escribiendo-en-el-teclado-01",
+   "titulo": "Escribiendo en el teclado 1",
+   "title": "Keyboard typing 1",
+   "categoria": "oficina",
+   "etiquetas": [
+    "el",
+    "en",
+    "escribiendo",
+    "keyboard",
+    "teclado",
+    "typing"
+   ],
+   "duracion": 4.99,
+   "archivo": "oficina-escribiendo-en-el-teclado-01.ogg",
+   "autor": "johndekale",
+   "pagina_origen": "https://opengameart.org/content/typing-soundeffect",
+   "archivo_origen": "typing.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "f361fb48f666e1f70a24923bc1a6bb40b5aea7465b8ca55130dcde9834138ecf"
+  },
+  {
+   "id": "oficina-papel-01",
+   "titulo": "Papel 1",
+   "title": "Paper 1",
+   "categoria": "oficina",
+   "etiquetas": [
+    "papel",
+    "paper"
+   ],
+   "duracion": 0.4,
+   "archivo": "oficina-papel-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "paper_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "b2b2b55e44761c7a45283bce0196f41f72207180fb08c970d7dcf93b705d280c"
+  },
+  {
+   "id": "oficina-papel-02",
+   "titulo": "Papel 2",
+   "title": "Paper 2",
+   "categoria": "oficina",
+   "etiquetas": [
+    "papel",
+    "paper"
+   ],
+   "duracion": 0.54,
+   "archivo": "oficina-papel-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "paper_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "4d0c68b367bd3fbdf9817e764908e5524b2cad6536eb0911fc74f6ab4f60c50a"
+  },
+  {
+   "id": "oficina-papel-03",
+   "titulo": "Papel 3",
+   "title": "Paper 3",
+   "categoria": "oficina",
+   "etiquetas": [
+    "papel",
+    "paper"
+   ],
+   "duracion": 0.45,
+   "archivo": "oficina-papel-03.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "paper_03.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "90147dde68b9e2082404f439165bbcb6f7c2364e88e9373d1cd1f7446a37f7b2"
+  },
+  {
+   "id": "oficina-pasar-paginas-01",
+   "titulo": "Pasar páginas 1",
+   "title": "Page flip 1",
+   "categoria": "oficina",
+   "etiquetas": [
+    "flip",
+    "page",
+    "pasar",
+    "páginas"
+   ],
+   "duracion": 0.62,
+   "archivo": "oficina-pasar-paginas-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "bookFlip1.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "fa81ac2fedc8c641661b87e349630a36c9800e795e0c800e029214efdbe26a7d"
+  },
+  {
+   "id": "oficina-pasar-paginas-02",
+   "titulo": "Pasar páginas 2",
+   "title": "Page flip 2",
+   "categoria": "oficina",
+   "etiquetas": [
+    "flip",
+    "page",
+    "pasar",
+    "páginas"
+   ],
+   "duracion": 0.37,
+   "archivo": "oficina-pasar-paginas-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "bookFlip2.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "3409042acbfaebc24c1a6327dc073e36f9250841712e96c5040da566a97df73c"
+  },
+  {
+   "id": "oficina-pasar-paginas-03",
+   "titulo": "Pasar páginas 3",
+   "title": "Page flip 3",
+   "categoria": "oficina",
+   "etiquetas": [
+    "flip",
+    "page",
+    "pasar",
+    "páginas"
+   ],
+   "duracion": 0.21,
+   "archivo": "oficina-pasar-paginas-03.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "bookFlip3.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "c85db5dceb3f1df073e960630277eaa88a5afda0477c1ddd68dad707621767be"
+  },
+  {
+   "id": "cocina-platos-01",
+   "titulo": "Platos 1",
+   "title": "Dishes 1",
+   "categoria": "cocina",
+   "etiquetas": [
+    "dishes",
+    "platos"
+   ],
+   "duracion": 0.71,
+   "archivo": "cocina-platos-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "dishes_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "9c37a0fd53d0e0c6349df181973a4c7deab40fc37c27e291dfc54830faa1e42c"
+  },
+  {
+   "id": "cocina-platos-02",
+   "titulo": "Platos 2",
+   "title": "Dishes 2",
+   "categoria": "cocina",
+   "etiquetas": [
+    "dishes",
+    "platos"
+   ],
+   "duracion": 0.41,
+   "archivo": "cocina-platos-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "dishes_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "e78a817166e589e437b4a0e43d1fe382f290e1dafe8893921192bb8423f58346"
+  },
+  {
+   "id": "cocina-platos-03",
+   "titulo": "Platos 3",
+   "title": "Dishes 3",
+   "categoria": "cocina",
+   "etiquetas": [
+    "dishes",
+    "platos"
+   ],
+   "duracion": 0.6,
+   "archivo": "cocina-platos-03.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "dishes_03.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "f81cb8ecac99890d166f5700d4bd447539c9988f96c481f4dd1cd651f55017e9"
+  },
+  {
+   "id": "cocina-platos-04",
+   "titulo": "Platos 4",
+   "title": "Dishes 4",
+   "categoria": "cocina",
+   "etiquetas": [
+    "dishes",
+    "platos"
+   ],
+   "duracion": 0.45,
+   "archivo": "cocina-platos-04.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "dishes_04.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "d8513896043521f0cecdc624028de7bb56205390cd2e003a2814b01f4dea53fe"
+  },
+  {
+   "id": "cocina-olla-01",
+   "titulo": "Olla 1",
+   "title": "Pot 1",
+   "categoria": "cocina",
+   "etiquetas": [
+    "olla",
+    "pot"
+   ],
+   "duracion": 0.23,
+   "archivo": "cocina-olla-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "pot_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "5ceca8a2a860e8c8c0e96f74714b4b4f66a562e76353fdbf62bc94868e797778"
+  },
+  {
+   "id": "cocina-olla-02",
+   "titulo": "Olla 2",
+   "title": "Pot 2",
+   "categoria": "cocina",
+   "etiquetas": [
+    "olla",
+    "pot"
+   ],
+   "duracion": 0.45,
+   "archivo": "cocina-olla-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "pot_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "d91aaf0c5f98e8c5380a8c28085d1f77ecdfba0a7307879abd72faaebefa3e94"
+  },
+  {
+   "id": "cocina-cacerola-01",
+   "titulo": "Cacerola 1",
+   "title": "Metal pot 1",
+   "categoria": "cocina",
+   "etiquetas": [
+    "cacerola",
+    "metal",
+    "pot"
+   ],
+   "duracion": 1.31,
+   "archivo": "cocina-cacerola-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "metalPot1.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "159def979e8e386c2c539f5e99cc30a080eb2dcb6c911fa2e4ccc0785b2522fd"
+  },
+  {
+   "id": "cocina-cacerola-02",
+   "titulo": "Cacerola 2",
+   "title": "Metal pot 2",
+   "categoria": "cocina",
+   "etiquetas": [
+    "cacerola",
+    "metal",
+    "pot"
+   ],
+   "duracion": 0.84,
+   "archivo": "cocina-cacerola-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "metalPot2.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "8e1f820d217d380fde10e969d109db34303e3f4d11c3951926eddef813d04ae2"
+  },
+  {
+   "id": "cocina-cacerola-03",
+   "titulo": "Cacerola 3",
+   "title": "Metal pot 3",
+   "categoria": "cocina",
+   "etiquetas": [
+    "cacerola",
+    "metal",
+    "pot"
+   ],
+   "duracion": 0.79,
+   "archivo": "cocina-cacerola-03.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/50-rpg-sound-effects",
+   "archivo_origen": "metalPot3.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "d306e5b848f6843332d0ca19f8f7dfe5796aeb56d8273902b085df463273f1dc"
+  },
+  {
+   "id": "cocina-puerta-de-microondas-01",
+   "titulo": "Puerta de microondas 1",
+   "title": "Microwave door 1",
+   "categoria": "cocina",
+   "etiquetas": [
+    "de",
+    "door",
+    "microondas",
+    "microwave",
+    "puerta"
+   ],
+   "duracion": 0.65,
+   "archivo": "cocina-puerta-de-microondas-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "microwave_door_close.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "5bd10f6deec1cdf6eff3531370b611454a0c9bba266d9531cbbf7c5fa4970ac0"
+  },
+  {
+   "id": "cocina-puerta-de-microondas-02",
+   "titulo": "Puerta de microondas 2",
+   "title": "Microwave door 2",
+   "categoria": "cocina",
+   "etiquetas": [
+    "de",
+    "door",
+    "microondas",
+    "microwave",
+    "puerta"
+   ],
+   "duracion": 0.68,
+   "archivo": "cocina-puerta-de-microondas-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "microwave_door_open.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "30dab76dc8bbbd770840594ecc826e0e1cc8574ea84c2e3cb2891bf48c54a0b6"
+  },
+  {
+   "id": "cocina-mando-de-la-cocina-01",
+   "titulo": "Mando de la cocina 1",
+   "title": "Stove switch 1",
+   "categoria": "cocina",
+   "etiquetas": [
+    "cocina",
+    "de",
+    "la",
+    "mando",
+    "stove",
+    "switch"
+   ],
+   "duracion": 0.51,
+   "archivo": "cocina-mando-de-la-cocina-01.ogg",
+   "autor": "TinyWorlds",
+   "pagina_origen": "https://opengameart.org/content/stove-switch",
+   "archivo_origen": "switch_strength_stove_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "5fea0c683cf120bcc7ce0eb07ab8c5e4ab92c348020da8a969dd5283d5c23540"
+  },
+  {
+   "id": "cocina-mando-de-la-cocina-02",
+   "titulo": "Mando de la cocina 2",
+   "title": "Stove switch 2",
+   "categoria": "cocina",
+   "etiquetas": [
+    "cocina",
+    "de",
+    "la",
+    "mando",
+    "stove",
+    "switch"
+   ],
+   "duracion": 0.31,
+   "archivo": "cocina-mando-de-la-cocina-02.ogg",
+   "autor": "TinyWorlds",
+   "pagina_origen": "https://opengameart.org/content/stove-switch",
+   "archivo_origen": "turn_stove_on_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "44b351416dc52d61d23d1d7b83b421c98246408e51dbf0b1c0eb8d13b9325b83"
+  },
+  {
+   "id": "cocina-agua-hirviendo-bucle-01",
+   "titulo": "Agua hirviendo (bucle) 1",
+   "title": "Boiling water (loop) 1",
+   "categoria": "cocina",
+   "etiquetas": [
+    "agua",
+    "boiling",
+    "bucle",
+    "hirviendo",
+    "loop",
+    "water"
+   ],
+   "duracion": 4.49,
+   "archivo": "cocina-agua-hirviendo-bucle-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/30-cc0-sfx-loops",
+   "archivo_origen": "water_boiling.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "e75fb982ec50cca628ba18845e81211e12ed4cdc5080609d55ee2d60873320af"
+  },
+  {
+   "id": "movil-tono-de-llamada-01",
+   "titulo": "Tono de llamada 1",
+   "title": "Ringtone 1",
+   "categoria": "movil",
+   "etiquetas": [
+    "de",
+    "llamada",
+    "ringtone",
+    "tono"
+   ],
+   "duracion": 2.0,
+   "archivo": "movil-tono-de-llamada-01.ogg",
+   "autor": "Zane Little Music",
+   "pagina_origen": "https://opengameart.org/content/modern-ringtone-chirptone",
+   "archivo_origen": "chirptone.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "1e0f37a5befa462e7a85cd5730ce9b4b3b82f066d20fa94680f0138eaf23fd15"
+  },
+  {
+   "id": "movil-pitido-01",
+   "titulo": "Pitido 1",
+   "title": "Beep 1",
+   "categoria": "movil",
+   "etiquetas": [
+    "beep",
+    "pitido"
+   ],
+   "duracion": 0.05,
+   "archivo": "movil-pitido-01.ogg",
+   "autor": "qubodup",
+   "pagina_origen": "https://opengameart.org/content/beep-tone-sound-sfx",
+   "archivo_origen": "beep.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "190e3ad60a9c8dc0239adae69ed64a2a8d4dcc7a240d3e42f5c4a317dd5b3f44"
+  },
+  {
+   "id": "movil-pitido-02",
+   "titulo": "Pitido 2",
+   "title": "Beep 2",
+   "categoria": "movil",
+   "etiquetas": [
+    "beep",
+    "pitido"
+   ],
+   "duracion": 0.06,
+   "archivo": "movil-pitido-02.ogg",
+   "autor": "qubodup",
+   "pagina_origen": "https://opengameart.org/content/beep-tone-sound-sfx",
+   "archivo_origen": "beep.wav_.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "8c9760d2602d848de05167787a1a450a72e7126eefe05265247ea55cf4a468c6"
+  },
+  {
+   "id": "movil-notificacion-01",
+   "titulo": "Notificación 1",
+   "title": "Notification 1",
+   "categoria": "movil",
+   "etiquetas": [
+    "notificación",
+    "notification"
+   ],
+   "duracion": 0.29,
+   "archivo": "movil-notificacion-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "confirmation_001.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "063564703b6094d70718a3e787a55cc9141611e4ecd6b6637f8828f79b4a8c3a"
+  },
+  {
+   "id": "movil-notificacion-02",
+   "titulo": "Notificación 2",
+   "title": "Notification 2",
+   "categoria": "movil",
+   "etiquetas": [
+    "notificación",
+    "notification"
+   ],
+   "duracion": 0.52,
+   "archivo": "movil-notificacion-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "confirmation_002.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "33b17a9a9a2397c62b285c52c33a907fdffb476909c99e42dde603f6a7a8b12c"
+  },
+  {
+   "id": "movil-notificacion-03",
+   "titulo": "Notificación 3",
+   "title": "Notification 3",
+   "categoria": "movil",
+   "etiquetas": [
+    "notificación",
+    "notification"
+   ],
+   "duracion": 0.31,
+   "archivo": "movil-notificacion-03.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "confirmation_003.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "3091bf0be0497f825769ee0733ca7bdc3bcd59bd6c6e8f2ba8f93d580ff38022"
+  },
+  {
+   "id": "movil-notificacion-04",
+   "titulo": "Notificación 4",
+   "title": "Notification 4",
+   "categoria": "movil",
+   "etiquetas": [
+    "notificación",
+    "notification"
+   ],
+   "duracion": 0.48,
+   "archivo": "movil-notificacion-04.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "confirmation_004.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "568967a3d9f8a8f6af54ea01729c4882284308f2a27d78c07ffd7ee0d6951661"
+  },
+  {
+   "id": "movil-aviso-de-mensaje-01",
+   "titulo": "Aviso de mensaje 1",
+   "title": "Message alert 1",
+   "categoria": "movil",
+   "etiquetas": [
+    "alert",
+    "aviso",
+    "de",
+    "mensaje",
+    "message"
+   ],
+   "duracion": 0.48,
+   "archivo": "movil-aviso-de-mensaje-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "question_001.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "abb8f9e4eb2071491b0b15f84ee302386b1847609310c1b000ae174639a6cc5a"
+  },
+  {
+   "id": "movil-aviso-de-mensaje-02",
+   "titulo": "Aviso de mensaje 2",
+   "title": "Message alert 2",
+   "categoria": "movil",
+   "etiquetas": [
+    "alert",
+    "aviso",
+    "de",
+    "mensaje",
+    "message"
+   ],
+   "duracion": 0.33,
+   "archivo": "movil-aviso-de-mensaje-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "question_002.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "46056f10c70dda860e93bd27b66f4d33c0b7154eff28def06471b50028efa5b3"
+  },
+  {
+   "id": "movil-aviso-de-mensaje-03",
+   "titulo": "Aviso de mensaje 3",
+   "title": "Message alert 3",
+   "categoria": "movil",
+   "etiquetas": [
+    "alert",
+    "aviso",
+    "de",
+    "mensaje",
+    "message"
+   ],
+   "duracion": 0.33,
+   "archivo": "movil-aviso-de-mensaje-03.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "question_003.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "00bafc564e29c12e99da584864a750260e7110378251d63d3aa5b3d727836efe"
+  },
+  {
+   "id": "transiciones-whoosh-01",
+   "titulo": "Whoosh 1",
+   "title": "Whoosh 1",
+   "categoria": "transiciones",
+   "etiquetas": [
+    "whoosh"
+   ],
+   "duracion": 0.1,
+   "archivo": "transiciones-whoosh-01.ogg",
+   "autor": "artisticdude",
+   "pagina_origen": "https://opengameart.org/content/swishes-sound-pack",
+   "archivo_origen": "swish-1.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "9a15c881345c1ce1c39cc31f52f081c8c4dc81fa41111e0079400f39d3ba0e45"
+  },
+  {
+   "id": "transiciones-whoosh-02",
+   "titulo": "Whoosh 2",
+   "title": "Whoosh 2",
+   "categoria": "transiciones",
+   "etiquetas": [
+    "whoosh"
+   ],
+   "duracion": 0.08,
+   "archivo": "transiciones-whoosh-02.ogg",
+   "autor": "artisticdude",
+   "pagina_origen": "https://opengameart.org/content/swishes-sound-pack",
+   "archivo_origen": "swish-10.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "4f7381a76f280d3f36f962ac3f44f16f77eec44797f30715d063c81ea3859024"
+  },
+  {
+   "id": "transiciones-whoosh-03",
+   "titulo": "Whoosh 3",
+   "title": "Whoosh 3",
+   "categoria": "transiciones",
+   "etiquetas": [
+    "whoosh"
+   ],
+   "duracion": 0.07,
+   "archivo": "transiciones-whoosh-03.ogg",
+   "autor": "artisticdude",
+   "pagina_origen": "https://opengameart.org/content/swishes-sound-pack",
+   "archivo_origen": "swish-11.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "9e81d548d8215fbb36f7a41b5771d4b52c2fd02fbb9b5ff9a4c65118fd88ee4d"
+  },
+  {
+   "id": "transiciones-whoosh-04",
+   "titulo": "Whoosh 4",
+   "title": "Whoosh 4",
+   "categoria": "transiciones",
+   "etiquetas": [
+    "whoosh"
+   ],
+   "duracion": 0.06,
+   "archivo": "transiciones-whoosh-04.ogg",
+   "autor": "artisticdude",
+   "pagina_origen": "https://opengameart.org/content/swishes-sound-pack",
+   "archivo_origen": "swish-12.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "0513a86d428d9ed8601e93b8554580a5932c6c1a82d39d81a8f48883f1807a67"
+  },
+  {
+   "id": "transiciones-whoosh-05",
+   "titulo": "Whoosh 5",
+   "title": "Whoosh 5",
+   "categoria": "transiciones",
+   "etiquetas": [
+    "whoosh"
+   ],
+   "duracion": 0.06,
+   "archivo": "transiciones-whoosh-05.ogg",
+   "autor": "artisticdude",
+   "pagina_origen": "https://opengameart.org/content/swishes-sound-pack",
+   "archivo_origen": "swish-13.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "698230ba3fe05a68c18d68cd6b3a07fb98e6c1198bb1a4238592ee9912c02c77"
+  },
+  {
+   "id": "transiciones-whoosh-06",
+   "titulo": "Whoosh 6",
+   "title": "Whoosh 6",
+   "categoria": "transiciones",
+   "etiquetas": [
+    "whoosh"
+   ],
+   "duracion": 0.08,
+   "archivo": "transiciones-whoosh-06.ogg",
+   "autor": "artisticdude",
+   "pagina_origen": "https://opengameart.org/content/swishes-sound-pack",
+   "archivo_origen": "swish-2.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "1ce7752cce3d43f16fc222ad7f7ffb69d9a5fc01e64b93d205765fc37b8e9b0d"
+  },
+  {
+   "id": "transiciones-whoosh-07",
+   "titulo": "Whoosh 7",
+   "title": "Whoosh 7",
+   "categoria": "transiciones",
+   "etiquetas": [
+    "whoosh"
+   ],
+   "duracion": 0.11,
+   "archivo": "transiciones-whoosh-07.ogg",
+   "autor": "artisticdude",
+   "pagina_origen": "https://opengameart.org/content/swishes-sound-pack",
+   "archivo_origen": "swish-3.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "55b100e2c67fa43dad8510e31e85bbd51a68d5ce84a6e0259e21e19030083e24"
+  },
+  {
+   "id": "transiciones-whoosh-largo-de-viento-01",
+   "titulo": "Whoosh largo de viento 1",
+   "title": "Long wind whoosh 1",
+   "categoria": "transiciones",
+   "etiquetas": [
+    "de",
+    "largo",
+    "long",
+    "viento",
+    "whoosh",
+    "wind"
+   ],
+   "duracion": 5.96,
+   "archivo": "transiciones-whoosh-largo-de-viento-01.ogg",
+   "autor": "SketchMan3",
+   "pagina_origen": "https://opengameart.org/content/wind-whoosh-loop",
+   "archivo_origen": "wind woosh loop.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "0cfdbd3f21ed449689a9024264edf267d0037a6495813a7010827672ec191dac"
+  },
+  {
+   "id": "transiciones-glitch-01",
+   "titulo": "Glitch 1",
+   "title": "Glitch 1",
+   "categoria": "transiciones",
+   "etiquetas": [
+    "glitch"
+   ],
+   "duracion": 0.02,
+   "archivo": "transiciones-glitch-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "glitch_001.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "da78c642bbd95da2c364ed0e991ebbfc5a4c0d281165d932b5819e0dd31a39d2"
+  },
+  {
+   "id": "transiciones-glitch-02",
+   "titulo": "Glitch 2",
+   "title": "Glitch 2",
+   "categoria": "transiciones",
+   "etiquetas": [
+    "glitch"
+   ],
+   "duracion": 0.03,
+   "archivo": "transiciones-glitch-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "glitch_002.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "1da06a2e63ce131f5e0316ca27c75fc0d672db7a8f9b986c70693f2bd992eabc"
+  },
+  {
+   "id": "transiciones-glitch-03",
+   "titulo": "Glitch 3",
+   "title": "Glitch 3",
+   "categoria": "transiciones",
+   "etiquetas": [
+    "glitch"
+   ],
+   "duracion": 0.01,
+   "archivo": "transiciones-glitch-03.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "glitch_003.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "d55e0c64aee9f1ab2ba9523d0e256ca76639c3ec2f230405e2ff25aff36020b3"
+  },
+  {
+   "id": "transiciones-glitch-04",
+   "titulo": "Glitch 4",
+   "title": "Glitch 4",
+   "categoria": "transiciones",
+   "etiquetas": [
+    "glitch"
+   ],
+   "duracion": 0.02,
+   "archivo": "transiciones-glitch-04.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "glitch_004.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "d0f4db4d12f88592bc328bd621d356d099eaa2dda37bab37a6cf17891c5026d1"
+  },
+  {
+   "id": "transiciones-riser-electronico-01",
+   "titulo": "Riser electrónico 1",
+   "title": "Electronic riser 1",
+   "categoria": "transiciones",
+   "etiquetas": [
+    "electronic",
+    "electrónico",
+    "riser"
+   ],
+   "duracion": 0.39,
+   "archivo": "transiciones-riser-electronico-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc",
+   "archivo_origen": "phaserUp1.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "05bab85edbed27bf535311771d59ee8d8e5a4882593bddc9500bf6b132e14853"
+  },
+  {
+   "id": "transiciones-riser-electronico-02",
+   "titulo": "Riser electrónico 2",
+   "title": "Electronic riser 2",
+   "categoria": "transiciones",
+   "etiquetas": [
+    "electronic",
+    "electrónico",
+    "riser"
+   ],
+   "duracion": 0.28,
+   "archivo": "transiciones-riser-electronico-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc",
+   "archivo_origen": "phaserUp2.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "45546855c19d22b6fbf622860a1128c71d751f27f19a370d9b821391a81a47dc"
+  },
+  {
+   "id": "transiciones-riser-electronico-03",
+   "titulo": "Riser electrónico 3",
+   "title": "Electronic riser 3",
+   "categoria": "transiciones",
+   "etiquetas": [
+    "electronic",
+    "electrónico",
+    "riser"
+   ],
+   "duracion": 0.35,
+   "archivo": "transiciones-riser-electronico-03.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc",
+   "archivo_origen": "phaserUp3.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "7587eaedff09c215ac4674a246e7ddbd8830c067ac115bdbc917c2539240979f"
+  },
+  {
+   "id": "transiciones-riser-electronico-04",
+   "titulo": "Riser electrónico 4",
+   "title": "Electronic riser 4",
+   "categoria": "transiciones",
+   "etiquetas": [
+    "electronic",
+    "electrónico",
+    "riser"
+   ],
+   "duracion": 0.27,
+   "archivo": "transiciones-riser-electronico-04.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc",
+   "archivo_origen": "phaserUp4.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "969f7a7befc0240843fe1e1a3ce8e7a7f4f7f05438519d8a1e5309b688d56d51"
+  },
+  {
+   "id": "transiciones-golpe-electronico-01",
+   "titulo": "Golpe electrónico 1",
+   "title": "Electronic hit 1",
+   "categoria": "transiciones",
+   "etiquetas": [
+    "electronic",
+    "electrónico",
+    "golpe",
+    "hit"
+   ],
+   "duracion": 0.76,
+   "archivo": "transiciones-golpe-electronico-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc",
+   "archivo_origen": "zap1.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "a494bb099461791fa19484daebe28a8b8a803c7b051106032f5bdb67de48734f"
+  },
+  {
+   "id": "transiciones-golpe-electronico-02",
+   "titulo": "Golpe electrónico 2",
+   "title": "Electronic hit 2",
+   "categoria": "transiciones",
+   "etiquetas": [
+    "electronic",
+    "electrónico",
+    "golpe",
+    "hit"
+   ],
+   "duracion": 1.07,
+   "archivo": "transiciones-golpe-electronico-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc",
+   "archivo_origen": "zap2.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "dc07ea99601a5952eed51708d202cdb4427abc87bb19646c4efbf2517dfac6c7"
+  },
+  {
+   "id": "transiciones-golpe-electronico-03",
+   "titulo": "Golpe electrónico 3",
+   "title": "Electronic hit 3",
+   "categoria": "transiciones",
+   "etiquetas": [
+    "electronic",
+    "electrónico",
+    "golpe",
+    "hit"
+   ],
+   "duracion": 1.09,
+   "archivo": "transiciones-golpe-electronico-03.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc",
+   "archivo_origen": "zapThreeToneDown.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "8f26c4b9a89d416a17365acef65fab3e6a2e2497e078e774e16b9dac9750d3c2"
+  },
+  {
+   "id": "interfaz-clic-01",
+   "titulo": "Clic 1",
+   "title": "Click 1",
+   "categoria": "interfaz",
+   "etiquetas": [
+    "clic",
+    "click"
+   ],
+   "duracion": 0.03,
+   "archivo": "interfaz-clic-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks",
+   "archivo_origen": "click1.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "359c8c98ecd48368f45b84d3a9b9d7e68cf3ac2fefcdbf32367b8482da76c9c7"
+  },
+  {
+   "id": "interfaz-clic-02",
+   "titulo": "Clic 2",
+   "title": "Click 2",
+   "categoria": "interfaz",
+   "etiquetas": [
+    "clic",
+    "click"
+   ],
+   "duracion": 0.05,
+   "archivo": "interfaz-clic-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks",
+   "archivo_origen": "click2.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "366a86202b215395eb9bb7376da4200453a0fb6751884e338a9e720f036fce0a"
+  },
+  {
+   "id": "interfaz-clic-03",
+   "titulo": "Clic 3",
+   "title": "Click 3",
+   "categoria": "interfaz",
+   "etiquetas": [
+    "clic",
+    "click"
+   ],
+   "duracion": 0.06,
+   "archivo": "interfaz-clic-03.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks",
+   "archivo_origen": "click3.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "9649d0ed86f2129e39568922eda43da25c287ca0d2905328ecddbd70d11fbb34"
+  },
+  {
+   "id": "interfaz-clic-04",
+   "titulo": "Clic 4",
+   "title": "Click 4",
+   "categoria": "interfaz",
+   "etiquetas": [
+    "clic",
+    "click"
+   ],
+   "duracion": 0.01,
+   "archivo": "interfaz-clic-04.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks",
+   "archivo_origen": "click4.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "f8b9acd3bc8cd01f2f3328b8705265ed035d76b008c791d5f4b51d412ce0def4"
+  },
+  {
+   "id": "interfaz-clic-05",
+   "titulo": "Clic 5",
+   "title": "Click 5",
+   "categoria": "interfaz",
+   "etiquetas": [
+    "clic",
+    "click"
+   ],
+   "duracion": 0.01,
+   "archivo": "interfaz-clic-05.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks",
+   "archivo_origen": "click5.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "65f261088ac9902c0c1aa125a26fc6115eb77f015475d7df97cb089e5811fef5"
+  },
+  {
+   "id": "interfaz-pasar-por-encima-01",
+   "titulo": "Pasar por encima 1",
+   "title": "Rollover 1",
+   "categoria": "interfaz",
+   "etiquetas": [
+    "encima",
+    "pasar",
+    "por",
+    "rollover"
+   ],
+   "duracion": 0.12,
+   "archivo": "interfaz-pasar-por-encima-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks",
+   "archivo_origen": "rollover1.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "fb081bdae3e97522d4526e7f914bf7755cb2a1f963596c1808f6c2a6964aaf8a"
+  },
+  {
+   "id": "interfaz-pasar-por-encima-02",
+   "titulo": "Pasar por encima 2",
+   "title": "Rollover 2",
+   "categoria": "interfaz",
+   "etiquetas": [
+    "encima",
+    "pasar",
+    "por",
+    "rollover"
+   ],
+   "duracion": 0.03,
+   "archivo": "interfaz-pasar-por-encima-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks",
+   "archivo_origen": "rollover2.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "b94d05c654435c46f331a43447ca70dc77647ddcd4a82d66ada5bbc12b766d06"
+  },
+  {
+   "id": "interfaz-pasar-por-encima-03",
+   "titulo": "Pasar por encima 3",
+   "title": "Rollover 3",
+   "categoria": "interfaz",
+   "etiquetas": [
+    "encima",
+    "pasar",
+    "por",
+    "rollover"
+   ],
+   "duracion": 0.06,
+   "archivo": "interfaz-pasar-por-encima-03.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks",
+   "archivo_origen": "rollover3.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "807a4e586f1a61e63c8f07d3dc4bc311b00ed824da1ebb810e70819429607ba0"
+  },
+  {
+   "id": "interfaz-seleccionar-01",
+   "titulo": "Seleccionar 1",
+   "title": "Select 1",
+   "categoria": "interfaz",
+   "etiquetas": [
+    "seleccionar",
+    "select"
+   ],
+   "duracion": 0.04,
+   "archivo": "interfaz-seleccionar-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "select_001.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "aec0c31ea934a35936ae0d2ab8fac8123c93aa5647f935853a58dbaf90278b7a"
+  },
+  {
+   "id": "interfaz-seleccionar-02",
+   "titulo": "Seleccionar 2",
+   "title": "Select 2",
+   "categoria": "interfaz",
+   "etiquetas": [
+    "seleccionar",
+    "select"
+   ],
+   "duracion": 0.04,
+   "archivo": "interfaz-seleccionar-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "select_002.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "4cc6ac5341b9b2c86fef80c347de028e9ab9f2e037586ac7d9fa59a403a1c012"
+  },
+  {
+   "id": "interfaz-seleccionar-03",
+   "titulo": "Seleccionar 3",
+   "title": "Select 3",
+   "categoria": "interfaz",
+   "etiquetas": [
+    "seleccionar",
+    "select"
+   ],
+   "duracion": 0.21,
+   "archivo": "interfaz-seleccionar-03.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "select_003.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "9a612fd2f513d52a296906b41071c990f75defe56be3bee60d2d4e2423b51b8b"
+  },
+  {
+   "id": "interfaz-seleccionar-04",
+   "titulo": "Seleccionar 4",
+   "title": "Select 4",
+   "categoria": "interfaz",
+   "etiquetas": [
+    "seleccionar",
+    "select"
+   ],
+   "duracion": 0.2,
+   "archivo": "interfaz-seleccionar-04.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "select_004.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "eb6cb435f3f2ab14f85f46a2bdd9073ec511d0f1f8d8c890c6636045703a5fd4"
+  },
+  {
+   "id": "interfaz-interruptor-01",
+   "titulo": "Interruptor 1",
+   "title": "Toggle 1",
+   "categoria": "interfaz",
+   "etiquetas": [
+    "interruptor",
+    "toggle"
+   ],
+   "duracion": 0.1,
+   "archivo": "interfaz-interruptor-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "toggle_001.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "ca1d2dde5f0b286abac4f070e23edab8f30927c8a533665cdf2ac6492a415e49"
+  },
+  {
+   "id": "interfaz-interruptor-02",
+   "titulo": "Interruptor 2",
+   "title": "Toggle 2",
+   "categoria": "interfaz",
+   "etiquetas": [
+    "interruptor",
+    "toggle"
+   ],
+   "duracion": 0.1,
+   "archivo": "interfaz-interruptor-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "toggle_002.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "1f564f5520cfa0764028ce245ad97599d3ece8f0ab504554c403af92ac72b900"
+  },
+  {
+   "id": "interfaz-interruptor-03",
+   "titulo": "Interruptor 3",
+   "title": "Toggle 3",
+   "categoria": "interfaz",
+   "etiquetas": [
+    "interruptor",
+    "toggle"
+   ],
+   "duracion": 0.1,
+   "archivo": "interfaz-interruptor-03.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "toggle_003.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "7e69aba356d590826cce291bbd9dc6a85d7c53858b0e3712fcad30e1ad080b23"
+  },
+  {
+   "id": "interfaz-abrir-o-cerrar-01",
+   "titulo": "Abrir o cerrar 1",
+   "title": "Open or close 1",
+   "categoria": "interfaz",
+   "etiquetas": [
+    "abrir",
+    "cerrar",
+    "close",
+    "o",
+    "open",
+    "or"
+   ],
+   "duracion": 0.14,
+   "archivo": "interfaz-abrir-o-cerrar-01.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "close_001.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "44af8249b933e0fd35ec957a638bb1a0b01f85b53fbe9674bf77bd3ca3168ef4"
+  },
+  {
+   "id": "interfaz-abrir-o-cerrar-02",
+   "titulo": "Abrir o cerrar 2",
+   "title": "Open or close 2",
+   "categoria": "interfaz",
+   "etiquetas": [
+    "abrir",
+    "cerrar",
+    "close",
+    "o",
+    "open",
+    "or"
+   ],
+   "duracion": 0.31,
+   "archivo": "interfaz-abrir-o-cerrar-02.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "close_002.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "bc4279d2bb2bf86592473eab6a8eab55e51b54a8619315000dbd780a83b102d8"
+  },
+  {
+   "id": "interfaz-abrir-o-cerrar-03",
+   "titulo": "Abrir o cerrar 3",
+   "title": "Open or close 3",
+   "categoria": "interfaz",
+   "etiquetas": [
+    "abrir",
+    "cerrar",
+    "close",
+    "o",
+    "open",
+    "or"
+   ],
+   "duracion": 0.31,
+   "archivo": "interfaz-abrir-o-cerrar-03.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "close_003.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "39a1a7f3bc001766c1881841e9903c6b16f5a10b5666e0791d7f6444677d8b05"
+  },
+  {
+   "id": "interfaz-abrir-o-cerrar-04",
+   "titulo": "Abrir o cerrar 4",
+   "title": "Open or close 4",
+   "categoria": "interfaz",
+   "etiquetas": [
+    "abrir",
+    "cerrar",
+    "close",
+    "o",
+    "open",
+    "or"
+   ],
+   "duracion": 0.32,
+   "archivo": "interfaz-abrir-o-cerrar-04.ogg",
+   "autor": "Kenney",
+   "pagina_origen": "https://opengameart.org/content/interface-sounds",
+   "archivo_origen": "close_004.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "41b41e01ac75f4bc5a9c8dc3b0de744fa7f877757463692783c12a8ae4bfae6b"
+  },
+  {
+   "id": "risas-risa-malvada-01",
+   "titulo": "Risa malvada 1",
+   "title": "Evil laugh 1",
+   "categoria": "risas",
+   "etiquetas": [
+    "evil",
+    "laugh",
+    "malvada",
+    "risa"
+   ],
+   "duracion": 2.5,
+   "archivo": "risas-risa-malvada-01.ogg",
+   "autor": "AntumDeluge",
+   "pagina_origen": "https://opengameart.org/content/evil-laugh",
+   "archivo_origen": "laugh-evil-1.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "2662d484fd3f174145de1ac7527994d153b109ff8f1ee3ac83591beec58d62e4"
+  },
+  {
+   "id": "risas-risa-siniestra-01",
+   "titulo": "Risa siniestra 1",
+   "title": "Sinister laugh 1",
+   "categoria": "risas",
+   "etiquetas": [
+    "laugh",
+    "risa",
+    "siniestra",
+    "sinister"
+   ],
+   "duracion": 2.14,
+   "archivo": "risas-risa-siniestra-01.ogg",
+   "autor": "WeaponGuy",
+   "pagina_origen": "https://opengameart.org/content/sinister-laugh",
+   "archivo_origen": "evil laugh3.mp3",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "ac2d13b4be86eed8b728d0a4361080d1b17020a5606c2a44bdd36c7e58e5f52d"
+  },
+  {
+   "id": "risas-risa-siniestra-02",
+   "titulo": "Risa siniestra 2",
+   "title": "Sinister laugh 2",
+   "categoria": "risas",
+   "etiquetas": [
+    "laugh",
+    "risa",
+    "siniestra",
+    "sinister"
+   ],
+   "duracion": 2.16,
+   "archivo": "risas-risa-siniestra-02.ogg",
+   "autor": "WeaponGuy",
+   "pagina_origen": "https://opengameart.org/content/sinister-laugh",
+   "archivo_origen": "evil_laugh3-filtered.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "baf42d092426c55d9bcff4c4e267cf3d5cacdd30080b5aa71b46ad6661a639ef"
+  },
+  {
+   "id": "risas-risas-01",
+   "titulo": "Risas 1",
+   "title": "Laughter 1",
+   "categoria": "risas",
+   "etiquetas": [
+    "laughter",
+    "risas"
+   ],
+   "duracion": 24.6,
+   "archivo": "risas-risas-01.ogg",
+   "autor": "Supergeek",
+   "pagina_origen": "https://opengameart.org/content/do-you-remember-laughter",
+   "archivo_origen": "ogalaughter_2.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "64887c49e9e60a0caf993a97c12c82f367c6337f67a20a1fc60c30526bd7cff0"
+  },
+  {
+   "id": "risas-aplausos-en-una-sala-grande-01",
+   "titulo": "Aplausos en una sala grande 1",
+   "title": "Applause in a hall 1",
+   "categoria": "risas",
+   "etiquetas": [
+    "a",
+    "aplausos",
+    "applause",
+    "en",
+    "grande",
+    "hall",
+    "in",
+    "sala",
+    "una"
+   ],
+   "duracion": 30.0,
+   "archivo": "risas-aplausos-en-una-sala-grande-01.ogg",
+   "autor": "eXpl0it3r",
+   "pagina_origen": "https://opengameart.org/content/applause-in-a-large-hall-or-church",
+   "archivo_origen": "applause-clapping-church-crowd-immersive.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "0d3bfde5a050f3c5e6685bd7f1efc7ab1d289fbad65c88c1ce9b4691228c69c9"
+  },
+  {
+   "id": "risas-aplauso-corto-01",
+   "titulo": "Aplauso corto 1",
+   "title": "Short applause 1",
+   "categoria": "risas",
+   "etiquetas": [
+    "aplauso",
+    "applause",
+    "corto",
+    "short"
+   ],
+   "duracion": 5.0,
+   "archivo": "risas-aplauso-corto-01.ogg",
+   "autor": "eXpl0it3r",
+   "pagina_origen": "https://opengameart.org/content/applause-in-a-large-hall-or-church",
+   "archivo_origen": "applause-clapping-church-crowd-immersive.wav",
+   "tramo": [
+    0.3,
+    5.3
+   ],
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "0d3bfde5a050f3c5e6685bd7f1efc7ab1d289fbad65c88c1ce9b4691228c69c9"
+  },
+  {
+   "id": "terror-ambiente-oscuro-01",
+   "titulo": "Ambiente oscuro 1",
+   "title": "Dark ambience 1",
+   "categoria": "terror",
+   "etiquetas": [
+    "ambience",
+    "ambiente",
+    "dark",
+    "oscuro"
+   ],
+   "duracion": 4.44,
+   "archivo": "terror-ambiente-oscuro-01.ogg",
+   "autor": "Ogrebane",
+   "pagina_origen": "https://opengameart.org/content/dark-ambiences",
+   "archivo_origen": "ambience-1.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "23c9438b65835f8e493a00de244387be33e0303e774e15022692cabb1b707df0"
+  },
+  {
+   "id": "terror-ambiente-oscuro-02",
+   "titulo": "Ambiente oscuro 2",
+   "title": "Dark ambience 2",
+   "categoria": "terror",
+   "etiquetas": [
+    "ambience",
+    "ambiente",
+    "dark",
+    "oscuro"
+   ],
+   "duracion": 1.7,
+   "archivo": "terror-ambiente-oscuro-02.ogg",
+   "autor": "Ogrebane",
+   "pagina_origen": "https://opengameart.org/content/dark-ambiences",
+   "archivo_origen": "ambience-2.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "b03d50aa11df1fd7d859a5776299d73f9d9444565ac6501720d0035df0ab3424"
+  },
+  {
+   "id": "terror-ambiente-oscuro-03",
+   "titulo": "Ambiente oscuro 3",
+   "title": "Dark ambience 3",
+   "categoria": "terror",
+   "etiquetas": [
+    "ambience",
+    "ambiente",
+    "dark",
+    "oscuro"
+   ],
+   "duracion": 1.58,
+   "archivo": "terror-ambiente-oscuro-03.ogg",
+   "autor": "Ogrebane",
+   "pagina_origen": "https://opengameart.org/content/dark-ambiences",
+   "archivo_origen": "ambience-3.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "ceefb1041a70357f8d5a9d4a22c200992c38e34468d5717663402435290d8aa6"
+  },
+  {
+   "id": "terror-ambiente-oscuro-04",
+   "titulo": "Ambiente oscuro 4",
+   "title": "Dark ambience 4",
+   "categoria": "terror",
+   "etiquetas": [
+    "ambience",
+    "ambiente",
+    "dark",
+    "oscuro"
+   ],
+   "duracion": 1.31,
+   "archivo": "terror-ambiente-oscuro-04.ogg",
+   "autor": "Ogrebane",
+   "pagina_origen": "https://opengameart.org/content/dark-ambiences",
+   "archivo_origen": "ambience-4.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "c5aa2e32b681654dbf510ee4a5e85c5a7968a9a8d3c329cf78108542381d2d2d"
+  },
+  {
+   "id": "terror-ambiente-oscuro-05",
+   "titulo": "Ambiente oscuro 5",
+   "title": "Dark ambience 5",
+   "categoria": "terror",
+   "etiquetas": [
+    "ambience",
+    "ambiente",
+    "dark",
+    "oscuro"
+   ],
+   "duracion": 3.35,
+   "archivo": "terror-ambiente-oscuro-05.ogg",
+   "autor": "Ogrebane",
+   "pagina_origen": "https://opengameart.org/content/dark-ambiences",
+   "archivo_origen": "ambience-5.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "2a07090eb244e42445f7286dc68811bcb79d2f236825f770058b02669a11828f"
+  },
+  {
+   "id": "terror-fantasma-01",
+   "titulo": "Fantasma 1",
+   "title": "Ghost 1",
+   "categoria": "terror",
+   "etiquetas": [
+    "fantasma",
+    "ghost"
+   ],
+   "duracion": 2.81,
+   "archivo": "terror-fantasma-01.ogg",
+   "autor": "Ogrebane",
+   "pagina_origen": "https://opengameart.org/content/ghost",
+   "archivo_origen": "ghost.wav",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "d3d2db1f5cf0d00017c9415099bedd6cca878ef8782a751460d07ed14c2ab9d6"
+  },
+  {
+   "id": "terror-golpe-de-gong-01",
+   "titulo": "Golpe de gong 1",
+   "title": "Gong hit 1",
+   "categoria": "terror",
+   "etiquetas": [
+    "de",
+    "golpe",
+    "gong",
+    "hit"
+   ],
+   "duracion": 1.35,
+   "archivo": "terror-golpe-de-gong-01.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "gong_01.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "4780a38e91688b59899b3679cf3534b4b75654b45a177af9d9fb681c447f7f9a"
+  },
+  {
+   "id": "terror-golpe-de-gong-02",
+   "titulo": "Golpe de gong 2",
+   "title": "Gong hit 2",
+   "categoria": "terror",
+   "etiquetas": [
+    "de",
+    "golpe",
+    "gong",
+    "hit"
+   ],
+   "duracion": 0.89,
+   "archivo": "terror-golpe-de-gong-02.ogg",
+   "autor": "rubberduck",
+   "pagina_origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo_origen": "gong_02.ogg",
+   "licencia": "CC0-1.0",
+   "comprobada": "2026-11-30",
+   "sha256_original": "eb53bd74d92ed2422568ed5770615b177b0a4d281f55959e6aa263d756412524"
+  }
+ ]
+}

@@ -1,3 +1,5 @@
-# FilmmakingUI — web
+# FilmmakingUI — espejo de descargas
 
-Sitio estático de https://filmmakingui.com servido con GitHub Pages (sin proxy de Cloudflare). Se genera con `tools/espejo_web.py --principal` en el repositorio de la app; no edites aquí a mano.
+Copia estática de https://filmmakingui.com (landing y descarga) para cuando la web principal no carga. Los instaladores están en [Releases](../../releases) con el mismo SHA-256 que en la web principal (ver `latest.json`).
+
+Se genera con `tools/espejo_web.py` en el repositorio de la app; no edites aquí a mano.

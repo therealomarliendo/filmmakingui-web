@@ -314,6 +314,7 @@ const TutorialIA = (() => {
       $(s).addEventListener("change", async () => {
         try { await guardar({ repintar: ["#ti-voz-modelo", "#ti-personaje"].includes(s) }); estimar(); } catch (err) { msg(err.message, true); }
       }));
+    Voz.selector($("#ti-voz-modelo"), $("#ti-voz"), { actual: actual.voz });
     Voz.muestraEn($("#ti-voz-modelo"), $("#ti-voz"), { idioma: actual.idioma });
     raiz.querySelectorAll(".ex-escena textarea, .ex-escena select, .ex-escena input").forEach((c) =>
       c.addEventListener("change", async () => { try { await guardar({ repintar: true }); } catch (err) { msg(err.message, true); } }));

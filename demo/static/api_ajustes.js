@@ -40,11 +40,12 @@
       }
       const filas = e.tokens.map((tk) => `<tr class="${caducado(tk) ? "api-caducado" : ""}">
           <td><strong>${esc(tk.nombre)}</strong><br><code class="api-id">fui_${esc(tk.id)}_…</code></td>
-          <td>${esc(tk.alcance === "gasto" ? I18N.t("ajustes.api.alcance_gasto") : I18N.t("ajustes.api.alcance_lectura"))}${tk.borrar_vacios ? `<br><small>${I18N.t("ajustes.api.puede_borrar")}</small>` : ""}</td>
+          <td>${esc(tk.alcance === "gasto" ? I18N.t("ajustes.api.alcance_gasto") : I18N.t("ajustes.api.alcance_lectura"))}${tk.borrar_vacios ? `<br><small>${I18N.t("ajustes.api.puede_borrar")}</small>` : ""}${tk.galeria_gestionar ? `<br><small>${I18N.t("ajustes.api.gestiona_galeria")}</small>` : ""}</td>
           <td>${tk.alcance === "gasto" ? `${usd(tk.gastado_hoy)} / ${usd(tk.tope_diario)}` : "—"}</td>
           <td>${esc(fecha(tk.ultimo_uso) || I18N.t("ajustes.api.nunca"))}</td>
           <td>${caducado(tk) ? `<strong>${I18N.t("ajustes.api.caducado")}</strong><br><small>${esc(fecha(tk.caduca))}</small>` : esc(fecha(tk.caduca) || I18N.t("ajustes.api.sin_caducidad"))}</td>
-          <td><button type="button" class="mini-btn btn-peligro" data-api-revocar="${esc(tk.id)}">${I18N.t("ajustes.api.revocar")}</button></td></tr>`).join("");
+          <td><div class="api-acciones"><button type="button" class="mini-btn" data-api-editar="${esc(tk.id)}">${I18N.t("ajustes.api.editar")}</button>
+            <button type="button" class="mini-btn btn-peligro" data-api-revocar="${esc(tk.id)}">${I18N.t("ajustes.api.revocar")}</button></div></td></tr>`).join("");
       return `<div class="api-tabla-caja"><table class="api-tabla"><thead><tr><th>${I18N.t("ajustes.api.col_nombre")}</th><th>${I18N.t("ajustes.api.col_alcance")}</th><th>${I18N.t("ajustes.api.col_hoy")}</th>
           <th>${I18N.t("ajustes.api.col_ultimo_uso")}</th><th>${I18N.t("ajustes.api.col_caduca")}</th><th></th></tr></thead><tbody>${filas}</tbody></table></div>`;
     };
@@ -58,16 +59,48 @@
           ${tabla()}
           <div class="api-enlaces">
             <button type="button" class="api-enlace" id="api-abrir-asistente">${I18N.t("ajustes.api.conectar_n8n")}</button>
+            <button type="button" class="api-enlace" id="api-abrir-claude">${I18N.t("ajustes.api.claude_boton")}</button>
             <button type="button" class="api-enlace" id="api-abrir-avanzado">${I18N.t("ajustes.api.avanzado")}</button>
           </div>
           <p class="estado-linea" id="api-estado" role="status"></p>
+          <div id="api-remoto" class="api-remoto"></div>
         </div>`;
+      pintarRemoto();
       document.getElementById("api-activo")?.addEventListener("change", (ev) => aplicar({ activo: ev.target.checked }));
       cont.querySelectorAll("[data-api-nuevo]").forEach((b) => b.addEventListener("click", modalCrear));
       cont.querySelectorAll("[data-api-revocar]").forEach((b) => b.addEventListener("click", () => modalRevocar(b.dataset.apiRevocar)));
+      cont.querySelectorAll("[data-api-editar]").forEach((b) => b.addEventListener("click", () => modalEditar(b.dataset.apiEditar)));
       document.getElementById("api-abrir-asistente")?.addEventListener("click", modalAsistente);
       document.getElementById("api-abrir-avanzado")?.addEventListener("click", modalAvanzado);
+      document.getElementById("api-abrir-claude")?.addEventListener("click", modalClaude);
     };
+
+    // ── «Acceso remoto» (Tailscale): una vía que no pasa por Cloudflare ──
+    async function pintarRemoto(cuerpo = null) {
+      let d, fallo = "";
+      try { d = await pedir("/api/ajustes/acceso-remoto", cuerpo ? "POST" : "GET", cuerpo); }
+      catch (err) {
+        if (!cuerpo) return;
+        fallo = err.message;
+        try { d = await pedir("/api/ajustes/acceso-remoto"); } catch (e2) { return; }
+      }
+      const caja = document.getElementById("api-remoto");
+      if (!caja) return;
+      const motivo = fallo || (!d.instalado ? I18N.t("ajustes.api.remoto_sin_instalar") : !d.ip ? I18N.t("ajustes.api.remoto_sin_sesion")
+        : d.activo && !d.escuchando ? I18N.t(d.motivo === "puerto_ocupado" ? "ajustes.api.remoto_puerto_ocupado" : "ajustes.api.remoto_abriendo") : "");
+      caja.innerHTML = `<h4>${I18N.t("ajustes.api.remoto_titulo")}</h4>
+        <p class="nota-campo">${I18N.t("ajustes.api.remoto_nota")}</p>
+        <label class="check-linea"><input type="checkbox" id="api-remoto-activo" ${d.activo ? "checked" : ""}><strong>${I18N.t("ajustes.api.remoto_activar")}</strong></label>
+        ${d.url ? `<p><code id="api-remoto-url">${esc(d.url)}</code> <button type="button" class="mini-btn" id="api-remoto-copiar">${I18N.t("ajustes.api.copiar")}</button></p>
+        ${d.url_api ? `<p class="nota-campo">${I18N.t("ajustes.api.remoto_url_api")} <code>${esc(d.url_api)}</code></p>` : ""}
+        <p class="aviso-campo">${I18N.t("ajustes.api.remoto_aviso")}</p>` : ""}
+        <p class="estado-linea ${fallo ? "json-error" : ""}" role="status">${esc(motivo)}</p>`;
+      caja.querySelector("#api-remoto-activo").addEventListener("change", (ev) => pintarRemoto({ activo: ev.target.checked }));
+      caja.querySelector("#api-remoto-copiar")?.addEventListener("click", async (ev) => {
+        try { await navigator.clipboard.writeText(d.url); ev.target.textContent = I18N.t("ajustes.api.copiado"); }
+        catch (err) { getSelection().selectAllChildren(caja.querySelector("#api-remoto-url")); }
+      });
+    }
 
     const aplicar = async (cuerpo, texto, id) => {
       try { e = await pedir("/api/ajustes/api", "POST", cuerpo); pintar(); if (texto) estado(texto, false, id); return true; }
@@ -115,6 +148,8 @@
         <label class="mt-campo hidden" id="api-nuevo-fecha-caja"><span>${I18N.t("ajustes.api.cad_fecha_etq")}</span><input type="date" id="api-nuevo-fecha" min="${manana}"></label>
         <label class="check-linea"><input type="checkbox" id="api-nuevo-borrar"><strong>${I18N.t("ajustes.api.borrar_vacios")}</strong></label>
         <p class="nota-campo">${I18N.t("ajustes.api.borrar_vacios_nota")}</p>
+        <label class="check-linea"><input type="checkbox" id="api-nuevo-galeria"><strong>${I18N.t("ajustes.api.galeria_gestionar")}</strong></label>
+        <p class="nota-campo">${I18N.t("ajustes.api.galeria_gestionar_nota")}</p>
         <details><summary>${I18N.t("ajustes.api.ips")}</summary><input type="text" id="api-nuevo-ips" placeholder="10.0.0.0/8, 203.0.113.5"></details>
         <p class="estado-linea" id="api-modal-estado" role="status"></p>
         <div class="modal-acciones"><button type="button" class="mini-btn" data-cancelar>${I18N.t("ajustes.api.cancelar")}</button>
@@ -134,7 +169,7 @@
         if (caduca === "fecha" && !($("api-nuevo-fecha").value >= manana)) return estado(I18N.t("ajustes.api.pon_fecha"), true, "api-modal-estado");
         const cuerpo = { nombre, alcance: $("api-nuevo-gasta").checked ? "gasto" : "lectura", tope_diario: Number($("api-nuevo-tope").value || 0),
           caduca_dias: caduca && caduca !== "fecha" ? Number(caduca) : null, caduca_fecha: caduca === "fecha" ? $("api-nuevo-fecha").value : null,
-          borrar_vacios: $("api-nuevo-borrar").checked, ips: $("api-nuevo-ips").value.split(/[\s,;]+/).filter(Boolean) };
+          borrar_vacios: $("api-nuevo-borrar").checked, galeria_gestionar: $("api-nuevo-galeria").checked, ips: $("api-nuevo-ips").value.split(/[\s,;]+/).filter(Boolean) };
         ev.target.disabled = true;
         try {
           const r = await pedir("/api/ajustes/api/tokens", "POST", cuerpo);
@@ -145,6 +180,69 @@
         } catch (err) { ev.target.disabled = false; estado(err.message, true, "api-modal-estado"); }
       });
       $("api-nuevo-nombre").focus({ preventScroll: true });
+    }
+
+    // ── «Editar»: nombre, gasto, tope y caducidad de un token que ya existe. Su valor ni cambia ni se enseña ──
+    function modalEditar(id) {
+      const tk = e.tokens.find((x) => x.id === id);
+      if (!tk) return;
+      const manana = new Date(Date.now() + 86400000).toISOString().slice(0, 10);
+      const dia = tk.caduca ? tk.caduca.slice(0, 10) : "";                       // se guarda en hora de Madrid: el día es el del texto
+      const gasta = tk.alcance === "gasto";
+      const modal = Modal.crear({ titulo: I18N.t("ajustes.api.editar_titulo", { nombre: tk.nombre }), id: "api-modal-editar", estrecho: true, html: `<div class="api-modal">
+        <p class="nota-campo">${I18N.t("ajustes.api.editar_nota")}</p>
+        ${caducado(tk) ? `<p class="aviso-campo">${I18N.t("ajustes.api.editar_caducado")}</p>` : ""}
+        <label class="mt-campo"><span>${I18N.t("ajustes.api.nombre")}</span><input type="text" id="api-editar-nombre" maxlength="60"></label>
+        <label class="check-linea"><input type="checkbox" id="api-editar-gasta" ${gasta ? "checked" : ""}><strong>${I18N.t("ajustes.api.puede_gastar")}</strong></label>
+        <p class="nota-campo${gasta && !e.permitir_gasto ? "" : " hidden"}" id="api-editar-recuerda">${I18N.t("ajustes.api.recuerda_gasto")}</p>
+        <label class="mt-campo"><span>${I18N.t("ajustes.api.tope_diario")}</span><input type="number" id="api-editar-tope" min="0" max="10000" step="0.5" ${gasta ? "" : "disabled"}></label>
+        <label class="mt-campo"><span>${I18N.t("ajustes.api.caducidad")}</span><select id="api-editar-caduca">
+          <option value="">${I18N.t("ajustes.api.cad_nunca")}</option><option value="fecha" ${dia ? "selected" : ""}>${I18N.t("ajustes.api.cad_fecha")}</option></select></label>
+        <label class="mt-campo${dia ? "" : " hidden"}" id="api-editar-fecha-caja"><span>${I18N.t("ajustes.api.cad_fecha_etq")}</span><input type="date" id="api-editar-fecha"></label>
+        <label class="check-linea"><input type="checkbox" id="api-editar-galeria" ${tk.galeria_gestionar ? "checked" : ""}><strong>${I18N.t("ajustes.api.galeria_gestionar")}</strong></label>
+        <p class="nota-campo">${I18N.t("ajustes.api.galeria_gestionar_nota")}</p>
+        <p class="estado-linea" id="api-modal-estado" role="status"></p>
+        <div class="modal-acciones"><button type="button" class="mini-btn" data-cancelar>${I18N.t("ajustes.api.cancelar")}</button>
+          <button type="button" class="btn-primary" id="api-editar-guardar">${I18N.t("ajustes.api.guardar_cambios")}</button></div></div>` });
+      const caja = modal.panel.querySelector(".api-modal");
+      const $ = (x) => caja.querySelector(`#${x}`);
+      $("api-editar-nombre").value = tk.nombre;
+      $("api-editar-tope").value = tk.tope_diario;
+      $("api-editar-fecha").value = dia;
+      $("api-editar-gasta").addEventListener("change", (ev) => {
+        $("api-editar-tope").disabled = !ev.target.checked;
+        $("api-editar-recuerda").classList.toggle("hidden", !ev.target.checked || e.permitir_gasto);
+      });
+      $("api-editar-caduca").addEventListener("change", (ev) => $("api-editar-fecha-caja").classList.toggle("hidden", ev.target.value !== "fecha"));
+      caja.addEventListener("input", () => estado("", false, "api-modal-estado"));     // el aviso se va al corregir
+      caja.querySelector("[data-cancelar]").addEventListener("click", () => modal.cerrar("cancelar"));
+      $("api-editar-guardar").addEventListener("click", async (ev) => {
+        const nombre = $("api-editar-nombre").value.trim();
+        if (!nombre) return estado(I18N.t("ajustes.api.pon_nombre"), true, "api-modal-estado");
+        const cuerpo = {};                                                       // solo lo que cambia
+        if (nombre !== tk.nombre) cuerpo.nombre = nombre;
+        const puede = $("api-editar-gasta").checked;
+        if (puede !== gasta) cuerpo.alcance = puede ? "gasto" : "lectura";
+        if ($("api-editar-galeria").checked !== !!tk.galeria_gestionar) cuerpo.galeria_gestionar = $("api-editar-galeria").checked;
+        if (puede) {
+          const texto = $("api-editar-tope").value.trim(), tope = Number(texto);
+          if (!texto || !(tope >= 0 && tope <= 10000)) return estado(I18N.t("ajustes.api.pon_tope"), true, "api-modal-estado");
+          if (tope !== Number(tk.tope_diario)) cuerpo.tope_diario = tope;
+        }
+        if ($("api-editar-caduca").value === "fecha") {
+          const nueva = $("api-editar-fecha").value;
+          if (nueva !== dia) {
+            if (!(nueva >= manana)) return estado(I18N.t("ajustes.api.pon_fecha"), true, "api-modal-estado");
+            cuerpo.caduca_fecha = nueva;
+          }
+        } else if (tk.caduca) cuerpo.sin_caducidad = true;
+        ev.target.disabled = true;
+        try {
+          e = await pedir(`/api/ajustes/api/tokens/${encodeURIComponent(id)}`, "PATCH", cuerpo);
+          modal.cerrar("listo"); pintar(); estado(I18N.t("ajustes.api.guardado"));
+        } catch (err) { ev.target.disabled = false; estado(err.message, true, "api-modal-estado"); }
+      });
+      $("api-editar-nombre").focus({ preventScroll: true });
     }
 
     function modalRevocar(id) {
@@ -159,6 +257,49 @@
         try { e = await pedir(`/api/ajustes/api/tokens/${encodeURIComponent(id)}`, "DELETE"); modal.cerrar("listo"); pintar(); estado(I18N.t("ajustes.api.revocado")); }
         catch (err) { ev.target.disabled = false; estado(err.message, true, "api-modal-estado"); }
       });
+    }
+
+    // ── Conector de Claude (1.35.1) ──
+    async function modalClaude() {
+      const modal = Modal.crear({ titulo: I18N.t("ajustes.api.claude_titulo"), id: "api-modal-claude", html: `<div class="api-modal"></div>` });
+      const caja = modal.panel.querySelector(".api-modal");
+      const usd = (n) => `$${Number(n || 0).toFixed(2)}`;
+      let c;
+      const llamar = async (url, metodo = "GET", cuerpo) => {
+        const r = await fetch(url, { method: metodo, headers: { "Content-Type": "application/json" }, body: cuerpo ? JSON.stringify(cuerpo) : undefined });
+        const d = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(d.detail || r.status);
+        return d;
+      };
+      const dibujar = () => {
+        const tk = c.token_claude;
+        caja.innerHTML = `<p>${I18N.t("ajustes.api.claude_intro")}</p>
+          <label class="check-linea"><input type="checkbox" id="cl-activo" ${c.activo ? "checked" : ""}><strong>${I18N.t("ajustes.api.claude_activar")}</strong></label>
+          <label class="mt-campo"><span>${I18N.t("ajustes.api.claude_url")}</span><div class="fila-botones"><input type="text" id="cl-url" value="${esc(c.url)}" readonly>
+            <button type="button" class="mini-btn" id="cl-copiar">${I18N.t("ajustes.api.claude_copiar")}</button></div></label>
+          <h4>${I18N.t("ajustes.api.claude_token")}</h4>
+          <p class="nota-campo">${tk ? I18N.t("ajustes.api.claude_token_ok", { alcance: esc(tk.alcance), tope: usd(tk.tope_diario), hoy: usd(tk.gastado_hoy) }) : I18N.t("ajustes.api.claude_token_no")}</p>
+          ${tk ? "" : `<button type="button" class="mini-btn" id="cl-crear">${I18N.t("ajustes.api.claude_crear_token", { tope: usd(c.tope_sugerido) })}</button>`}
+          ${c.gasto_api_permitido ? "" : `<p class="nota-campo">${I18N.t("ajustes.api.claude_gasto_off")}</p>`}
+          <p class="nota-campo">${I18N.t("ajustes.api.claude_reglas", { tope: usd(c.tope_comparacion) })}</p>
+          <h4>${I18N.t("ajustes.api.claude_conexiones")}</h4>
+          ${c.conexiones.length ? c.conexiones.map((x) => `<div class="fila-botones"><span>${esc(x.token)} · ${x.ultimo_uso ? I18N.t("ajustes.api.claude_ultimo_uso", { cuando: esc(x.ultimo_uso.replace("T", " ")) }) : I18N.t("ajustes.api.claude_nunca")}</span>
+            <button type="button" class="mini-btn btn-peligro" data-quitar="${esc(x.id)}">${I18N.t("ajustes.api.claude_quitar")}</button></div>`).join("") : `<p class="nota-campo">${I18N.t("ajustes.api.claude_sin_conexiones")}</p>`}
+          <div class="fila-botones"><button type="button" class="mini-btn" id="cl-enlaces">${I18N.t("ajustes.api.claude_revocar_enlaces")}</button></div>
+          <details><summary>${I18N.t("ajustes.api.claude_guia")}</summary><ol><li>${I18N.t("ajustes.api.claude_paso1")}</li><li>${I18N.t("ajustes.api.claude_paso2")}</li>
+            <li>${I18N.t("ajustes.api.claude_paso3")}</li><li>${I18N.t("ajustes.api.claude_paso4")}</li><li>${I18N.t("ajustes.api.claude_paso5")}</li></ol></details>
+          <p class="estado-linea" id="cl-estado" role="status"></p>`;
+        const dice = (txt) => { caja.querySelector("#cl-estado").textContent = txt; };
+        const accion = (fn) => async (ev) => { try { c = await fn(ev); dibujar(); } catch (err) { dice(I18N.t("ajustes.api.claude_error", { message: err.message })); } };
+        caja.querySelector("#cl-activo").addEventListener("change", accion((ev) => llamar("/api/ajustes/conector-claude", "POST", { activo: ev.target.checked })));
+        caja.querySelector("#cl-crear")?.addEventListener("click", accion(() => llamar("/api/ajustes/conector-claude/token", "POST")));
+        caja.querySelector("#cl-enlaces").addEventListener("click", accion(() => llamar("/api/ajustes/conector-claude/revocar-enlaces", "POST")));
+        caja.querySelectorAll("[data-quitar]").forEach((b) => b.addEventListener("click", accion(() => llamar(`/api/ajustes/conector-claude/conexiones/${encodeURIComponent(b.dataset.quitar)}`, "DELETE"))));
+        caja.querySelector("#cl-copiar").addEventListener("click", async () => {
+          try { await navigator.clipboard.writeText(c.url); dice(I18N.t("ajustes.api.claude_copiado")); } catch (err) { caja.querySelector("#cl-url").select(); }
+        });
+      };
+      try { c = await llamar("/api/ajustes/conector-claude"); dibujar(); } catch (err) { caja.textContent = I18N.t("ajustes.api.claude_error", { message: err.message }); }
     }
 
     // ── «Conectar n8n en 3 pasos» ──

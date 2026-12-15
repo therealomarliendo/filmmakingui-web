@@ -502,7 +502,7 @@ const Lipsync = (() => {
       if (boton) boton.disabled = true;
       const e = await api(`/api/proyectos/${encodeURIComponent(proyecto)}/animar-audio/estimar`, json("POST", {}));
       if (!e.n) { if (prog) prog.textContent = I18N.t("lipsync.ningun_plano_con_audio"); return; }
-      const ok = await confirmarGasto(I18N.t("lipsync.confirmar_planos", { n: e.n, total: usd(e.coste_total) }), e.coste_total);
+      const ok = await confirmarGasto(I18N.t("lipsync.confirmar_planos", { n: e.n, total: usd(e.coste_total) }), e.coste_total, null, { lote: e.n });
       if (!ok) return;
       if (prog) prog.textContent = I18N.t("lipsync.generando");
       const r = await api(`/api/proyectos/${encodeURIComponent(proyecto)}/animar-audio`, json("POST", {}));

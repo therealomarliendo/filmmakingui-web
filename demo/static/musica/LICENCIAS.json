@@ -1,0 +1,1251 @@
+{
+ "aviso": "Solo se incluyen pistas que su fuente declara CC0 1.0 (dominio público, uso comercial sin atribución). Quien añada pistas debe comprobar la licencia en la fuente y anotarla aquí.",
+ "licencia_general": "CC0 1.0 (dominio público)",
+ "fuente_general": "FreePD.com",
+ "verificacion": "FreePD: declaración de https://freepd.com/legal.php (copia de Internet Archive del 2019-03-31) y página de categoría de cada pista. Komiku y Loyalty Freak Music: CC0 1.0 declarado en Internet Archive / Free Music Archive (comprobado el 5-dic-2026).",
+ "pistas": {
+  "heroic-adventure": {
+   "titulo": "Heroic Adventure",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Heroic%20Adventure.mp3",
+   "etiquetas": [
+    "epico"
+   ],
+   "sha256_original": "41355a9625e8ee15d678c1c8c512636b6610a750f61b79820b53286a0dc3836a"
+  },
+  "lonely-mountain": {
+   "titulo": "Lonely Mountain",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Lonely%20Mountain.mp3",
+   "etiquetas": [
+    "epico"
+   ],
+   "sha256_original": "244917570f96506dd103bb34ab3b26c01ac007f1ba5b04f38e7c2493b41d060b"
+  },
+  "behind-enemy-lines": {
+   "titulo": "Behind Enemy Lines",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Behind%20Enemy%20Lines.mp3",
+   "etiquetas": [
+    "epico",
+    "tenso"
+   ],
+   "sha256_original": "2dbfbfd7f66f5f3748bde860235eaf18e386eeb2323f7edb23f30bd978f266e5"
+  },
+  "cornfield-chase": {
+   "titulo": "Cornfield Chase",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Cornfield%20Chase.mp3",
+   "etiquetas": [
+    "epico",
+    "tenso"
+   ],
+   "sha256_original": "0feeb056136489cfc4b66aedd544f6c86e8d8281a8a1a3523570c3f506d72bdb"
+  },
+  "guerilla-tactics": {
+   "titulo": "Guerilla Tactics",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/scoring.php",
+   "archivo_origen": "https://freepd.com/music/Guerilla%20Tactics.mp3",
+   "etiquetas": [
+    "tenso"
+   ],
+   "sha256_original": "12b42daa4f1f8ca71947bd0d71e3382e3cea8ac29bd6ca291f5b313ada37e8a8"
+  },
+  "ice-and-snow": {
+   "titulo": "Ice and Snow",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/scoring.php",
+   "archivo_origen": "https://freepd.com/music/Ice%20and%20Snow.mp3",
+   "etiquetas": [
+    "corporativo"
+   ],
+   "sha256_original": "61e8c88cff9d24eb03ffa8ab55adfefcaaf3f4e2dabf3dec6816d315f49aa99a"
+  },
+  "champ-de-tournesol": {
+   "titulo": "Champ de tournesol",
+   "autor": "Komiku",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freemusicarchive.org/music/Komiku/Its_time_for_adventure_/Komiku_-_Its_time_for_adventure_-_03_Champ_de_tournesol/",
+   "archivo_origen": "https://freepd.com/music/Champ%20de%20tournesol.mp3",
+   "comprobacion": "https://archive.org/details/Komikuitstimeforadventure",
+   "etiquetas": [
+    "romantico"
+   ],
+   "sha256_original": "999bd6b98ffd4a74d6ad1ea1c068886c7e37f76210c202ab79ed52ce2d768fc8"
+  },
+  "la-citadelle": {
+   "titulo": "La Citadelle",
+   "autor": "Komiku",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freemusicarchive.org/music/Komiku/Its_time_for_adventure_/Komiku_-_Its_time_for_adventure_-_05_La_Citadelle/",
+   "archivo_origen": "https://freepd.com/music/La%20Citadelle.mp3",
+   "comprobacion": "https://archive.org/details/Komikuitstimeforadventure",
+   "etiquetas": [
+    "romantico"
+   ],
+   "sha256_original": "20e8c0245d5205af455d0b32c05e2a5402a35ab165c0d4ee3cd3b177d34446f6"
+  },
+  "advertising": {
+   "titulo": "Advertising",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/upbeat.php",
+   "archivo_origen": "https://freepd.com/music/Advertising.mp3",
+   "etiquetas": [
+    "alegre",
+    "corporativo"
+   ],
+   "sha256_original": "6f0d4433cf788304d60add551cc460dd877865e6d84a2ab3fa7d15ba3f55d6ce"
+  },
+  "lovely-piano-song": {
+   "titulo": "Lovely Piano Song",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/romantic.php",
+   "archivo_origen": "https://freepd.com/music/Lovely%20Piano%20Song.mp3",
+   "etiquetas": [
+    "romantico"
+   ],
+   "sha256_original": "4c8e8fbda8f2e6cbfa22db6689faa4eb0fd1bb7f3163ade72aff37fdd0fb9388"
+  },
+  "hopeful": {
+   "titulo": "Hopeful",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Hopeful.mp3",
+   "etiquetas": [
+    "alegre"
+   ],
+   "sha256_original": "cbd585a3c26795a994495864d0e297222f9c679457a3baea7d322017973d99d9"
+  },
+  "llama-in-pajama": {
+   "titulo": "Llama in Pajama",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Llama%20in%20Pajama.mp3",
+   "etiquetas": [
+    "alegre"
+   ],
+   "sha256_original": "3016ae15b98ea952cd0ccc1bd42c9596d4e78968fed8dc96c6ee6d375c1ed988"
+  },
+  "go-on-without-me": {
+   "titulo": "Go On Without Me",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Go On Without Me.mp3",
+   "etiquetas": [
+    "epico"
+   ],
+   "sha256_original": "5101fa0a410cff668fc036f021b12c2175f3bc695c61dd04088a340b9f62373f"
+  },
+  "assassin": {
+   "titulo": "Assassin",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Assassin.mp3",
+   "etiquetas": [
+    "epico",
+    "tenso"
+   ],
+   "sha256_original": "16239de4d19085d4e82bf4384599b429ed253006a4561ad90914c7f5a6c64aa9"
+  },
+  "honor-bound": {
+   "titulo": "Honor Bound",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Honor Bound.mp3",
+   "etiquetas": [
+    "epico",
+    "tenso"
+   ],
+   "sha256_original": "d9d592d5bc2b1bb7e69aededa2364b7f5cf108daa58099bd320755bcc1861ebc"
+  },
+  "epic-boss-battle": {
+   "titulo": "Epic Boss Battle",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Epic Boss Battle.mp3",
+   "etiquetas": [
+    "epico",
+    "tenso"
+   ],
+   "sha256_original": "9ea1753ae8bdf665e2b7011c9dd115bf764146d75004301a08a5efc7e6d7eaa7"
+  },
+  "kings-trailer": {
+   "titulo": "Kings Trailer",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Kings Trailer.mp3",
+   "etiquetas": [
+    "corporativo"
+   ],
+   "sha256_original": "872747c75bd9dcb12134e7d6b4870238eb72c5557753a77232ee22fa1d2fd21a"
+  },
+  "epic-blockbuster-2": {
+   "titulo": "Epic Blockbuster 2",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Epic Blockbuster 2.mp3",
+   "etiquetas": [
+    "epico"
+   ],
+   "sha256_original": "092be72a6750f66979bea319a2d5b39731238da9e5e4118b70f2a00ae5e04fb7"
+  },
+  "night-attack": {
+   "titulo": "Night Attack",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Night Attack.mp3",
+   "etiquetas": [
+    "epico",
+    "tenso"
+   ],
+   "sha256_original": "aa52288cee980cbc8da8ffc087de6f92499a5a4130db6feab3f83d774501784c"
+  },
+  "big-eyes": {
+   "titulo": "Big Eyes",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Big Eyes.mp3",
+   "etiquetas": [
+    "epico"
+   ],
+   "sha256_original": "393113f66996904b617f9f2aa38010a63902fa7d7e11006118cc6b2058f554a7"
+  },
+  "video-game-blockbuster": {
+   "titulo": "Video Game Blockbuster",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Video Game Blockbuster.mp3",
+   "etiquetas": [
+    "epico"
+   ],
+   "sha256_original": "c2f2e5010c6b62547c3b7eb9de14b58cb68b40fe036b8e6712a45a6a574c7262"
+  },
+  "black-knight": {
+   "titulo": "Black Knight",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Black Knight.mp3",
+   "etiquetas": [
+    "epico"
+   ],
+   "sha256_original": "53aba6ce3c06462a9eb14906d9f5e6516b4ff9edb8ee2ac0f6e8495fa65f224d"
+  },
+  "rulers-of-our-lands": {
+   "titulo": "Rulers of Our Lands",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Rulers of Our Lands.mp3",
+   "etiquetas": [
+    "epico"
+   ],
+   "sha256_original": "f235254a60bf99b6b090de3e360de308edb38df2f441f0c112884f6f59ddf17f"
+  },
+  "hit-n-smash": {
+   "titulo": "Hit n Smash",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Hit n Smash.mp3",
+   "etiquetas": [
+    "epico"
+   ],
+   "sha256_original": "222b2220958c1525d6c85ec12b7ce13380a4f432dd3cf48eaefa7a44d8006756"
+  },
+  "emotional-blockbuster-2": {
+   "titulo": "Emotional Blockbuster 2",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Emotional Blockbuster 2.mp3",
+   "etiquetas": [
+    "corporativo"
+   ],
+   "sha256_original": "c852ba17efb6ea4967b60b533fac93770362c369ca9811c50f146cf855350f0d"
+  },
+  "mothership": {
+   "titulo": "Mothership",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Mothership.mp3",
+   "etiquetas": [
+    "epico"
+   ],
+   "sha256_original": "424aa27f60cc1bfc8e4fba1079402e2544233f16cde2a668a5879e5ee16947fd"
+  },
+  "release-the-hybrids": {
+   "titulo": "Release the Hybrids",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Release the Hybrids.mp3",
+   "etiquetas": [
+    "epico",
+    "tenso"
+   ],
+   "sha256_original": "5bb3ef1893dfffb9bc2085bde5fddf6acea93aa75a6530df57e011ce852bb0d1"
+  },
+  "think-about-it": {
+   "titulo": "Think About It",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Think About It.mp3",
+   "etiquetas": [
+    "tenso"
+   ],
+   "sha256_original": "aa39a8b1e51221155332f42a5a915fde237a72fc10229e8aafda64df1855604f"
+  },
+  "battle-ready": {
+   "titulo": "Battle Ready",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/epic.php",
+   "archivo_origen": "https://freepd.com/music/Battle Ready.mp3",
+   "etiquetas": [
+    "epico",
+    "tenso"
+   ],
+   "sha256_original": "b836e4de121d86f04d9817907490888374648d21ee9ffb0bc2086a4c39306eb6"
+  },
+  "inventing-flight": {
+   "titulo": "Inventing Flight",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/upbeat.php",
+   "archivo_origen": "https://freepd.com/music/Inventing Flight.mp3",
+   "etiquetas": [
+    "epico"
+   ],
+   "sha256_original": "916e736efa3caed4ea8534e727670dbac41af0fb44f00fa667aebaab9b2b6407"
+  },
+  "ukulele-song": {
+   "titulo": "Ukulele Song",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/upbeat.php",
+   "archivo_origen": "https://freepd.com/music/Ukulele Song.mp3",
+   "etiquetas": [
+    "alegre",
+    "corporativo"
+   ],
+   "sha256_original": "ad54684b7dffd48dcc09c12a0093d375ea1edcaa418bad714d4f54b16a95c81d"
+  },
+  "from-page-to-practice": {
+   "titulo": "From Page to Practice",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/upbeat.php",
+   "archivo_origen": "https://freepd.com/music/From Page to Practice.mp3",
+   "etiquetas": [
+    "alegre",
+    "corporativo"
+   ],
+   "sha256_original": "dd20cb51c948a14e45d71b9a03b9d6afc48a4b7fd7b5020da623fbd86390b519"
+  },
+  "advertime": {
+   "titulo": "Advertime",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/upbeat.php",
+   "archivo_origen": "https://freepd.com/music/Advertime.mp3",
+   "etiquetas": [
+    "alegre",
+    "corporativo"
+   ],
+   "sha256_original": "6f0d4433cf788304d60add551cc460dd877865e6d84a2ab3fa7d15ba3f55d6ce"
+  },
+  "bar-brawl": {
+   "titulo": "Bar Brawl",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/upbeat.php",
+   "archivo_origen": "https://freepd.com/music/Bar Brawl.mp3",
+   "etiquetas": [
+    "alegre",
+    "corporativo"
+   ],
+   "sha256_original": "5da633e89e8dfd9d2b3ed58794050925dd56fd372354307e3de3ad5d0e5ed86c"
+  },
+  "happy-whistling-ukulele": {
+   "titulo": "Happy Whistling Ukulele",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/upbeat.php",
+   "archivo_origen": "https://freepd.com/music/Happy Whistling Ukulele.mp3",
+   "etiquetas": [
+    "alegre",
+    "corporativo"
+   ],
+   "sha256_original": "ed4059c8fba8673d657e85175ff54eaa32cef9e43f688f164bef585e6e65cf15"
+  },
+  "motions": {
+   "titulo": "Motions",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/upbeat.php",
+   "archivo_origen": "https://freepd.com/music/Motions.mp3",
+   "etiquetas": [
+    "tenso"
+   ],
+   "sha256_original": "af6380fde14f41dc4762a0a69c558bfd03a8a88c10cb5c8f578a6d0bcb4750be"
+  },
+  "and-just-like-that": {
+   "titulo": "And Just Like That",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/upbeat.php",
+   "archivo_origen": "https://freepd.com/music/And Just Like That.mp3",
+   "etiquetas": [
+    "alegre"
+   ],
+   "sha256_original": "75e6438a8d6d1dcb54dd42cc02f4944b484e73dac48502eb78514c438cada914"
+  },
+  "stereotype-news": {
+   "titulo": "Stereotype News",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/upbeat.php",
+   "archivo_origen": "https://freepd.com/music/Stereotype News.mp3",
+   "etiquetas": [
+    "alegre"
+   ],
+   "sha256_original": "be0c93c2c4d59ec054e8f214eae3ce9bca83005491943ce1f8bf0086f2764d9f"
+  },
+  "isolation-waltz": {
+   "titulo": "Isolation Waltz",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/romantic.php",
+   "archivo_origen": "https://freepd.com/music/Isolation Waltz.mp3",
+   "etiquetas": [
+    "romantico"
+   ],
+   "sha256_original": "4fb04327dfa8d98c142c4427a05516b525d38740a815f9230d07e9daf8211369"
+  },
+  "nostalgic-piano": {
+   "titulo": "Nostalgic Piano",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/romantic.php",
+   "archivo_origen": "https://freepd.com/music/Nostalgic Piano.mp3",
+   "etiquetas": [
+    "romantico"
+   ],
+   "sha256_original": "5d932737a07dc1f0fadc713d188a059964bc156371e1569f5a6267dc39547865"
+  },
+  "pond": {
+   "titulo": "Pond",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/romantic.php",
+   "archivo_origen": "https://freepd.com/music/Pond.mp3",
+   "etiquetas": [
+    "corporativo"
+   ],
+   "sha256_original": "68bf0d67ca7c3304bfecad346547dda5a5d95c7d2f5631d6e4e8bd3d3b87fb8c"
+  },
+  "romantic-inspiration": {
+   "titulo": "Romantic Inspiration",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/romantic.php",
+   "archivo_origen": "https://freepd.com/music/Romantic Inspiration.mp3",
+   "etiquetas": [
+    "corporativo"
+   ],
+   "sha256_original": "5d96bd468d1edde0370c2a1d18e9fc5f6b8f208668a772537b7f145ddff8c445"
+  },
+  "shining-stars": {
+   "titulo": "Shining Stars",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/romantic.php",
+   "archivo_origen": "https://freepd.com/music/Shining Stars.mp3",
+   "etiquetas": [
+    "tenso"
+   ],
+   "sha256_original": "751697ea7b30ae698b9dfcf2540d777e2acd01cf4480a98fa3366f246da24d38"
+  },
+  "take-the-ride": {
+   "titulo": "Take the Ride",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Take the Ride.mp3",
+   "etiquetas": [
+    "alegre"
+   ],
+   "sha256_original": "f33874ce6030f2b92f462c0072b029dd2a9509bb0c836d05bb52068202322740"
+  },
+  "alls-fair-in-love": {
+   "titulo": "Alls Fair In Love",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Alls Fair In Love.mp3",
+   "etiquetas": [
+    "romantico"
+   ],
+   "sha256_original": "8f8ff32f7b52535ae90336c410f0cd26c8190869cb6ef4382b5fddc9b29eff53"
+  },
+  "jungle-mission": {
+   "titulo": "Jungle Mission",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Jungle Mission.mp3",
+   "etiquetas": [
+    "alegre"
+   ],
+   "sha256_original": "241703a79c0313c2fd8e5c197a7f3c1baf6c241fde6d39b34498bd874f724b06"
+  },
+  "fright-night-twist": {
+   "titulo": "Fright Night Twist",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Fright Night Twist.mp3",
+   "etiquetas": [
+    "tenso"
+   ],
+   "sha256_original": "4031356b83cb5043f2614d39892acd8a14023f7e6694ba2cff5395fd9a298806"
+  },
+  "spring-chicken": {
+   "titulo": "Spring Chicken",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Spring Chicken.mp3",
+   "etiquetas": [
+    "corporativo"
+   ],
+   "sha256_original": "cb6e536674d7cade8631977cd7edc3c56940e3646f542502d3648756b65340e9"
+  },
+  "my-giant-bunny-friend": {
+   "titulo": "My Giant Bunny Friend",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/My Giant Bunny Friend.mp3",
+   "etiquetas": [
+    "alegre"
+   ],
+   "sha256_original": "696d1e335debd934813e8f4e8703d98ec456d1b87ded7ed630787e60c06c2a5e"
+  },
+  "managing-mischief": {
+   "titulo": "Managing Mischief",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Managing Mischief.mp3",
+   "etiquetas": [
+    "alegre"
+   ],
+   "sha256_original": "bd4edf542d4875e79de7aa70a2d64aaab84624b22c4bb60b311a2a8590a4fb0b"
+  },
+  "creepy-comedy": {
+   "titulo": "Creepy Comedy",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Creepy Comedy.mp3",
+   "etiquetas": [
+    "tenso"
+   ],
+   "sha256_original": "714962bcb45e9f6abc052055262145ad6a2c33adb270e2d1778f3a8c40476585"
+  },
+  "rush": {
+   "titulo": "Rush",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Rush.mp3",
+   "etiquetas": [
+    "tenso"
+   ],
+   "sha256_original": "060122428ce637a4ade01ba7b24178e7aff0bd97657ecb24aab2faf2c1ca4fc2"
+  },
+  "monsters-in-hotel": {
+   "titulo": "Monsters in Hotel",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Monsters in Hotel.mp3",
+   "etiquetas": [
+    "alegre"
+   ],
+   "sha256_original": "c9fdb877d6d3b89dbdf89dbfd9f946690b1991b76204058827ad934ca5c2a21a"
+  },
+  "barnville": {
+   "titulo": "Barnville",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/comedy.php",
+   "archivo_origen": "https://freepd.com/music/Barnville.mp3",
+   "etiquetas": [
+    "alegre"
+   ],
+   "sha256_original": "05fd91f109a158d87fb67ab9d66ae5d1a001fec84012197ca3b4be6ad2636f20"
+  },
+  "desert-conflict": {
+   "titulo": "Desert Conflict",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/world.php",
+   "archivo_origen": "https://freepd.com/music/Desert Conflict.mp3",
+   "etiquetas": [
+    "tenso"
+   ],
+   "sha256_original": "c8f0e9755b70d22518380ff0aebf7990bf112fb0f237b65dd041716f06fffb5a"
+  },
+  "aquatic-city-vanished": {
+   "titulo": "Aquatic City Vanished",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/world.php",
+   "archivo_origen": "https://freepd.com/music/Aquatic City Vanished.mp3",
+   "etiquetas": [
+    "corporativo"
+   ],
+   "sha256_original": "450ea7731fa05cbb1d992540ddf7248d88473dd327bee082a1f8fccbb416a6e4"
+  },
+  "action-strike": {
+   "titulo": "Action Strike",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/scoring.php",
+   "archivo_origen": "https://freepd.com/music/Action Strike.mp3",
+   "etiquetas": [
+    "tenso"
+   ],
+   "sha256_original": "0a2305ad157fc35feceb4c61ff6686f9a8fca504d6f30d883f837449a53d758e"
+  },
+  "desert-fox-underscore": {
+   "titulo": "Desert Fox Underscore",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/scoring.php",
+   "archivo_origen": "https://freepd.com/music/Desert Fox Underscore.mp3",
+   "etiquetas": [
+    "romantico"
+   ],
+   "sha256_original": "8fb3dfde65cc9686f736ac952a631ac8a88a70742fb9e86237465aae6bd50737"
+  },
+  "travelers-notebook": {
+   "titulo": "Travelers Notebook",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/scoring.php",
+   "archivo_origen": "https://freepd.com/music/Travelers Notebook.mp3",
+   "etiquetas": [
+    "epico"
+   ],
+   "sha256_original": "1435dc65a285242e5012ae9e853a9db2a5e303bfdec243cfe67340e67284b7b1"
+  },
+  "after-the-end": {
+   "titulo": "After the End",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/scoring.php",
+   "archivo_origen": "https://freepd.com/music/After the End.mp3",
+   "etiquetas": [
+    "romantico"
+   ],
+   "sha256_original": "d95744ce437bc1ef24892c6af7b3132290ed6e356cdb1511ca80284ca45e2ccb"
+  },
+  "dreams-of-vain": {
+   "titulo": "Dreams of Vain",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/scoring.php",
+   "archivo_origen": "https://freepd.com/music/Dreams of Vain.mp3",
+   "etiquetas": [
+    "romantico"
+   ],
+   "sha256_original": "9891b7815c32d914858ae21a8328cc782d0dcc6a5e8f8cd30cb6c95e0b6cf6c8"
+  },
+  "the-drama": {
+   "titulo": "The Drama",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/scoring.php",
+   "archivo_origen": "https://freepd.com/music/The Drama.mp3",
+   "etiquetas": [
+    "tenso",
+    "romantico"
+   ],
+   "sha256_original": "ea747a7c490ac82f4396eaf709ba5eba03c9cc2929f48ddabd974c56a851b26b"
+  },
+  "stunted-adventure": {
+   "titulo": "Stunted Adventure",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/scoring.php",
+   "archivo_origen": "https://freepd.com/music/Stunted Adventure.mp3",
+   "etiquetas": [
+    "romantico"
+   ],
+   "sha256_original": "d49752e0c86a2e7aa4a770fec41209f28f562180101647fe9fcd936036435593"
+  },
+  "planeteer-reaction": {
+   "titulo": "Planeteer Reaction",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Planeteer Reaction.mp3",
+   "etiquetas": [
+    "tenso"
+   ],
+   "sha256_original": "48ea5f463fea19eaa478ba12b88c41bca8a6fe22b3e2eb814a06e3f3a912cdbc"
+  },
+  "soundtrack-from-the-starcourt-mall": {
+   "titulo": "Soundtrack From the Starcourt Mall",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Soundtrack From the Starcourt Mall.mp3",
+   "etiquetas": [
+    "corporativo"
+   ],
+   "sha256_original": "9199da36aefbe7974a75ad22084768ec77c1a98e14ac14ce36f193ece668b867"
+  },
+  "the-celebrated-minuet-for-piano": {
+   "titulo": "The Celebrated Minuet for Piano",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/The Celebrated Minuet for Piano.mp3",
+   "etiquetas": [
+    "corporativo"
+   ],
+   "sha256_original": "88244d4b968f571260eb0d9cc6025c16232cf59dc60547858e6e601dccfe5eae"
+  },
+  "finally-see-the-light": {
+   "titulo": "Finally See The Light",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Finally See The Light.mp3",
+   "etiquetas": [
+    "corporativo"
+   ],
+   "sha256_original": "3e9faa496e470d449869fc934e3b4332c197f09bcee28577241aade42a0f15a4"
+  },
+  "drop-point": {
+   "titulo": "Drop Point",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Drop Point.mp3",
+   "etiquetas": [
+    "alegre"
+   ],
+   "sha256_original": "00082677a2ca637d3b415a2afee1a2bad145adaf6b37c44fbf323605c8d84482"
+  },
+  "trip-up-north": {
+   "titulo": "Trip Up North",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Trip Up North.mp3",
+   "etiquetas": [
+    "urbano"
+   ],
+   "sha256_original": "63236bb0ea47287aca97c98aeeeb8a0364fc83d341a50f375831a5fe31be89b1"
+  },
+  "i-guess-what-i-m-trying-to-say": {
+   "titulo": "I Guess What I'm Trying to Say",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/I Guess What I'm Trying to Say.mp3",
+   "etiquetas": [
+    "tenso"
+   ],
+   "sha256_original": "f836a65f9d0c4a207faf9fb936e1fe5b85b2e58eecb9f55544bcdb473e7efec1"
+  },
+  "downtown-boogie": {
+   "titulo": "Downtown Boogie",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Downtown Boogie.mp3",
+   "etiquetas": [
+    "urbano"
+   ],
+   "sha256_original": "fac095f68050e9f9325269b06f261f85441209e2f5742e3fc2234115bb9fdc00"
+  },
+  "gotta-keep-on-movin": {
+   "titulo": "Gotta Keep On Movin",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Gotta Keep On Movin.mp3",
+   "etiquetas": [
+    "alegre",
+    "urbano"
+   ],
+   "sha256_original": "0844e8cb7f10adcff4258eca87dd1aa7a1069617ff8397f0b3980a9d40e71e25"
+  },
+  "spec-ops": {
+   "titulo": "Spec Ops",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Spec Ops.mp3",
+   "etiquetas": [
+    "tenso"
+   ],
+   "sha256_original": "02e9ffe34f58edb2533315d58ee7242324279dd7aebd8bb736202d73e7691dd2"
+  },
+  "murder-on-the-bayou": {
+   "titulo": "Murder On The Bayou",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Murder On The Bayou.mp3",
+   "etiquetas": [
+    "tenso"
+   ],
+   "sha256_original": "dd29c3fb3160cbab3b4da661a9ecb84194bb8b231bed453bc319b95178eaa6fd"
+  },
+  "hold-on-a-sec": {
+   "titulo": "Hold on a Sec",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Hold on a Sec.mp3",
+   "etiquetas": [
+    "alegre",
+    "urbano"
+   ],
+   "sha256_original": "c87d50579aa12c8c2f44f0129bf8ec9cb4b5cc856a8afdf2620ef57bf96fc53c"
+  },
+  "neptunian-princess": {
+   "titulo": "Neptunian Princess",
+   "autor": "Bryan Teoh",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Neptunian Princess.mp3",
+   "etiquetas": [
+    "corporativo"
+   ],
+   "sha256_original": "f81ff8af1417ce13b5d06db0b1440c50b65a88b9f14d61fdf9012ec96ff423ce"
+  },
+  "brewing-potions": {
+   "titulo": "Brewing Potions",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/Brewing Potions.mp3",
+   "etiquetas": [
+    "corporativo"
+   ],
+   "sha256_original": "1b380a8c0fc4dfda25f410142004d84e5c9ff7095cc414854652b3be9aff0233"
+  },
+  "one-step-closer": {
+   "titulo": "One Step Closer",
+   "autor": "Rafael Krux",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://freepd.com/misc.php",
+   "archivo_origen": "https://freepd.com/music/One Step Closer.mp3",
+   "etiquetas": [
+    "corporativo"
+   ],
+   "sha256_original": "c8af8ad8c314a0e31364b6e9436f27ee6e7301d7171aa5cc64a7f90d384b9fe2"
+  },
+  "winter-s-chillwave": {
+   "titulo": "Winter's Chillwave",
+   "autor": "Loyalty Freak Music",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://archive.org/details/loyalty-freak-music-holiday-season-songs",
+   "archivo_origen": "https://archive.org/download/loyalty-freak-music-holiday-season-songs/Loyalty%20Freak%20Music%20-%20HOLIDAY%20SEASON%20SONGS%20%21%21%20-%2001%20Winter%27s%20Chillwave.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/single/destroy-capitalism-for-christmas",
+   "etiquetas": [
+    "navideno"
+   ],
+   "sha256_original": "c90e1c78442941a7d76f18fa6418a2f1e6b71a7931039571aa80b0e8f17a013c"
+  },
+  "hyper-jingle-bells": {
+   "titulo": "Hyper Jingle Bells",
+   "autor": "Loyalty Freak Music",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://archive.org/details/loyalty-freak-music-holiday-season-songs",
+   "archivo_origen": "https://archive.org/download/loyalty-freak-music-holiday-season-songs/Loyalty%20Freak%20Music%20-%20HOLIDAY%20SEASON%20SONGS%20%21%21%20-%2002%20Hyper%20Jingle%20Bells.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/single/destroy-capitalism-for-christmas",
+   "etiquetas": [
+    "navideno"
+   ],
+   "sha256_original": "3888cf0602aaa5ad8cca56a2a0fcd31b7fe65cdb1fc693d0b45fc7f35fbf77fd"
+  },
+  "snow-cakes-with-friends": {
+   "titulo": "Snow Cakes with friends",
+   "autor": "Loyalty Freak Music",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://archive.org/details/loyalty-freak-music-holiday-season-songs",
+   "archivo_origen": "https://archive.org/download/loyalty-freak-music-holiday-season-songs/Loyalty%20Freak%20Music%20-%20HOLIDAY%20SEASON%20SONGS%20%21%21%20-%2003%20Snow%20Cakes%20with%20friends.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/single/destroy-capitalism-for-christmas",
+   "etiquetas": [
+    "navideno"
+   ],
+   "sha256_original": "28498e6301aefbe539515a4770dafd7fc3f155e4df9be8a8c5e5114d052c264d"
+  },
+  "carol-of-the-internet": {
+   "titulo": "Carol of the Internet",
+   "autor": "Loyalty Freak Music",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://archive.org/details/loyalty-freak-music-holiday-season-songs",
+   "archivo_origen": "https://archive.org/download/loyalty-freak-music-holiday-season-songs/Loyalty%20Freak%20Music%20-%20HOLIDAY%20SEASON%20SONGS%20%21%21%20-%2004%20Carol%20of%20the%20Internet.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/single/destroy-capitalism-for-christmas",
+   "etiquetas": [
+    "navideno"
+   ],
+   "sha256_original": "6d187fca0ebaa26da2d9d272b91cc2e2fcebe365bad85b30de24682bb478a5b8"
+  },
+  "chill-of-cold": {
+   "titulo": "Chill of Cold",
+   "autor": "Loyalty Freak Music",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://archive.org/details/loyalty-freak-music-holiday-season-songs",
+   "archivo_origen": "https://archive.org/download/loyalty-freak-music-holiday-season-songs/Loyalty%20Freak%20Music%20-%20HOLIDAY%20SEASON%20SONGS%20%21%21%20-%2005%20Chill%20of%20Cold.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/single/destroy-capitalism-for-christmas",
+   "etiquetas": [
+    "navideno"
+   ],
+   "sha256_original": "d8692b7ad5fc52787fc0431b38f946062a83958067a1e314adf48ce962b8ad63"
+  },
+  "destroy-capitalism-for-christmas": {
+   "titulo": "Destroy capitalism for christmas",
+   "autor": "Loyalty Freak Music",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://archive.org/details/loyalty-freak-music-holiday-season-songs",
+   "archivo_origen": "https://archive.org/download/loyalty-freak-music-holiday-season-songs/Loyalty%20Freak%20Music%20-%20HOLIDAY%20SEASON%20SONGS%20%21%21%20-%2006%20Destroy%20capitalism%20for%20christmas.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/single/destroy-capitalism-for-christmas",
+   "etiquetas": [
+    "navideno"
+   ],
+   "sha256_original": "906d4fa99826b09687bf5fc895c46846082473188f4dd9a037b10a086b95061c"
+  },
+  "snowboard-rock": {
+   "titulo": "Snowboard Rock",
+   "autor": "Loyalty Freak Music",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://archive.org/details/loyalty-freak-music-holiday-season-songs",
+   "archivo_origen": "https://archive.org/download/loyalty-freak-music-holiday-season-songs/Loyalty%20Freak%20Music%20-%20HOLIDAY%20SEASON%20SONGS%20%21%21%20-%2007%20Snowboard%20Rock.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/single/destroy-capitalism-for-christmas",
+   "etiquetas": [
+    "navideno"
+   ],
+   "sha256_original": "2d127f924eeb526081e0981e53c72169de5d3b4a1cc654cf578c67fbf5116632"
+  },
+  "sunglasses": {
+   "titulo": "Sunglasses",
+   "autor": "Loyalty Freak Music",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://archive.org/details/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON",
+   "archivo_origen": "https://archive.org/download/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON/Loyalty_Freak_Music_-_01_-_Sunglasses.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON",
+   "etiquetas": [
+    "urbano"
+   ],
+   "sha256_original": "c31c4c0888b8aba0cb5d4e4b521eeeb85ccb62e7fa7c496b1879d69a9211545c"
+  },
+  "friend-to-friend": {
+   "titulo": "Friend to friend",
+   "autor": "Loyalty Freak Music",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://archive.org/details/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON",
+   "archivo_origen": "https://archive.org/download/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON/Loyalty_Freak_Music_-_02_-_Friend_to_friend.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON",
+   "etiquetas": [
+    "urbano"
+   ],
+   "sha256_original": "61f7d10b12f8c8688eab3bcd8b826e0d4155df4303195183b62c9c741cfc231b"
+  },
+  "dirty-shoes-blues": {
+   "titulo": "Dirty shoes blues",
+   "autor": "Loyalty Freak Music",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://archive.org/details/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON",
+   "archivo_origen": "https://archive.org/download/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON/Loyalty_Freak_Music_-_04_-_Dirty_shoes_blues.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON",
+   "etiquetas": [
+    "urbano"
+   ],
+   "sha256_original": "fd3238081ceb5bdf194b03a4db2450ca62d2b83008190b7411c57f21d519ce41"
+  },
+  "talk-to-me": {
+   "titulo": "Talk to me",
+   "autor": "Loyalty Freak Music",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://archive.org/details/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON",
+   "archivo_origen": "https://archive.org/download/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON/Loyalty_Freak_Music_-_06_-_Talk_to_me.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON",
+   "etiquetas": [
+    "urbano"
+   ],
+   "sha256_original": "f2e292355467ec181878561175cd1c48c03daff931c3d4f82674392f8674cbfc"
+  },
+  "i-care": {
+   "titulo": "I care",
+   "autor": "Loyalty Freak Music",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://archive.org/details/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON",
+   "archivo_origen": "https://archive.org/download/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON/Loyalty_Freak_Music_-_08_-_I_care.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON",
+   "etiquetas": [
+    "urbano"
+   ],
+   "sha256_original": "b73e1102888ab5dd4e994258d49792aad4703f4dd4e50bc2c7d1555d80c4f321"
+  },
+  "slow-pogo": {
+   "titulo": "Slow Pogo",
+   "autor": "Loyalty Freak Music",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://archive.org/details/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON",
+   "archivo_origen": "https://archive.org/download/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON/Loyalty_Freak_Music_-_10_-_Slow_Pogo.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON",
+   "etiquetas": [
+    "urbano"
+   ],
+   "sha256_original": "63c91b3b1e1aa611dc7661683d232f7831b313620b44fdf34df4ba2baffd2810"
+  },
+  "walking-shoes": {
+   "titulo": "Walking Shoes",
+   "autor": "Loyalty Freak Music",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://archive.org/details/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON",
+   "archivo_origen": "https://archive.org/download/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON/Loyalty_Freak_Music_-_15_-_Walking_Shoes.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON",
+   "etiquetas": [
+    "urbano"
+   ],
+   "sha256_original": "e365e7403c7053214683eb562521022651e3aa8b4e9bff9dc221572d16f71a85"
+  },
+  "summer-pride": {
+   "titulo": "Summer Pride",
+   "autor": "Loyalty Freak Music",
+   "licencia": "CC0 1.0 (dominio público)",
+   "atribucion_obligatoria": false,
+   "uso_comercial": true,
+   "fuente": "https://archive.org/details/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON",
+   "archivo_origen": "https://archive.org/download/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON/Loyalty_Freak_Music_-_17_-_Summer_Pride.mp3",
+   "comprobacion": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON",
+   "etiquetas": [
+    "urbano"
+   ],
+   "sha256_original": "eae6f5a4a8776d08558ad88d1ae503c49c7e4a33d93679d66bf28fc6b50940b4"
+  }
+ }
+}

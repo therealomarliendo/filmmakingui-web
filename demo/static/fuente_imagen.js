@@ -38,14 +38,14 @@ function generarImagenNuevaHtml(id, proporcion = "16:9") {
       <div class="fi-gen-ubicacion" data-elementos="ubicaciones" data-vacio="${I18N.t("fuente_imagen.generarImagenNuevaHtml.sin_ubicacion")}"></div>
       <div class="fi-gen-fila">
         <label>${I18N.t("fuente_imagen.generarImagenNuevaHtml.modelo_de_imagen")}
-          <select class="fi-gen-modelo">${opcionesModeloImagenCineHtml(MODELO_BARATO_ID)}</select>${hgExtrasHtml("imagen")}
+          <select class="fi-gen-modelo">${opcionesModeloImagenCineHtml(MODELO_SEEDREAM_ID)}</select>${hgExtrasHtml("imagen")}
         </label>
         <label>${I18N.t("fuente_imagen.generarImagenNuevaHtml.proporcion")}
           <select class="fi-gen-proporcion">${prop("16:9", I18N.t("fuente_imagen.generarImagenNuevaHtml.horizontal_16_9"))}${prop("9:16", I18N.t("fuente_imagen.generarImagenNuevaHtml.vertical_9_16"))}${prop("1:1", I18N.t("fuente_imagen.generarImagenNuevaHtml.cuadrada_1_1"))}</select>
         </label>
       </div>
       <p class="ayuda-campo">${I18N.t("fuente_imagen.generarImagenNuevaHtml.la_imagen_queda_tambien_en")}</p>
-      <button type="button" class="mini-btn btn-gasto fi-gen-boton">${botonCosteHtml(I18N.t("fuente_imagen.generarImagenNuevaHtml.generar_imagen"), PRECIO_IMAGEN_BARATO)}</button>
+      <button type="button" class="mini-btn btn-gasto fi-gen-boton">${botonCosteHtml(I18N.t("fuente_imagen.generarImagenNuevaHtml.generar_imagen"), PRECIO_IMAGEN_SEEDREAM)}</button>
       <p class="estado-linea fi-gen-estado"></p>
     </div>`;
 }

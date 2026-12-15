@@ -134,7 +134,7 @@ function contRenderNueva() {
   contActual = null;
   fijarRutaDe("continua", ["continua"], { reemplazar: true });
   const cont = document.getElementById("cont-cuerpo");
-  const porDefecto = contModelos.modelos["seedance-1.5-pro"] ? "seedance-1.5-pro" : Object.keys(contModelos.modelos)[0];
+  const porDefecto = ["kling-4", "seedance-1.5-pro"].find((m) => contModelos.modelos[m]) || Object.keys(contModelos.modelos)[0];
   cont.innerHTML = `
     <div class="panel-crear cont-form">
       <label for="cont-nombre">${I18N.t("continua.contRenderNueva.nombre")}</label>
@@ -999,6 +999,7 @@ function contSegmentoHtml(e, s) {
       ${bloqueCalidad}
       ${bloqueRefresco}
       <textarea class="cont-prompt" rows="2" data-n="${n}" ${s.estado === "generando" ? "disabled" : ""}>${escapeHtml(s.prompt)}</textarea>
+      ${Camara.segmentoHtml(e, { n, camara: s.camara }, generando)}
       <p class="cont-aviso cont-aviso-acercar ${contAvisoAcercar(e.modelo, [s.prompt]) ? "" : "hidden"}">${escapeHtml(contAvisoAcercar(e.modelo, [s.prompt]))}</p>
       ${contRepartoHtml(e, s, generando)}
       ${verPrompt}

@@ -266,6 +266,7 @@ const Montaje = (() => {
           <span>${fmtTiempo(e.duracion)} · ${esc((e.fecha || "").replace("T", " "))}</span>
           <span class="mt-export-acciones">${Compartir.botonHtml(e.url, { clase: "mt-compartir" })}
             <a class="mini-btn" href="${esc(e.url)}" download>${I18N.t("montaje.descargar")}</a>
+            <button type="button" class="mini-btn" data-mt-cola="${esc(e.url)}">${esc(ColaDrive.etiqueta())}</button>
             <button type="button" class="mini-btn" data-mt-exp="reproducir" data-version="${e.version}">${I18N.t("montaje.reproducir")}</button>
             ${destinoInfo?.local ? `<button type="button" class="mini-btn" data-mt-exp="carpeta" data-version="${e.version}">${I18N.t("montaje.abrir_carpeta")}</button>` : ""}</span>
           ${(e.guardado_en || []).length ? `<span class="mt-ruta">${esc(I18N.t("montaje.export_guardada_en", { ruta: e.guardado_en.slice(-1)[0] }))}</span>` : ""}</div>
@@ -530,18 +531,37 @@ const Montaje = (() => {
   // ── Plantillas de montaje (1.30.0): estilo CapCut, coste 0, reescriben el plan ──────────────────────────────────────
   let plantillasLista = [];
   let plantillaElegida = null;
+  let hayWhisper = false;
 
   async function cargarPlantillas() {
     const lista = $("#mt-plt-lista");
     if (!lista) return;
     try {
-      plantillasLista = (await api(`/api/montajes/plantillas?idioma=${I18N.idioma}`)).plantillas;
+      const r = await api(`/api/montajes/plantillas?idioma=${I18N.idioma}`);
+      plantillasLista = r.plantillas;
+      hayWhisper = !!r.whisper;
     } catch (err) { plantillasLista = []; }
     lista.innerHTML = plantillasLista.map((p) => `<button type="button" role="listitem" class="mt-plt-tarjeta${p.id === plantillaElegida?.id ? " activa" : ""}"
         data-mt-plt="${esc(p.id)}" aria-pressed="${p.id === plantillaElegida?.id}">
         <strong>${esc(p.nombre)}</strong>${p.propia ? `<em class="mt-plt-propia">${I18N.t("montaje.plt_propia")}</em>` : ""}
         <span>${esc(p.descripcion)}</span>
-        <small>${esc(p.formato)} · ${I18N.t("montaje.plt_clips_min", { n: p.min_clips })}</small></button>`).join("");
+        <small>${esc(p.formato)} · ${I18N.t(p.min_clips === 1 ? "montaje.plt_clip_min_uno" : "montaje.plt_clips_min", { n: p.min_clips })}</small></button>`).join("");
+  }
+
+  const TIPOS_MUSICA = ["epico", "alegre", "tenso", "romantico", "urbano", "navideno", "corporativo"];
+
+  // 1.35.2: las pistas concretas, agrupadas por tipo de vídeo, para cambiar a mano la que elige la plantilla.
+  async function pistasEnSelector() {
+    const sel = $("#mt-plt-musica");
+    if (!sel) return;
+    try {
+      const { pistas } = await api("/api/editor/musica");
+      for (const t of TIPOS_MUSICA) {
+        const de = pistas.filter((p) => (p.etiquetas || [])[0] === t);
+        if (de.length) sel.insertAdjacentHTML("beforeend", `<optgroup label="${esc(I18N.t(`montaje.musica_tipo_${t}`))}">${de.map((p) =>
+          `<option value="${esc(p.id)}">${esc(p.titulo)} · ${esc(p.autor)}</option>`).join("")}</optgroup>`);
+      }
+    } catch (err) { /* sin catálogo quedan «automática», los tipos y «sin música» */ }
   }
 
   function formularioPlantilla() {
@@ -550,21 +570,44 @@ const Montaje = (() => {
     if (!caja || !p) { if (caja) caja.hidden = true; return; }
     const campo = (clave, etiqueta, valor = "") => p.parametros.includes(clave)
       ? `<label class="mt-campo"><span>${etiqueta}</span><input type="text" data-plt-param="${clave}" maxlength="120" value="${esc(valor)}"></label>` : "";
+    const marcaRedes = p.id === "estilo_filmmakingui";
     caja.hidden = false;
     caja.innerHTML = `<h4>${esc(p.nombre)}</h4>
+      ${marcaRedes ? `<p class="ayuda-campo">${I18N.t("montaje.marca_nota")}</p>` : ""}
       <div class="mt-ia-fila">
         ${campo("titulo", I18N.t("montaje.plt_campo_titulo"))}${campo("subtitulo", I18N.t("montaje.plt_campo_subtitulo"))}
+        ${campo("destacado", I18N.t("montaje.marca_destacado"))}${campo("apoyo", I18N.t("montaje.marca_apoyo"))}
         ${campo("cta", I18N.t("montaje.plt_campo_cta"))}${campo("antes", I18N.t("montaje.plt_campo_antes"), I18N.t("montaje.plt_valor_antes"))}
         ${campo("despues", I18N.t("montaje.plt_campo_despues"), I18N.t("montaje.plt_valor_despues"))}
-        <label class="mt-campo"><span>${I18N.t("montaje.plt_formato")}</span><select data-plt-param="formato">
+        ${marcaRedes ? "" : `<label class="mt-campo"><span>${I18N.t("montaje.plt_formato")}</span><select data-plt-param="formato">
           ${["16:9", "9:16", "1:1"].map((f) => `<option value="${f}"${f === p.formato ? " selected" : ""}>${f}</option>`).join("")}</select></label>
         <label class="mt-campo"><span>${I18N.t("montaje.plt_ritmo")}</span>
           <input type="range" min="0.5" max="2" step="0.1" value="1" data-plt-param="ritmo" aria-label="${I18N.t("montaje.plt_ritmo")}"></label>
-        <label class="mt-campo mt-check"><input type="checkbox" data-plt-param="solo_estilo"><span>${I18N.t("montaje.plt_solo_estilo")}</span></label>
+        <label class="mt-campo mt-check"><input type="checkbox" data-plt-param="solo_estilo"><span>${I18N.t("montaje.plt_solo_estilo")}</span></label>`}
+        ${marcaRedes ? `<label class="mt-campo"><span>${I18N.t("montaje.marca_musica")}</span><select data-plt-param="musica" id="mt-plt-musica">
+          <option value="">${I18N.t("montaje.marca_musica_auto")}</option><option value="ninguna">${I18N.t("montaje.marca_musica_ninguna")}</option>
+          <optgroup label="${esc(I18N.t("montaje.marca_musica_por_tipo"))}">${TIPOS_MUSICA.map((t) => `<option value="${t}">${I18N.t(`montaje.musica_tipo_${t}`)}</option>`).join("")}</optgroup></select></label>
+        <label class="mt-campo"><span>${I18N.t("montaje.marca_posicion")}</span><select data-plt-param="posicion">
+          <option value="auto">${I18N.t("montaje.marca_pos_auto")}</option><option value="">${I18N.t("montaje.marca_pos_fija")}</option>
+          <option value="arriba">${I18N.t("montaje.marca_pos_arriba")}</option><option value="abajo">${I18N.t("montaje.marca_pos_abajo")}</option></select></label>
+        <label class="mt-campo"><span>${I18N.t("montaje.marca_musica_volumen")}</span>
+          <input type="range" min="0" max="100" step="5" value="30" data-plt-param="volumen_musica" data-defecto="30" aria-label="${I18N.t("montaje.marca_musica_volumen")}"></label>
+        <label class="mt-campo mt-check"><input type="checkbox" data-plt-param="bajar_musica" data-apagado="1" checked><span>${I18N.t("montaje.marca_bajar_musica")}</span></label>
+        <label class="mt-campo mt-check"><input type="checkbox" data-plt-param="subtitulos_voz"><span>${I18N.t("montaje.marca_subtitulos")}</span></label>
+        <label class="mt-campo"><span>${I18N.t("montaje.marca_guion")}</span><textarea rows="2" maxlength="4000" data-plt-param="guion"></textarea></label>
+        <label class="mt-campo mt-check"><input type="checkbox" data-plt-param="conservar_audio"><span>${I18N.t("montaje.marca_conservar_audio")}</span></label>
+        <label class="mt-campo"><span>${I18N.t("montaje.marca_calidad")}</span><select data-plt-param="calidad">
+          <option value="">${I18N.t("montaje.marca_calidad_no")}</option><option value="low_cost">${I18N.t("montaje.marca_calidad_low")}</option>
+          <option value="alta">${I18N.t("montaje.marca_calidad_alta")}</option></select></label>
+        <label class="mt-campo"><span>${I18N.t("montaje.marca_modelo")}</span><input type="text" data-plt-param="modelo" maxlength="40"></label>
+        <label class="mt-campo"><span>${I18N.t("montaje.marca_coste")}</span><input type="text" data-plt-param="coste" maxlength="16" placeholder="0,79 $"></label>
+        <label class="mt-campo mt-check"><input type="checkbox" data-plt-param="cartela_modelo"><span>${I18N.t("montaje.marca_cartela")}</span></label>
+        <p class="nota-campo">${I18N.t(hayWhisper ? "montaje.marca_whisper_si" : "montaje.marca_whisper_no")}</p>` : ""}
       </div>
       <div class="mt-ia-fila">
         <button type="button" class="mini-btn" data-mt="plt-previsualizar">${I18N.t("montaje.plt_previsualizar")}</button>
         <button type="button" class="mini-btn btn-primary" data-mt="plt-aplicar">${I18N.t("montaje.plt_aplicar")}</button>
+        ${marcaRedes ? `<button type="button" class="mini-btn" data-mt="marca-exportar">${I18N.t("montaje.marca_exportar")}</button>` : ""}
         <span class="mt-coste">${I18N.t("montaje.coste_cero")}</span>
         ${p.propia ? `<button type="button" class="mini-btn btn-peligro" data-mt="plt-borrar">${I18N.t("montaje.plt_borrar")}</button>` : ""}
       </div>
@@ -573,14 +616,15 @@ const Montaje = (() => {
         <label class="mt-campo"><span>${I18N.t("montaje.plt_nombre_propia")}</span><input type="text" id="mt-plt-nombre" maxlength="60"></label>
         <button type="button" class="mini-btn" data-mt="plt-guardar">${I18N.t("montaje.plt_guardar_propia")}</button>
       </div>`;
+    if (marcaRedes) pistasEnSelector();
   }
 
   function paramsPlantilla() {
     const o = {};
     for (const c of document.querySelectorAll("#mt-plt-form [data-plt-param]")) {
       const k = c.dataset.pltParam;
-      if (c.type === "checkbox") { if (c.checked) o[k] = true; }
-      else if (c.type === "range") { if (Number(c.value) !== 1) o[k] = Number(c.value); }
+      if (c.type === "checkbox") { if (c.dataset.apagado) { if (!c.checked) o[k] = false; } else if (c.checked) o[k] = true; }
+      else if (c.type === "range") { if (Number(c.value) !== Number(c.dataset.defecto || 1)) o[k] = Number(c.value); }
       else if (c.value.trim()) o[k] = c.value.trim();
     }
     return o;
@@ -612,6 +656,248 @@ const Montaje = (() => {
     } finally {
       if (boton) boton.disabled = false;
     }
+  }
+
+  // ── Marca (1.33.12): exportar con el estilo (lo dibuja la app, no el editor) y añadir el logo al editor ──
+  async function marcaExportar() {
+    if (!actual) return estadoPlt(I18N.t("montaje.ia_sin_montaje"), true);
+    const boton = $('[data-mt="marca-exportar"]');
+    if (boton) boton.disabled = true;
+    try {
+      estadoPlt(I18N.t("montaje.marca_exportando"));
+      await guardarEditorAhora();
+      const e = await exportarEnServidor((n) => estadoPlt(`${I18N.t("montaje.marca_exportando")} ${n} %`));
+      estadoPlt(I18N.t("montaje.marca_exportado"));
+      $("#mt-plt-estado")?.append(" ", enlaceDescarga(e.url));
+    } catch (err) {
+      estadoPlt(err.message, true);
+    } finally {
+      if (boton) boton.disabled = false;
+    }
+  }
+
+  // ── Color y grano (1.34.4): etalonaje del montaje y de cada clip, con vista previa real. Lo dibuja la app al exportar (ffmpeg, coste 0) ──
+  const PREAJUSTES_COLOR = ["", "calido", "frio", "noir", "cine"];
+  const DESLIZADORES = [["temperatura", -100], ["contraste", -100], ["saturacion", -100], ["grano", 0]];
+
+  async function exportarEnServidor(alProgreso, extra = {}) {
+    const { exportacion } = await api(`/api/montajes/${encodeURIComponent(actual.id)}/exportar`, json("POST", { proyecto: claveProyecto() || null, ...extra }));
+    let e;
+    do {
+      await new Promise((ok) => setTimeout(ok, 1500));
+      e = await api(`/api/montajes/exportaciones/${encodeURIComponent(exportacion)}`);
+      if (e.estado === "procesando") alProgreso(Math.round((e.progreso || 0) * 100));
+    } while (e.estado === "procesando");
+    if (e.estado !== "ok") throw new Error(e.error || I18N.t("montaje.marca_export_error"));
+    return e;
+  }
+
+  // ── Música con IA (1.35.2): prompt + duración del montaje, coste visible antes, la pista queda en la biblioteca de audios y en el editor ──
+  const dolares = (n) => { const t = Number(n).toFixed(3); return I18N.idioma === "en" ? t : t.replace(".", ","); };
+
+  async function abrirMusicaIA() {
+    if (!actual) return estado(I18N.t("montaje.ia_sin_montaje"), true);
+    const id = encodeURIComponent(actual.id);
+    await guardarEditorAhora();
+    let doc = null;
+    try { doc = await api(`/api/montajes/${id}?${qs()}`); } catch (err) { doc = null; }
+    const opc = await api("/api/musica-ia/opciones");
+    const duracionMontaje = Math.max(1, Math.round(doc?.duracion_total || 30));
+    let ventana = null;
+    const q = (s) => ventana.panel.querySelector(s);
+    const decir = (t, error = false) => { const e = q("#mt-mia-estado"); e.textContent = t || ""; e.classList.toggle("json-error", !!error); };
+    const motor = () => opc.modelos.find((m) => m.id === q("#mt-mia-modelo").value) || opc.modelos[0];
+    const duracion = () => Math.max(motor().min, Math.min(motor().max, Number(q("#mt-mia-duracion").value) || duracionMontaje));
+    const cuerpo = () => ({ prompt: q("#mt-mia-prompt").value, duracion: duracion(), modelo: motor().id, proyecto: claveProyecto() || null });
+    let turno = 0;
+    async function estimar() {
+      const mio = ++turno;
+      try {
+        const est = await api("/api/musica-ia/estimar", json("POST", { ...cuerpo(), prompt: q("#mt-mia-prompt").value || "x" }));
+        if (mio !== turno) return null;
+        q("#mt-mia-coste").textContent = I18N.t("montaje.musica_ia_coste", { coste: dolares(est.coste), precio: est.precio, duracion: est.duracion });
+        return est;
+      } catch (err) { q("#mt-mia-coste").textContent = err.message; return null; }
+    }
+    ventana = Modal.crear({
+      titulo: I18N.t("montaje.musica_ia_titulo"), id: "mt-musica-ia",
+      html: `<div class="api-modal mt-musica-ia">
+        <p class="nota-campo">${I18N.t("montaje.musica_ia_ayuda")}</p>
+        <label class="mt-campo"><span>${I18N.t("montaje.musica_ia_motor")}</span><select id="mt-mia-modelo">${opc.modelos.map((m) =>
+          `<option value="${esc(m.id)}" ${m.id === opc.defecto ? "selected" : ""}>${esc(m.nombre)} · ${esc(m.precio)}</option>`).join("")}</select></label>
+        <label class="mt-campo"><span>${I18N.t("montaje.musica_ia_prompt")}</span><textarea id="mt-mia-prompt" rows="3" maxlength="600"
+          placeholder="${esc(I18N.t("montaje.musica_ia_prompt_ej"))}"></textarea></label>
+        <label class="mt-campo"><span>${I18N.t("montaje.musica_ia_duracion")}</span><input type="number" id="mt-mia-duracion" min="3" max="600" step="1" value="${duracionMontaje}"></label>
+        <p class="nota-campo" id="mt-mia-coste" role="status"></p>
+        <p class="estado-linea" id="mt-mia-estado" role="status" aria-live="polite"></p>
+        <div class="modal-acciones"><button type="button" class="mini-btn" data-cancelar>${I18N.t("montaje.musica_ia_cerrar")}</button>
+          <button type="button" class="btn-primary" id="mt-mia-generar">${I18N.t("montaje.musica_ia_generar")}</button></div></div>` });
+    q("[data-cancelar]").addEventListener("click", () => ventana.cerrar("cancelar"));
+    ["#mt-mia-modelo", "#mt-mia-duracion", "#mt-mia-prompt"].forEach((s) => q(s).addEventListener("input", estimar));
+    if (duracionMontaje > motor().max) decir(I18N.t("montaje.musica_ia_recortada", { max: motor().max }));
+    estimar();
+    q("#mt-mia-generar").addEventListener("click", async (ev) => {
+      if (!q("#mt-mia-prompt").value.trim()) return decir(I18N.t("montaje.musica_ia_sin_prompt"), true);
+      const boton = ev.target;
+      boton.disabled = true;
+      try {
+        const est = await estimar();
+        if (!est) return;
+        if (!await confirmarGasto(I18N.t("montaje.musica_ia_confirmar", { nombre: est.nombre, duracion: est.duracion, coste: dolares(est.coste) }), est.coste, "fal")) return;
+        decir(I18N.t("montaje.musica_ia_trabajando"));
+        const lanzado = await api("/api/musica-ia/generar", json("POST", cuerpo()));
+        const job = await esperarJob(lanzado.job_id, I18N.t("montaje.musica_ia_etiqueta"));
+        const audio = job.resultado.audio;
+        aEditor({ fui: "importar", url: audio.url, nombre: `${(audio.nombre || "Música IA").slice(0, 60)}.m4a` });
+        decir(I18N.t("montaje.musica_ia_listo", { coste: dolares(job.resultado.coste_total) }));
+      } catch (err) { decir(err.message, true); }
+      finally { boton.disabled = false; }
+    });
+  }
+
+  // ── Exportar sin música (1.35.2): solo voz y efectos; la música se pone en Instagram con «Añadir audio» ──
+  async function exportarSinMusica() {
+    if (!actual) return estado(I18N.t("montaje.ia_sin_montaje"), true);
+    try {
+      estado(I18N.t("montaje.sin_musica_exportando"));
+      await guardarEditorAhora();
+      const e = await exportarEnServidor((n) => estado(`${I18N.t("montaje.sin_musica_exportando")} ${n} %`), { sin_musica: true });
+      estado(I18N.t("montaje.sin_musica_listo", { version: e.version }));
+      await pintarExportaciones();
+    } catch (err) { estado(err.message, true); }
+  }
+
+  function enlaceDescarga(url) {
+    const a = document.createElement("a");
+    a.className = "mini-btn";
+    a.href = url;
+    a.download = "";
+    a.textContent = I18N.t("montaje.descargar");
+    return a;
+  }
+
+  async function abrirColor() {
+    if (!actual) return estado(I18N.t("montaje.ia_sin_montaje"), true);
+    const id = encodeURIComponent(actual.id);
+    await guardarEditorAhora();
+    let doc = null;
+    try { doc = await api(`/api/montajes/${id}?${qs()}`); } catch (err) { doc = null; }
+    if (!doc?.clips?.length) return estado(I18N.t("montaje.color_sin_clips"), true);
+    const colores = { "": { ...(doc.etalonaje || {}) } };
+    doc.clips.forEach((c) => { colores[c.id] = { ...(c.etalonaje || {}) }; });
+    const tocados = new Set();
+    const nombreClip = (c, i) => I18N.t("montaje.color_clip", { n: i + 1, nombre: c.nombre || "" });
+    const opcionesClip = doc.clips.map((c, i) => `<option value="${esc(c.id)}">${esc(nombreClip(c, i))}</option>`).join("");
+    let temporizador = null, turno = 0, urlPrevia = null;
+    const ventana = Modal.crear({
+      titulo: I18N.t("montaje.color_boton"), id: "mt-color",
+      alCerrar: () => { clearTimeout(temporizador); if (urlPrevia) URL.revokeObjectURL(urlPrevia); },
+      html: `<div class="mt-color">
+        <figure class="mt-color-previa"><img id="mt-color-img" alt="${esc(I18N.t("montaje.color_previa_alt"))}"></figure>
+        <div class="mt-color-controles">
+          <label class="mt-campo"><span>${I18N.t("montaje.color_aplicar_a")}</span>
+            <select id="mt-color-destino"><option value="">${I18N.t("montaje.color_todo")}</option>${opcionesClip}</select></label>
+          <label class="mt-campo" id="mt-color-ver-caja"><span>${I18N.t("montaje.color_ver_en")}</span><select id="mt-color-ver">${opcionesClip}</select></label>
+          <div class="mt-color-preajustes" role="group" aria-label="${I18N.t("montaje.color_preajuste")}">
+            ${PREAJUSTES_COLOR.map((p) => `<button type="button" class="mini-btn" data-preajuste="${p}">${I18N.t(`montaje.color_${p || "ninguno"}`)}</button>`).join("")}</div>
+          ${DESLIZADORES.map(([k, min]) => `<label class="mt-campo mt-color-fila"><span>${I18N.t(`montaje.color_${k}`)}</span>
+            <input type="range" min="${min}" max="100" step="1" data-color="${k}" aria-label="${I18N.t(`montaje.color_${k}`)}"><output></output></label>`).join("")}
+          <p class="ayuda-campo">${I18N.t("montaje.color_nota")}</p>
+          <div class="mt-ia-fila">
+            <button type="button" class="mini-btn" data-color-accion="quitar">${I18N.t("montaje.color_quitar")}</button>
+            <button type="button" class="mini-btn" data-color-accion="guardar">${I18N.t("montaje.color_guardar")}</button>
+            <button type="button" class="mini-btn btn-primary" data-color-accion="exportar">${I18N.t("montaje.color_exportar")}</button>
+            <span class="mt-coste">${I18N.t("montaje.coste_cero")}</span>
+          </div>
+          <p class="estado-linea" id="mt-color-estado" role="status" aria-live="polite"></p>
+        </div></div>`,
+    });
+    const panel = ventana.panel;
+    const q = (s) => panel.querySelector(s);
+    const destino = () => q("#mt-color-destino").value;
+    const decir = (t, error = false) => { const x = q("#mt-color-estado"); if (x) { x.textContent = t || ""; x.classList.toggle("json-error", error); } };
+
+    function pintar() {
+      const c = colores[destino()];
+      q("#mt-color-ver-caja").hidden = destino() !== "";
+      panel.querySelectorAll("[data-preajuste]").forEach((b) => {
+        const activo = (c.preajuste || "") === b.dataset.preajuste;
+        b.classList.toggle("activo", activo);
+        b.setAttribute("aria-pressed", activo ? "true" : "false");
+      });
+      panel.querySelectorAll("[data-color]").forEach((r) => { r.value = c[r.dataset.color] || 0; r.nextElementSibling.textContent = r.value; });
+    }
+
+    function previa() {
+      clearTimeout(temporizador);
+      temporizador = setTimeout(async () => {
+        const mio = ++turno;
+        const clip = destino() || q("#mt-color-ver").value;
+        try {
+          const r = await fetch(`/api/montajes/${id}/color/previa`, json("POST",
+            { proyecto: claveProyecto() || null, clip, color_clip: colores[clip], color_montaje: colores[""] }));
+          if (!r.ok) throw new Error((await r.json().catch(() => ({}))).detail || `HTTP ${r.status}`);
+          const blob = await r.blob();
+          if (mio !== turno || !panel.isConnected) return;
+          if (urlPrevia) URL.revokeObjectURL(urlPrevia);
+          urlPrevia = URL.createObjectURL(blob);
+          q("#mt-color-img").src = urlPrevia;
+        } catch (err) { decir(err.message, true); }
+      }, 250);
+    }
+
+    async function guardar() {
+      const cuerpo = { proyecto: claveProyecto() || null, clips: {} };
+      tocados.forEach((k) => { if (k) cuerpo.clips[k] = colores[k]; else cuerpo.montaje = colores[""]; });
+      await api(`/api/montajes/${id}/color`, json("PUT", cuerpo));
+      tocados.clear();
+    }
+
+    function cambiar(cambio) {
+      Object.assign(colores[destino()], cambio);
+      tocados.add(destino());
+      decir("");
+      pintar();
+      previa();
+    }
+
+    panel.addEventListener("input", (ev) => { const k = ev.target.dataset?.color; if (k) cambiar({ [k]: Number(ev.target.value) }); });
+    q("#mt-color-destino").addEventListener("change", () => { pintar(); previa(); });
+    q("#mt-color-ver").addEventListener("change", previa);
+    panel.addEventListener("click", async (ev) => {
+      const p = ev.target.closest("[data-preajuste]");
+      if (p) return cambiar({ preajuste: p.dataset.preajuste });
+      const b = ev.target.closest("[data-color-accion]");
+      if (!b) return;
+      if (b.dataset.colorAccion === "quitar") return cambiar({ preajuste: "", temperatura: 0, contraste: 0, saturacion: 0, grano: 0 });
+      b.disabled = true;
+      try {
+        await guardar();
+        if (b.dataset.colorAccion === "guardar") return decir(I18N.t("montaje.color_guardado"));
+        decir(I18N.t("montaje.color_exportando"));
+        const e = await exportarEnServidor((n) => decir(`${I18N.t("montaje.color_exportando")} ${n} %`));
+        decir(I18N.t("montaje.marca_exportado"));
+        q("#mt-color-estado").append(" ", enlaceDescarga(e.url));
+      } catch (err) {
+        decir(err.message, true);
+      } finally {
+        b.disabled = false;
+      }
+    });
+    pintar();
+    previa();
+  }
+
+  function abrirEfectos() {
+    if (!actual) return;
+    EfectosSonido.abrir({ alAnadir: ({ url, nombre }) => aEditor({ fui: "importar", url, nombre: `${nombre}.ogg` }) });
+  }
+
+  async function marcaLogo() {
+    if (!actual) return;
+    const r = await api(`/api/montajes/${encodeURIComponent(actual.id)}/logo`, json("POST", { proyecto: claveProyecto() || null }));
+    aEditor({ fui: "importar", url: r.url, nombre: `${r.nombre}.png` });
+    avisoBreve(I18N.t("montaje.marca_logo_anadido"));
   }
 
   async function plantillaGuardarPropia() {
@@ -697,6 +983,11 @@ const Montaje = (() => {
           <button type="button" class="mini-btn" data-mt="desde-galeria" title="${esc(I18N.t("montaje.desde_galeria_ayuda"))}">${I18N.t("montaje.desde_galeria")}</button>
           <span class="mt-espacio"></span>
           <button type="button" class="mini-btn" data-mt="abrir-ia">${I18N.t("montaje.ia_titulo")}</button>
+          <button type="button" class="mini-btn" data-mt="color" title="${esc(I18N.t("montaje.color_ayuda"))}">${I18N.t("montaje.color_boton")}</button>
+          <button type="button" class="mini-btn" data-mt="efectos" title="${esc(I18N.t("sfx.ayuda"))}">${I18N.t("sfx.boton")}</button>
+          <button type="button" class="mini-btn" data-mt="musica-ia" title="${esc(I18N.t("montaje.musica_ia_ayuda_boton"))}">${I18N.t("montaje.musica_ia_boton")}</button>
+          <button type="button" class="mini-btn" data-mt="sin-musica" title="${esc(I18N.t("montaje.sin_musica_ayuda"))}">${I18N.t("montaje.sin_musica_boton")}</button>
+          <button type="button" class="mini-btn" data-mt="marca-logo" title="${esc(I18N.t("montaje.marca_logo_ayuda"))}">${I18N.t("montaje.marca_logo")}</button>
           <button type="button" class="mini-btn" data-mt="pantalla-completa" title="${I18N.t("montaje.pantalla_completa_ayuda")}">${I18N.t("montaje.pantalla_completa")}</button>
           <details class="mt-mas" id="mt-mas">
             <summary class="mini-btn">${I18N.t("montaje.mas")}</summary>
@@ -896,6 +1187,8 @@ const Montaje = (() => {
 
   function conectar() {
     raiz.addEventListener("click", async (e) => {
+      const enCola = e.target.closest("[data-mt-cola]");
+      if (enCola) { ColaDrive.abrir({ url: enCola.dataset.mtCola, titulo: (actual?.nombre || "").slice(0, 100), texto: "" }); return; }
       const x = e.target.closest("[data-mt-exp]");
       if (x) {
         const version = Number(x.dataset.version);
@@ -934,9 +1227,20 @@ const Montaje = (() => {
         else if (a === "plt-aplicar") await conErrorPlt(() => plantillaAccion("aplicar"));
         else if (a === "plt-guardar") await conErrorPlt(plantillaGuardarPropia);
         else if (a === "plt-borrar") await plantillaBorrar();
+        else if (a === "marca-exportar") await conErrorPlt(marcaExportar);
+        else if (a === "marca-logo") await marcaLogo();
+        else if (a === "efectos") abrirEfectos();
+        else if (a === "musica-ia") await abrirMusicaIA();
+        else if (a === "sin-musica") await exportarSinMusica();
+        else if (a === "color") await abrirColor();
         else if (a === "tutorial") window.Tutoriales?.abrir?.("montaje");
         else if (a === "pantalla-completa") alternarPantallaCompleta();
-        else if (a === "abrir-ia") { const d = $("#mt-extra"); d.open = !d.open; if (d.open) d.scrollIntoView({ behavior: "smooth", block: "start" }); }
+        else if (a === "abrir-ia") {
+          const d = $("#mt-extra"), completa = !!$("#mt")?.classList.contains("mt-pantalla-completa");   // en el móvil se abre así
+          if (completa) alternarPantallaCompleta();                       // a pantalla completa el panel está oculto: se sale primero
+          d.open = completa || !d.open;
+          if (d.open) d.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
         else if (a === "avanzado") alternarAvanzado(b);
         else if (a === "guia-editor") guiaEditor();
       } catch (err) {

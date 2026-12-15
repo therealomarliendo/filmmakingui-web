@@ -3,6 +3,16 @@
  * el usuario ve el coste y confirma él. */
 const Galeria = (() => {
   const T = (k, v) => I18N.t(`galeria.${k}`, v);
+
+  // Asistente director: lo que vio la revisión en esta toma (y en las anteriores de las que salió).
+  function informeRevision(lista) {
+    if (!lista || !lista.length) return "";
+    const filas = lista.map((r, i) => {
+      const fallos = (r.fallos || []).map((f) => `<li>${esc(T("rev_" + f.punto))}: ${esc(f.detalle)}</li>`).join("");
+      return `<li><strong>${esc(T("rev_toma", { n: i + 1 }))} · ${esc(T("rev_via_" + (r.via || "original")))} · ${esc(T("rev_" + r.estado))}</strong>${fallos ? `<ul>${fallos}</ul>` : ""}${r.aviso ? `<p>${esc(r.aviso)}</p>` : ""}${r.parado ? `<p>${esc(r.parado)}</p>` : ""}${r.coste ? `<p class="ayuda-campo">${esc(T("rev_coste", { coste: "$" + Number(r.coste).toFixed(4) }))}</p>` : ""}</li>`;
+    }).join("");
+    return `<h4>${esc(T("rev_titulo"))}</h4><ul class="gal-revision" style="white-space:normal">${filas}</ul>`;
+  }
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const ZONA = "Europe/Madrid";
   const CLAVE_FILTROS = "filmmaking.galeria.filtros";
@@ -125,6 +135,7 @@ const Galeria = (() => {
             ${it.url ? `<a class="mini-btn gal-btn" data-acc="descargar" href="/api/galeria/archivo/${esc(it.id)}" download>${esc(T("descargar"))}</a>`
               : `<button type="button" class="mini-btn gal-btn" disabled title="${esc(T("sin_archivo"))}" aria-label="${esc(T("descargar"))} · ${esc(T("sin_archivo"))}">${esc(T("descargar"))} · ${esc(T("sin_archivo"))}</button>`}
             <button type="button" class="mini-btn gal-btn" data-acc="detalle">${esc(T("detalle"))}</button>
+            ${(it.tipo === "video" || it.tipo === "montaje") && it.url && /\.(mp4|mov)$/i.test(it.url) ? `<button type="button" class="mini-btn gal-btn" data-acc="cola">${esc(ColaDrive.etiqueta())}</button>` : ""}
             ${it.tipo === "imagen" && it.url ? `<button type="button" class="mini-btn gal-btn" data-acc="integrar" title="${esc(T("integrar_ayuda"))}">${esc(T("integrar"))}</button>` : ""}
           </div>
         </div>
@@ -199,6 +210,7 @@ const Galeria = (() => {
           <h4>${esc(T("prompt"))}</h4>
           <pre class="gal-prompt">${esc(d.prompt || T("sin_prompt"))}</pre>
           ${params ? `<h4>${esc(T("parametros"))}</h4><p>${params}</p>` : ""}
+          ${informeRevision(d.revision)}
           <label>${esc(T("asignar_proyecto"))}<select id="gal-d-proyecto"><option value="">${esc(T("sin_proyecto"))}</option>${proyectos}</select></label>
           <button type="button" class="mini-btn" data-d="proyecto">${esc(T("guardar"))}</button>
           <p class="ayuda-campo">${esc(T("coste_nota"))} ${d.nota_coste ? esc(T("coste_voz_externa")) + " " : ""}${esc(T("ocultar_nota"))}</p>
@@ -363,6 +375,10 @@ const Galeria = (() => {
       const acc = e.target.closest("[data-acc]")?.dataset.acc;
       if (tarjeta && acc === "detalle") abrirDetalle(tarjeta.dataset.id);
       if (tarjeta && acc === "integrar") integrarEnEscena(tarjeta.dataset.id);
+      if (tarjeta && acc === "cola") {
+        const it = ESTADO.items.find((x) => String(x.id) === String(tarjeta.dataset.id));
+        if (it) ColaDrive.abrir({ url: it.url, titulo: (it.nombre || "").slice(0, 100), texto: "" });
+      }
       if (tarjeta && acc === "fav") {
         const it = ESTADO.items.find((x) => x.id === tarjeta.dataset.id);
         const r2 = await fetch(`/api/galeria/${encodeURIComponent(tarjeta.dataset.id)}/marca`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ favorito: !it.favorito }) });
