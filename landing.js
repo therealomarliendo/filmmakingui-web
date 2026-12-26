@@ -44,16 +44,29 @@
   }
 
   // Galería «Hecho con FilmmakingUI»: cada vídeo se reproduce solo mientras está a la vista (y nunca con «reducir movimiento»).
+  // Los vídeos llevan autoplay, pero sin fuente (data-src): no se descarga nada hasta acercarse a la pantalla (carga diferida).
+  // Con «reducir movimiento» no se carga ni se reproduce ninguno: queda el póster.
   var videos = document.querySelectorAll(".hecho-item video");
   var quieto = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (videos.length && "IntersectionObserver" in window && !quieto) {
-    var obs = new IntersectionObserver(function (entradas) {
+  function ponerFuente(v) {
+    var s = v.querySelector("source[data-src]");
+    if (s) { s.src = s.getAttribute("data-src"); s.removeAttribute("data-src"); v.load(); }
+  }
+  if (quieto) {
+    videos.forEach(function (v) { v.removeAttribute("autoplay"); });
+  } else if (videos.length && "IntersectionObserver" in window) {
+    var cerca = new IntersectionObserver(function (entradas) {
+      entradas.forEach(function (en) { if (en.isIntersecting) { ponerFuente(en.target); cerca.unobserve(en.target); } });
+    }, { rootMargin: "300px 0px" });
+    var vista = new IntersectionObserver(function (entradas) {
       entradas.forEach(function (en) {
         var v = en.target;
-        if (en.isIntersecting) { v.preload = "auto"; var p = v.play(); if (p && p.catch) p.catch(function () {}); } else { v.pause(); }
+        if (en.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else { v.pause(); }
       });
     }, { threshold: 0.35 });
-    videos.forEach(function (v) { obs.observe(v); });
+    videos.forEach(function (v) { cerca.observe(v); vista.observe(v); });
+  } else {
+    videos.forEach(ponerFuente);
   }
 
   // Espejo (8-nov-2026): si el servidor de descargas (R2, en Cloudflare) no responde, se enseña el aviso con los

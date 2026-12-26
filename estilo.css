@@ -146,8 +146,12 @@ details[open] summary { margin-bottom: 8px; }
 .aviso-estado.mal { color: var(--mal); }
 
 /* Hecho con FilmmakingUI (1.28.23): contenido real */
-.hecho-rejilla { columns: 4 220px; column-gap: 14px; margin-top: 22px; }
-.hecho-item { break-inside: avoid; margin: 0 0 14px; position: relative; border-radius: 14px; overflow: hidden; background: var(--carbon); }
+/* Vídeos horizontales (16:9) y verticales conviven: cada uno conserva su proporción real (el recuadro es del tamaño del clip, así que
+   «cover» no recorta nada) y los horizontales ocupan dos columnas en pantallas anchas. En móvil, una columna. */
+.hecho-rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); grid-auto-flow: dense; gap: 14px; align-items: center; margin-top: 22px; }
+.hecho-item { margin: 0; position: relative; border-radius: 14px; overflow: hidden; background: var(--carbon); }
+.hecho-item.horizontal { grid-column: span 2; }
+@media (max-width: 560px) { .hecho-item.horizontal { grid-column: span 1; } }
 .hecho-item video, .hecho-item img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .hecho-item figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 22px 12px 10px; color: #fff; font-size: .85rem;
   line-height: 1.35; background: linear-gradient(transparent, rgba(0, 0, 0, .72)); }
